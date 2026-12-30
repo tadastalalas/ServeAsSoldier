@@ -1,0 +1,139 @@
+Serve as Soldier - console commands
+
+These commands are for testing and for getting past a stuck spot. They work through the mod's normal code, as if the
+thing had happened in play, and the changes are saved with your game. Save first if you only want to try something.
+
+HOW TO USE
+- Open the developer console with Alt + ~ (the key under Esc), type a command and press Enter. No cheat mode needed.
+- Words in <angle brackets> are values you fill in; words in [square brackets] are optional. Type the rest as shown.
+- Lords and settlements can be given by id or by name, in any case; names of several words are fine
+  (sas.goto Pen Cannoc). sas.enlist lists lord ids. Perk ids must match case exactly.
+- Every command checks first. If something is in the way, it prints "SaS error:" with the reason and changes nothing.
+  Otherwise it prints "SaS:" with what will happen, and does it a moment later, after checking again.
+
+WHEN THEY WORK
+- You must be enlisted, except for sas.enlist (only when not enlisted), sas.past_service and sas.api (either way).
+- sas.status and sas.api work anywhere, even in a battle.
+- All other commands need the campaign map with nothing open (no conversation, no battle or encounter screen), your
+  lord alive, his party not in a battle, and no random event of this mod running.
+
+SERVICE STATE
+sas.status
+    Shows your service: lord, kingdom, days served, tier, XP and the XP the next tier needs, duty, daily wage,
+    reputation with your lord and his kingdom, your term, your past service with this lord, whether a random event
+    can start now, what your lord's party and yours are doing, and any order given with the commands below.
+sas.api
+    Shows the version of this mod's public API and every other mod using it: which mods listen to your service, and
+    which change what this mod decides (who takes you in, your joining rank and kit, service XP, promotions, the
+    weaponsmith's stock, the Allegiance and Experience screens). Use it when another mod seems to change how this one behaves.
+
+ENLISTING
+sas.enlist
+    Lists the 15 nearest lords you can enlist with: id, name, kingdom, distance and what their party is doing.
+sas.enlist at_sea | in_town | in_army | besieging
+    The same list, only lords whose party is at sea, in a town, in an army, or besieging.
+sas.enlist <lord id or name>
+    Enlists with that lord, as if you had asked him in person. The usual rules apply: a lord of a kingdom (not a
+    mercenary clan) who leads his own party, not at war with you, your crime rating and relation good enough.
+    You must be free, your clan in no kingdom, on the map outside settlements, not at sea, in an army or a battle.
+
+sas.past_service
+    Lists every lord who remembers how your last service with him ended, with the tier you left at and the XP you had
+    earned within it (you get that XP back when you rejoin him at that tier). The last line shows your interrupted
+    service, if any (see sas.interrupt): the lord, the kingdom, your tier, whether you can still pick up the same term
+    with him or be taken in by another lord of the kingdom, and the hours of each window used so far.
+sas.past_service <ending> <days ago> <tier> <lord id or name>
+    Makes that lord remember a past service: how it ended, how many days ago, at which tier (1-7), with no XP earned
+    within that tier.
+    Endings: Other, Retired, Released, Deserted, Jailed, Defected, LordCaptured, PlayerCaptured.
+    Example: sas.past_service Retired 30 5 lord_1_1
+sas.past_service clear <lord id or name>
+    That lord forgets your past service with him.
+    Neither works for the lord you serve now: he remembers when this service ends.
+
+sas.interrupt lord_captured | player_captured | lord_lost_party | lord_left_kingdom
+    Ends your service as if your lord had been captured, you had been captured, your lord had lost his party, or his
+    clan had left the kingdom. Nothing really happens to your lord or to you: only the service ends, the usual way for
+    that reason (you keep the kit, the baggage is lost) and other mods are told that reason. Then test what follows:
+    - after the first three, enlist with the same lord again (sas.enlist or talk to him): the same term goes on;
+    - after any of them, enlist with another lord of the same kingdom: he takes you in at a rank below.
+    Example: sas.interrupt lord_captured
+
+RANK, XP AND REPUTATION
+sas.add_xp <n>
+    Adds n service XP. A promotion comes with the next daily update (or sas.daily).
+sas.remove_xp <n>
+    Removes up to n service XP, never below the start of your current tier (use sas.demote for that).
+sas.daily
+    Runs the mod's daily update once: daily and duty XP, the promotion talk if you have the XP for it (otherwise the
+    vassalage or retirement offer when due), and your wage. The game's own day does not pass.
+sas.promote
+    Adds the XP the next tier still needs and runs the daily update, so you get the normal promotion talk.
+    The officer ranks (tier 6 and up) also need Trusted reputation with your lord; the error tells the value.
+    Refused, with the reason, while another mod holds your promotion (see sas.api).
+sas.tier <1-7>
+    Sets your tier directly, with that tier's starting XP. No promotion talk.
+sas.demote
+    One tier down, with the XP you had when you reached it.
+sas.reputation lord <value>
+sas.reputation kingdom <value>
+    Sets your reputation with your lord or with his kingdom (0-1000 by default). Nothing else changes with it:
+    no relation, no share for the kingdom, no perk bonus.
+
+YOUR LORD'S MOVES
+sas.goto town | village
+    Sends your lord's party to the nearest town or village of his own kingdom (reached by land).
+sas.goto <settlement id or name>
+    Sends it to that town or village. It must not belong to his enemies; a raided village does not count.
+    Your lord makes no plans of his own until he arrives, a battle ends, your service ends or 10 days pass.
+sas.goto stop
+    Cancels the sas.goto or sas.raid order; your lord decides for himself again.
+sas.raid [village id or name]
+    Sends your lord's party to raid the nearest village of a kingdom at war with his, or the one you name.
+    You stay in camp unless someone defends the village. The order lasts until the raid or a battle ends.
+    sas.goto and sas.raid need his party on land, not in an army, not besieging, and no other order running.
+    The order is kept when you save and load.
+sas.siege [size] [castle or town id or name]
+    Puts your lord's party into the nearest castle of his own kingdom, or the castle or town you name, and has enemy
+    lords besiege it. Size is how many besiegers come per defender, 0.1-10 (default 1): 3 for a hard defence. When the
+    defenders are more than twice as strong, the garrison rides out within hours and you fight in the field, not on
+    the walls: for a wall battle use 1 or more, or type sas.siege assault before time passes.
+    The strongest free lords of one kingdom at war with his are moved there, 8 at most, so a high size may not be
+    reached; the reply tells the numbers. Your lord stays inside and the enemies keep besieging until the siege or
+    your service ends, or 10 days pass. The besiegers storm the walls on their own when they are ready.
+    Everything that follows is real: the place can fall and lords can be captured. Save first.
+    Example: sas.siege 1
+sas.siege assault
+    The besiegers storm the walls now, and you join the battle at your lord's side as usual. Works in any siege your
+    lord is inside of, not only one started with sas.siege.
+sas.siege stop
+    Lifts the siege started with sas.siege: the enemies leave and your lord decides for himself again.
+    Needs the same as sas.goto. The siege is kept when you save and load.
+
+BATTLES, TROOPS AND PERKS
+sas.battle [size]
+    Bandits from the nearest hideout attack your lord's party, and you join the battle as usual. Size is 0.1-10
+    times the bandit ambush event's party (default 1). Needs his party on land, outside settlements, armies and
+    sieges, you not wounded, a hideout on the map, and the bandits of the last sas.battle gone.
+sas.bring villager | caravan | bandit
+    Brings something to raid or to lure next to your lord and stops time, so you can pick the raid or the bait
+    ride in the camp menu. villager / caravan: moves the nearest villagers or caravan of a kingdom at war with
+    you to your lord. bandit: a small bandit party appears beside him. You must be mounted and unhurt, his party
+    on land and outside settlements. The reply tells the tier and cavalry the raids need (see sas.tier and
+    sas.add_troops).
+sas.add_troops cavalry <n> [wounded]
+sas.add_troops recruits <n> [wounded]
+    Adds n troops of your lord's culture to his party: its first mounted troop, or its basic recruits.
+    Add "wounded" to add them wounded. Only as many as his party has room for.
+sas.perk
+    Lists the perks this mod gives an effect to, with their ids and whether you can take them.
+sas.perk <perk id>
+    Gives you that perk (any perk), unless you have it or the other perk of its pair.
+
+RANDOM EVENTS
+sas.event ambush | robber | gang | deserters | poachers | train | orphan
+    Starts that random event now. Only the chance roll is skipped: the event must be switched on in Settings.xml
+    and its usual conditions met. ambush needs your lord's party on the march, outside settlements; robber, gang
+    and train need it in a town, deserters and poachers in a village (sas.goto town / village takes it there);
+    orphan uses the village nearest to it.
+    If the event cannot start, the error says why.

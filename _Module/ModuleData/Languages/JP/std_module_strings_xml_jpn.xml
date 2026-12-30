@@ -1,0 +1,868 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="日本語" />
+	</tags>
+	<strings>
+		<string id="FLT0000000" text="{HERO}がティア{TIER}に昇進した" />
+		<string id="FLT0000001" text="{HERO}、お前の{TERM}日間の兵役は満了した。装備を持ったまま名誉の除隊をしてもよいが、私には優れた兵士が必要だ。もう一期務めるなら{AMOUNT}{COIN}を支払おう。" />
+		<string id="FLT0000002" text="再入隊します。" />
+		<string id="FLT0000003" text="除隊します。" />
+		<string id="FLT0000004" text="{HERO}、お前は並ぶ者なき戦士であることを示した。我が敵の数百人がお前の手にかかって死んだ。我が王国にはお前のような者が必要だ。お前を我が領土の臣下に取り立てたい。受け入れるなら、たっぷりと褒賞を与えよう。" />
+		<string id="FLT0000005" text="これまでの奉仕への褒美として、{FIEF}をお前の封土として与えよう。" />
+		<string id="FLT0000006" text="私の居場所は戦場の一兵士です。" />
+		<string id="FLT0000007" text="気が変わったら、また話しに来るがよい。" />
+		<string id="FLT0000008" text="陛下にお仕えできるとは光栄です。" />
+		<string id="FLT0000009" text="これまでの奉仕への褒美として、{AMOUNT}{COIN}を与えよう。" />
+		<string id="FLT0000010" text="{HERO}、我らが王国の指導者である{KING}から知らせが届いた。{KING_GENDER_PRONOUN}はお前に王国の領主の地位を与える件で、直々に話がしたいそうだ。我が戦団を離れることを許可する。" />
+		<string id="FLT0000011" text="ここに残りたいと思います。" />
+		<string id="FLT0000012" text="では、お暇いたします。" />
+		<string id="FLT0000013" text="兵たちも軍曹たちもお前を高く評価している。お前は隊列でより良い地位を得るに値する。刀鍛冶と防具職人のところへ行って、新しい装備を受け取れ。" />
+		<string id="FLT0000014" text="光栄です、閣下。" />
+		<string id="FLT0000015" text="兵士として閣下の戦団にお仕えしたいのです。" />
+		<string id="FLT0000016" text="お前のようなお尋ね者を我が隊列に加えるわけにはいかん。" />
+		<string id="FLT0000017" text="お前を我が戦団に入れるつもりはない。お前とは馬が合わんのだ。" />
+		<string id="FLT0000018" text="以前お申し出いただいた領主の地位の件ですが…" />
+		<string id="FLT0000019" text="{HERO}、お前は並ぶ者なき戦士であることを示した。我が敵の数百人がお前の手にかかって死んだ。我が王国にはお前のような者が必要だ。" />
+		<string id="FLT0000020" text="陛下にお仕えできるとは光栄です。" />
+		<string id="FLT0000021" text="気が変わりました。" />
+		<string id="FLT0000022" text="これまでの奉仕への褒美として、 " />
+		<string id="FLT0000023" text=" をお前の封土として与えよう。" />
+		<string id="FLT0000024" text="これまでの奉仕への褒美として、{AMOUNT}{COIN}を与えよう。" />
+		<string id="FLT0000025" text="" />
+		<string id="FLT0000026" text="{FACTION}での名声が高いため、{HERO}はティア{TIER}で入隊した" />
+		<string id="FLT0000027" text="武器鍛冶を訪ねる" />
+		<string id="FLT0000028" text="兵たちと訓練する" />
+		<string id="FLT0000029" text="領主の部隊に十分な兵、または負傷していない兵がいない" />
+		<string id="FLT0000030" text="戦闘号令：全隊" />
+		<string id="FLT0000031" text="戦闘中、全隊列への号令が叫ばれる{newline}クリックで切り替え" />
+		<string id="FLT0000032" text="戦闘号令：自分の隊列のみ" />
+		<string id="FLT0000033" text="戦闘中、プレイヤーの隊列への号令のみが叫ばれる{newline}クリックで切り替え" />
+		<string id="FLT0000034" text="トーナメントに参加する" />
+		<string id="FLT0000035" text="" />
+		<string id="FLT0000036" text="指揮官に休暇を願い出る" />
+		<string id="FLT0000037" text="別の任務を願い出る" />
+		<string id="FLT0000038" text="盗賊をおびき出す囮として出撃する" />
+		<string id="FLT0000039" text="単騎で最寄りの盗賊（{BANDITS}）のもとへ向かい、{LORD}の部隊まで追わせて、軍に迎え撃たせる。{newline}負傷の確率：{CHANCE}%（戦術スキルが高く、盗賊が近いほど低下）。{newline}帰路で追いつかれると、より重い傷を負う。{newline}獲得：戦術の経験値。" />
+		<string id="FLT0000040" text="騎乗している必要がある" />
+		<string id="FLT0000041" text="負傷している" />
+		<string id="FLT0000042" text="盗賊たちは罠にかからなかった。" />
+		<string id="FLT0000043" text="盗賊に追われる間に軽い傷を負った。" />
+		<string id="FLT0000044" text="部隊を脱走する" />
+		<string id="FLT0000045" text="" />
+		<string id="FLT0000046" text="" />
+		<string id="FLT0000047" text="はい" />
+		<string id="FLT0000048" text="いいえ" />
+		<string id="FLT0000049" text="戻る" />
+		<string id="FLT0000050" text="{HERO}、今の任務に不満があると聞いた。代わりに何をしたいのだ？" />
+		<string id="FLT0000051" text="この{GOLD}{COIN}の金袋で考え直していただけませんか？" />
+		<string id="FLT0000052" text="よかろう、そうするがいい。" />
+		<string id="FLT0000053" text="[訓練] 力仕事をしたいです。" />
+		<string id="FLT0000054" text="[訓練] 見張りの任に就きたいです。" />
+		<string id="FLT0000055" text="[訓練] 食事の支度をしたいです。" />
+		<string id="FLT0000057" text="[役職] 兵の教練をしたいです。" />
+		<string id="FLT0000058" text="いいとも、友よ。" />
+		<string id="FLT0000059" text="もちろんだ、お前こそその役にうってつけだ。" />
+		<string id="FLT0000060" text="すまんが、お前にその役目をこなす技量があるとは思えん。" />
+		<string id="FLT0000061" text="わかりました、ありがとうございます。では失礼します。" />
+		<string id="FLT0000062" text="実に説得力のある話だ。よかろう、お前を軍曹の一人にしてやる。" />
+		<string id="FLT0000063" text="[役職] 偵察隊を率いたいです。" />
+		<string id="FLT0000064" text="実に説得力のある話だ。よかろう、我が斥候を率いるがいい。" />
+		<string id="FLT0000065" text="[役職] 兵站を管理したいです。" />
+		<string id="FLT0000066" text="実に説得力のある話だ。よかろう、お前を補給係にしてやる。" />
+		<string id="FLT0000067" text="[役職] 攻城兵器を造りたいです。" />
+		<string id="FLT0000068" text="実に説得力のある話だ。よかろう、お前を技師にしてやる。" />
+		<string id="FLT0000069" text="[役職] 負傷者の手当てをしたいです。" />
+		<string id="FLT0000070" text="実に説得力のある話だ。よかろう、お前を軍医にしてやる。" />
+		<string id="FLT0000071" text="[訓練] 戦略を論じたいです。" />
+		<string id="FLT0000072" text="実に説得力のある話だ。よかろう、お前を我が参謀にしてやる。" />
+		<string id="FLT0000073" text="{HERO}、お前の入隊契約はまだ満了していない。兵士が好きな時に去っていくなど許すわけにはいかん。" />
+		<string id="FLT0000074" text="おっしゃる通りです、閣下。任務に戻ります。" />
+		<string id="FLT0000075" text="金が要るのは確かだ…よかろう、去ってよい。" />
+		<string id="FLT0000076" text="使用する装備を選択" />
+		<string id="FLT0000077" text="続ける" />
+		<string id="FLT0000078" text="野営中" />
+		<string id="FLT0000079" text="待機中" />
+		<string id="FLT0000080" text="{TARGET_PARTY}と交戦中" />
+		<string id="FLT0000081" text="{TARGET_PARTY}を追撃中" />
+		<string id="FLT0000082" text="{TARGET_PARTY}から逃走中" />
+		<string id="FLT0000083" text="{TARGET_PARTY}から拠点へ逃走中" />
+		<string id="FLT0000084" text="{TARGET_SETTLEMENT}を防衛中" />
+		<string id="FLT0000085" text="{TARGET_SETTLEMENT}を略奪中" />
+		<string id="FLT0000086" text="{TARGET_SETTLEMENT}を包囲中" />
+		<string id="FLT0000087" text="{TARGET_SETTLEMENT}周辺を巡回中" />
+		<string id="FLT0000088" text="巡回中" />
+		<string id="FLT0000089" text="移動中" />
+		<string id="FLT0000090" text="軍を招集中" />
+		<string id="FLT0000091" text="{TARGET_PARTY}のもとへ急行中" />
+		<string id="FLT0000092" text="{TARGET_PARTY}のもとへ移動中" />
+		<string id="FLT0000093" text="拠点へ移動中" />
+		<string id="FLT0000094" text="{TARGET_SETTLEMENT}を攻撃中" />
+		<string id="FLT0000095" text="{TARGET_PARTY}に追従中" />
+		<string id="FLT0000096" text="不明な行動" />
+		<string id="FLT0000097" text="騎射兵" />
+		<string id="FLT0000098" text="騎兵" />
+		<string id="FLT0000099" text="射撃兵" />
+		<string id="FLT0000100" text="歩兵" />
+		<string id="FLT0000101" text="部隊の目標" />
+		<string id="FLT0000102" text="軍の目標" />
+		<string id="FLT0000103" text="入隊期間" />
+		<string id="FLT0000104" text="入隊ティア" />
+		<string id="FLT0000105" text="隊列" />
+		<string id="FLT0000106" text="給料" />
+		<string id="FLT0000107" text="経験値" />
+		<string id="FLT0000108" text="" />
+		<string id="FLT0000109" text="任務" />
+		<string id="FLT0000110" text="雑役：荷運び、穴掘り、その他誰もやりたがらない仕事全般。{newline}毎日の経験値：運動能力、少量の工学。" />
+		<string id="FLT0000111" text="見張り：見張りに立ち、斥候の報告を士官たちに届ける。{newline}毎日の経験値：偵察、少量の戦術。" />
+		<string id="FLT0000112" text="料理番：荷車にあるもので野営地の皆を食べさせる。{newline}毎日の経験値：執事、少量の医術。" />
+		<string id="FLT0000114" text="軍医：部隊の負傷者の手当てをする。{newline}毎日の経験値：医術、加えて領主が得る医術の経験値。" />
+		<string id="FLT0000113" text="" />
+		<string id="FLT0000115" text="技師：部隊の攻城兵器はお前の攻城技術にかかっている。{newline}毎日の経験値：工学、加えて領主が得る工学の経験値。" />
+		<string id="FLT0000116" text="補給係：部隊の補給を保ち、兵の給料を滞りなく支払う。{newline}毎日の経験値：執事、加えて領主が得る執事の経験値。" />
+		<string id="FLT0000117" text="斥候：偵察隊を率い、敵と安全な進路を探す。{newline}経験値：領主が得る偵察の経験値。" />
+		<string id="FLT0000118" text="軍曹：兵を教練し、規律を守らせる。{newline}毎日の経験値：統率；領主の兵が毎日経験値を得る。" />
+		<string id="FLT0000119" text="参謀：指揮官の天幕で日々戦の計画を練る。{newline}毎日の経験値：戦術、加えて領主が得る戦術の経験値。" />
+		<string id="FLT0000120" text="任務なし：暇な時間を酒と博打と兵たちとの雑談で過ごす。" />
+		<string id="FLT0000121" text="俺はお前ら情けないウジ虫どもに戦い方を叩き込むために来た。よく聞いて、俺の言うことを何でもやれ！" />
+		<string id="FLT0000122" text="新兵を操作し、決闘で十分な経験値を稼いで彼らを昇格させ、任務を完了せよ。" />
+		<string id="FLT0000123" text="十分な経験値を得る前に新兵が全員倒されると、任務は失敗となる。" />
+		<string id="FLT0000124" text="残りの新兵" />
+		<string id="FLT0000125" text="訓練完了" />
+		<string id="FLT0000126" text="訓練の進捗" />
+		<string id="FLT0000127" text="訓練が終わるまで離れることはできない！" />
+		<string id="FLT0000128" text="兵たちには休んで回復する時間が必要だ。戦える者はもう残っていない" />
+		<string id="FLT0000129" text="大怪我をする前にやめておこう" />
+		<string id="FLT0000130" text="お前の勝ちだ、降参する！" />
+		<string id="FLT0000131" text="痛っ、本当に痛かった。もう終わりだ！" />
+		<string id="FLT0000132" text="運が良かっただけだ、次は勝ってやる！" />
+		<string id="FLT0000133" text="明日の朝は体中が痛むだろうな！" />
+		<string id="FLT0000134" text="見事な戦いぶりだったぞ、友よ！" />
+		<string id="FLT0000135" text="こんなこと引き受けるんじゃなかった！" />
+		<string id="FLT0000136" text="ああっ！骨が折れたかもしれん！" />
+		<string id="FLT0000137" text="訓練用の武器がこんなに痛いとは思わなかった！" />
+		<string id="FLT0000138" text="ずるいぞ、反則だ！" />
+		<string id="FLT0000139" text="参った！" />
+		<string id="FLT0000140" text="歩兵" />
+		<string id="FLT0000141" text="弓兵" />
+		<string id="FLT0000142" text="騎兵" />
+		<string id="FLT0000143" text="騎射兵" />
+		<string id="FLT0000144" text="散兵" />
+		<string id="FLT0000145" text="重歩兵" />
+		<string id="FLT0000146" text="軽騎兵" />
+		<string id="FLT0000147" text="重騎兵" />
+		<string id="FLT0000148" text="{HERO}、よくやった。新兵たちもようやく自分の身を守れるようになった。[rf:very_positive_hi, rb:very_positive]" />
+		<string id="FLT0000149" text="務めを果たしたまでです！" />
+		<string id="FLT0000150" text="{HERO}、お前にはもっと期待していたぞ！[rf:very_positive_ag, rb:very_positive]" />
+		<string id="FLT0000151" text="申し訳ありません、閣下。" />
+		<string id="FLT0000152" text="{HERO}、お前に任務がある！戦では大して役に立たん新兵が大勢いる。奴らを鍛えて、軍の他の者たちに追いつかせてくれ。訓練には闘技場の練習用装備を使ってよい。[rf:very_positive_ag, rb:very_positive]" />
+		<string id="FLT0000153" text="もちろんです、閣下！" />
+		<string id="FLT0000154" text="農民の群れを一晩で兵士に変えることはできません。それができるのは幾多の戦の試練だけです。" />
+		<string id="FLT0000155" text="ありがとう、{HERO}。おかげで店が救われた！お礼にこの{ITEM}を{NUMBER}個と{GOLD}デナルを受け取ってくれ！[rf:very_positive_hi, rb:very_positive]" />
+		<string id="FLT0000156" text="{HERO}、大丈夫かい？[rf:unsure_hi, rb:unsure]" />
+		<string id="FLT0000157" text="大丈夫だ。ごろつきどもを取り逃がしてすまない。" />
+		<string id="FLT0000158" text="気にしないでくれ。ごろつきどもは数が多かった。あれだけの相手では勝ち目はなかったさ。でもあの騒ぎで町じゅうの衛兵が駆けつけてきた。ごろつきどもは慌てて逃げたから、うちの商品を一つも持ち出せなかったんだ。" />
+		<string id="FLT0000159" text="役に立てて何よりだ。" />
+		<string id="FLT0000160" text="衛兵！衛兵！{ROBBER}の手下どもがうちの店の品物を根こそぎ盗んでいく！逃げられる前に早く来てくれ！[rf:very_negative_hi, rb:very_negative]" />
+		<string id="FLT0000161" text="俺は兵士であって衛兵じゃない！知ったことか！" />
+		<string id="FLT0000162" text="{RIVAL_GANG_LEADER}の一味" />
+		<string id="FLT0000163" text="部隊の仲間数人が倒れているお前を見つけ、野営地まで運んできた。" />
+		<string id="FLT0000164" text="よくやった、{HERO}。約束の金だ！[rf:very_positive_hi, rb:very_positive]" />
+		<string id="FLT0000165" text="手っ取り早く稼ぎたくないか？{RIVAL}って名の成り上がりに手を焼いてるんだ。{GENDER_PRONOUN}は俺たちが守ってる店主どもにちょっかいを出して、金をせびったり脅したりしてやがる。いいか、あの店主どもは俺の乳牛だ。他の誰にも搾らせやしねえ。俺と手下どもは奴らに思い知らせてやる気満々だが、腕っぷしが増えても損はないと思ってな。" />
+		<string id="FLT0000166" text="手っ取り早く稼げるって？乗った！" />
+		<string id="FLT0000167" text="俺は関わりたくない。" />
+		<string id="FLT0000168" text="者ども！武器を構えろ！あの密猟者のクズどもには二度と来るなと警告したはずだ！[rf:very_negative_hi, rb:very_negative]" />
+		<string id="FLT0000169" text="あの野郎どもに思い知らせてやる時だ！" />
+		<string id="FLT0000170" text="村を守ってくださって本当にありがとうございます！どうか、これをお受け取りください。私たちが集められたのはこれだけです。[rf:very_positive_hi, rb:very_positive]" />
+		<string id="FLT0000171" text="者ども！しばらくこの村に留まるぞ。村人の話では、脱走兵の一団が村人から金品を巻き上げているそうだ。家々に身を隠し、奴らが再び現れたら待ち伏せて叩くのだ。" />
+		<string id="FLT0000172" text="警鐘を鳴らせ！敵襲だ！者ども、武器を取れ！[ib:aggressive][if:convo_furious][rf:very_negative_hi, rb:very_negative]" />
+		<string id="FLT0000173" text="奴らはどこから現れたんだ？" />
+		<string id="FLT0000174" text="盗賊の伏兵" />
+		<string id="FLT0000175" text="荒らされた村を歩いていると、血にまみれた一軒の家が目に留まる。近づくにつれ、死臭が鼻をつく。ここで何が起きたのかは明らかだ。この家の頑固で愚かな一家は、わずかな持ち物を守るために村に残ることを選んだのだ。略奪する自軍の兵たちは抵抗する者に容赦なく、一家をその場で斬り捨てたのだった。" />
+		<string id="FLT0000176" text="突然、泣き叫ぶ声が耳に入る。まだ誰かが中にいるのだ。調べに入ると、すぐに声の主が見つかった。赤ん坊を少し過ぎたばかりの幼子だ。先に来た兵たちは気づかなかったのか、あるいは子供を手にかける気になれなかったのだろう。村人たちが皆追い払われた今、誰かが戻ってくるまで何日、いや何週間もかかるかもしれない。それまでこの子がどうなるかはわからない。" />
+		<string id="FLT0000177" text="子供を連れて行く。" />
+		<string id="FLT0000178" text="立ち去る。" />
+		<string id="FLT0000179" text="{HERO}は{CHILD}という名の子供を養子にした。" />
+		<string id="FLT0000180" text="近接" />
+		<string id="FLT0000181" text="射撃" />
+		<string id="FLT0000182" text="騎兵" />
+		<string id="FLT0000183" text="訓練の種類を選択" />
+		<string id="FLT0000184" text="敵の村人を襲撃する" />
+		<string id="FLT0000185" text="{LORD}の騎兵{RIDERS}騎を率いて、最寄りの敵の村人（{TARGET}、{MEN}人）を襲う。共に出撃して攻撃し、戦いの後に{LORD}の部隊へ戻る。{newline}騎兵の戦力：{STRENGTH}（村人相手には{NEED}が必要）。" />
+		<string id="FLT0000186" text="村人たちは逃げおおせた" />
+		<string id="FLT0000187" text="騎兵分遣隊" />
+		<string id="FLT0000188" text="敵の隊商を襲撃する" />
+		<string id="FLT0000189" text="{LORD}の騎兵{RIDERS}騎を率いて、最寄りの敵の隊商（{TARGET}、{MEN}人）を襲う。共に出撃して攻撃し、戦いの後に{LORD}の部隊へ戻る。{newline}騎兵の戦力：{STRENGTH}（隊商相手には{NEED}が必要）。" />
+		<string id="FLT0000190" text="隊商は逃げおおせた" />
+		<string id="FLT0000191" text="従軍兵士の基本値" />
+		<string id="FLT0000192" text="医術スキル" />
+		<string id="FLT0000193" text="お前はあらゆる戦場で、あらゆる野営地で、幾度も己の力を示してきた。今日からお前は我が部隊の士官だ。" />
+		<string id="FLT0000194" text="従者を管理" />
+		<string id="FLT0000195" text="片手武器： " />
+		<string id="FLT0000196" text="両手武器： " />
+		<string id="FLT0000197" text="長柄武器： " />
+		<string id="FLT0000198" text="弓： " />
+		<string id="FLT0000199" text="クロスボウ： " />
+		<string id="FLT0000200" text="投擲： " />
+		<string id="FLT0000201" text="騎乗： " />
+		<string id="FLT0000202" text="運動能力： " />
+		<string id="FLT0000203" text="同行させる仲間を選択" />
+		<string id="FLT0000204" text="投擲" />
+		<string id="FLT0000205" text="Serve As Soldier：入隊中にトーナメントで優勝すると、昇進用の経験値が{PERCENT}%増える。" />
+		<string id="FLT0000206" text="Serve As Soldier：訓練中のスキル経験値の計算で、ダメージが{FACTOR}倍になる。" />
+		<string id="FLT0000207" text="Serve As Soldier：戦闘で両手武器により敵を転倒させると、名声を{RENOWN}得る。" />
+		<string id="FLT0000208" text="Serve As Soldier：HPが{PERCENT}%未満の時に戦闘で近接武器により敵を倒すと、名声を{RENOWN}得る。" />
+		<string id="FLT0000209" text="Serve As Soldier：徒歩時に戦闘で長柄武器の突きにより敵をよろめかせると、名声を{RENOWN}得る。" />
+		<string id="FLT0000210" text="Serve As Soldier：得られる給料が{PERCENT}%増える。" />
+		<string id="FLT0000211" text="Serve As Soldier：戦闘で弓により敵を倒すと、名声を{RENOWN}得る。" />
+		<string id="FLT0000212" text="Serve As Soldier：戦闘で弓によるヘッドショットを決めると、スキル経験値が2倍になる。" />
+		<string id="FLT0000213" text="Serve As Soldier：戦闘で{DISTANCE}メートル以上離れた敵にクロスボウを命中させると、スキル経験値が2倍になる。" />
+		<string id="FLT0000214" text="Serve As Soldier：戦闘で騎乗中にクロスボウを命中させると、スキル経験値が2倍になる。" />
+		<string id="FLT0000215" text="Serve As Soldier：戦闘で投擲武器により敵の英雄を倒すと、領主のクランから{GOLD}デナルの報奨金を得る。" />
+		<string id="FLT0000216" text="Serve As Soldier：訓練中に投擲武器で敵を倒すと、名声を{RENOWN}得る。" />
+		<string id="FLT0000217" text="訓練により{SKILL}のフォーカスポイントを1獲得した。" />
+		<string id="FLT0000218" text="訓練により{ATTRIBUTE}の能力値ポイントを1獲得した。" />
+		<string id="FLT0000219" text="予備として待機する" />
+		<string id="FLT0000220" text="予備として待機中" />
+		<string id="FLT0000222" text="戦闘に復帰する" />
+		<string id="FLT0000223" text="日々の任務により{SKILL}のフォーカスポイントを1獲得した" />
+		<string id="FLT0000224" text="日々の任務により{ATTRIBUTE}の能力値ポイントを1獲得した" />
+		<string id="FLT0000225" text="Uキーでキャラクターを切り替え" />
+		<string id="FLT0000226" text="{CHARACTER}を操作中" />
+		<string id="FLT0000227" text="Hキーで自動訓練を切り替え" />
+		<string id="FLT0000228" text="倒した相手：{KILLS}" />
+		<string id="FLT0000229" text="{LORD}が{HERO}を雇い入れた" />
+		<string id="FLT0000230" text="{HERO}はもはや{CLAN}に雇われていない" />
+		<string id="FLT0000231" text="敵側に寝返る" />
+		<string id="FLT0000232" text="王国に属する領主にしか仕えられない" />
+		<string id="FLT0000233" text="官給品の{ITEMNAME}" />
+		<string id="FLT0000234" text="お前のような者なら我が従者に加えられる。" />
+		<string id="FLT0000235" text="すまないが、{LORD}様にお仕えすることに満足している。" />
+		<string id="FLT0000236" text="すまないが、あなたとはどうも馬が合わない。" />
+		<string id="FLT0000237" text="いいとも、だが俺は安くないぞ。{LORD}との今の入隊契約を清算するだけの金と、手元に残る少しの余分が欲しい。合計で{GOLD}{COIN}だ。" />
+		<string id="FLT0000238" text="いいとも、だが俺は安くないぞ。合計で{GOLD}{COIN}だ。" />
+		<string id="FLT0000239" text="酒場へ一杯やりに行こう！俺のおごりだ！" />
+		<string id="FLT0000240" text="一体何を企んでる？俺の酒に毒でも盛るか、酔いつぶれた隙に財布を盗むつもりか。よからぬことを考えてるのはお見通しだ。他に話がないなら、とっとと失せろ。" />
+		<string id="FLT0000241" text="誘いはありがたいが、これ以上飲んだら指揮官に皮を剥がされちまう。" />
+		<string id="FLT0000242" text="まともな酒なんて久しぶりだ！行こう！" />
+		<string id="FLT0000243" text="ありがとうございます、隊長。ですが、これ以上飲むと務めを果たせなくなります。" />
+		<string id="FLT0000244" text="怪我をしているようだな。傷に包帯を巻いてやろう。何しろ俺は野営地の軍医だからな。" />
+		<string id="FLT0000245" text="この役立たずの怠け者め！一体どこにいた――まあいい。さっさと済ませろ！" />
+		<string id="FLT0000246" text="俺の{BODY_PART}を診てもらえないか？ひどく痛むんだ。" />
+		<string id="FLT0000247" text="頭" />
+		<string id="FLT0000248" text="腕" />
+		<string id="FLT0000249" text="首" />
+		<string id="FLT0000250" text="胸" />
+		<string id="FLT0000251" text="脚" />
+		<string id="FLT0000252" text="足" />
+		<string id="FLT0000253" text="手" />
+		<string id="FLT0000254" text="背中" />
+		<string id="FLT0000255" text="略奪に加わる" />
+		<string id="FLT0000256" text="殺害、略奪、凌辱――この選択肢にはCaptivity Eventsモッドのダウンロードが必要{newline}慈悲深い特性を持つ部隊の兵士たちとの関係が悪化する可能性がある。" />
+		<string id="FLT0000257" text="何としても家を守るんだ！" />
+		<string id="FLT0000258" text="この村はすでに略奪した。" />
+		<string id="FLT0000259" text="この農民の豚どもを斬り捨て、金目の物はすべて奪え！" />
+		<string id="FLT0000260" text="まともな戦利品を全部取られる前に急いだほうがいいな" />
+		<string id="FLT0000261" text="どうかお慈悲を！" />
+		<string id="FLT0000262" text="どうか子供たちだけは助けて！" />
+		<string id="FLT0000263" text="何でも差し上げます、どうか殺さないで！" />
+		<string id="FLT0000264" text="助けて！助けて！" />
+		<string id="FLT0000265" text="降参する！" />
+		<string id="FLT0000266" text="村から出て行け、このクズども！" />
+		<string id="FLT0000267" text="兵たちと訓練する" />
+		<string id="FLT0000268" text="訓練を終了しますか？" />
+		<string id="FLT0000269" text="新兵訓練任務" />
+		<string id="FLT0000270" text="闘技場を去りますか？" />
+		<string id="FLT0000271" text="訓練の完了前に去ると任務は失敗となる。{newline}闘技場を去りますか？" />
+		<string id="FLT0000272" text="指揮官はこの町に慈悲を示すことにした" />
+		<string id="FLT0000273" text="殺しは許されないが、財産を奪えばかなりの金を稼げる。{newline}略奪に加わると、評判と特性に影響する。" />
+		<string id="FLT0000274" text="あなたの部隊の他の者と話してもよろしいですか？" />
+		<string id="FLT0000275" text="代わりに俺のもとで働く気はないか？この{GOLD}{COIN}の金袋なら説得できるか？" />
+		<string id="FLT0000276" text="こんな気前のいい申し出を断れるものか。取引成立だ！" />
+		<string id="FLT0000277" text="金で俺の忠誠は買えんぞ！" />
+		<string id="FLT0000278" text="" />
+		<string id="FLT0000279" text="官給品の純血種" />
+		<string id="FLT0000280" text="捕虜を引き渡す" />
+		<string id="FLT0000281" text="{HERO}、敵をよく捕らえたな！褒美を与えねばなるまい。何を望む？" />
+		<string id="FLT0000282" text="金{COIN}をお願いします。" />
+		<string id="FLT0000283" text="昇進をいただけるとありがたいです。" />
+		<string id="FLT0000284" text="入隊経験値を{AMOUNT}獲得した" />
+		<string id="FLT0000285" text="忠誠" />
+		<string id="FLT0000286" text="この地で戦が荒れ狂う中、あなたは次の勢力のために戦った：" />
+		<string id="FLT0000287" text="あなたは{LEADER}と{KINGDOM}の領主たちに仕えて戦った" />
+		<string id="FLT0000288" text="経験" />
+		<string id="FLT0000289" text="戦いで頭角を現し、次の階級に昇進した：" />
+		<string id="FLT0000290" text="スキルは次のように強化される：片手武器：{ONEHANDED}、両手武器：{TWOHANDED}、長柄武器：{POLEARM}、弓：{BOW}、クロスボウ：{CROSSBOW}、投擲：{THROWING}、騎乗：{RIDING}、運動能力：{ATHLETICS}。また、選んだ王国にすぐにティア{TIER}で入隊できる" />
+		<string id="FLT0000291" text="[訓練] 鍛冶職人たちと働きたいです。" />
+		<string id="FLT0000292" text="[訓練] 兵たちに必要な物が行き渡るよう計らいたいです。" />
+		<string id="FLT0000293" text="[訓練] 閣下の代弁者を務めたいです。" />
+		<string id="FLT0000294" text="なぜ一介の兵士が私の代弁をするのだ？" />
+		<string id="FLT0000295" text="お前にそれを任せることはできん。" />
+		<string id="FLT0000296" text="よかろう。お前の言葉には分かち合うべき知恵がある。" />
+		<string id="FLT0000297" text="[訓練] 兵士たちと商いをしたいです。" />
+		<string id="FLT0000298" text="今の役目を続けます。" />
+		<string id="FLT0000299" text="ならば私の時間を無駄にするな。" />
+		<string id="FLT0000300" text="職人：鍛冶職人と共に兵の武器を作り、装備の手入れをする。{newline}毎日の経験値：鍛冶、少量の交易。" />
+		<string id="FLT0000301" text="調達係：何でも買い取る相手と、兵に必要な物を持つ者を知っている。{newline}毎日の経験値：悪事、少量の魅力。" />
+		<string id="FLT0000302" text="外交官：村の長老、商人、衛兵隊長を相手に領主の代弁をする。{newline}毎日の経験値：少量の魅力、統率、執事、交易、戦術。" />
+		<string id="FLT0000303" text="従軍商人：数頭の駄獣を連れ、兵の余り物を買い取り、足りない物を売る。{newline}毎日の経験値：交易、少量の執事。" />
+		<string id="FLT0000304" text="" />
+		<string id="FLT0000305" text="近くに盗賊がいない。" />
+		<string id="FLT0000306" text="近くに襲撃できる村人がいない。" />
+		<string id="FLT0000307" text="近くに襲撃できる隊商がいない。" />
+		<string id="FLT0000308" text="120ポンドの訓練用弓" />
+		<string id="FLT0000309" text="330ポンドの訓練用クロスボウ" />
+		<string id="FLT0000310" text="20グラムの訓練用矢" />
+		<string id="FLT0000311" text="10グラムの訓練用ボルト" />
+		<string id="FLT0000312" text="兵士の給料" />
+		<string id="FLT0000314" text="町に入る時に一時停止： " />
+		<string id="FLT0000315" text="ならず者に正直な商人を好き勝手させてはおけない。" />
+		<string id="FLT0000316" text="あんな暴力は誰の身にも降りかかるべきじゃない。" />
+		<string id="FLT0000317" text="顔の広い商人を助けておくのは、いつだって得になる。" />
+		<string id="FLT0000318" text="逆境で自分の腕を試す機会だって？逃す手はない。" />
+		<string id="FLT0000319" text="助け合いは皆を豊かにする。" />
+		<string id="FLT0000320" text="平和のためなら、いつでも喜んで力を貸そう。" />
+		<string id="FLT0000321" text="無法者どもは我が剣にふさわしい獲物だ。" />
+		<string id="FLT0000322" text="勝算なんてものは、決着がついてから知れば十分だ。" />
+		<string id="FLT0000323" text="乱闘で品物が傷んでいなければいいが。" />
+		<string id="FLT0000324" text="これで俺が冒した危険にも十分見合う。" />
+		<string id="FLT0000325" text="金が足りない…" />
+		<string id="FLT0000326" text="金は十分だ" />
+		<string id="FLT0000327" text="案内してくれ！" />
+		<string id="FLT0000328" text="{LORD}の騎兵の戦力が足りない：戦力{STRENGTH}、必要{NEED}。" />
+		<string id="FLT0000329" text="この貴族には加われる部隊がない。" />
+		<string id="FLT0000330" text="この貴族は部隊を率いていない。" />
+		<string id="FLT0000331" text="傭兵クランには入隊できない。" />
+		<string id="FLT0000332" text="この貴族は王国に属していない。" />
+		<string id="FLT0000333" text="この戦闘からは撤退できない。" />
+		<string id="FLT0000334" text="{ENEMY_KINGDOM}が{SERVING_KINGDOM}に宣戦布告した。" />
+		<string id="FLT0000335" text="{SERVING_KINGDOM}が{OTHER_KINGDOM}と講和した。" />
+		<string id="FLT0000336" text="何が要る？" />
+		<string id="FLT0000337" text="新しい武器（スロット1、在庫：{WEAPON_1_COUNT}）" />
+		<string id="FLT0000338" text="新しい武器（スロット2、在庫：{WEAPON_2_COUNT}）" />
+		<string id="FLT0000339" text="新しい武器（スロット3、在庫：{WEAPON_3_COUNT}）" />
+		<string id="FLT0000340" text="新しい武器（スロット4、在庫：{WEAPON_4_COUNT}）" />
+		<string id="FLT0000341" text="新しい兜（在庫：{HELMET_COUNT}）" />
+		<string id="FLT0000342" text="新しいマント（在庫：{CAPE_COUNT}）" />
+		<string id="FLT0000343" text="新しい胴鎧（在庫：{BODY_COUNT}）" />
+		<string id="FLT0000344" text="新しい手袋（在庫：{GLOVES_COUNT}）" />
+		<string id="FLT0000345" text="新しいブーツ（在庫：{BOOTS_COUNT}）" />
+		<string id="FLT0000346" text="新しい馬（在庫：{HORSE_COUNT}）" />
+		<string id="FLT0000347" text="新しい馬鎧（在庫：{HARNESS_COUNT}）" />
+		<string id="FLT0000348" text="やっぱりいい" />
+		<string id="FLT0000349" text="ほらよ！" />
+		<string id="FLT0000350" text="他の物が要る。" />
+		<string id="FLT0000351" text="他に何が要る？" />
+		<string id="FLT0000352" text="それで全部です、ありがとう。" />
+		<string id="FLT0000353" text="閣下、閣下の旗は壁ではなく戦場にあるべきです。もう一度兵をお集めください。私は閣下の下で進軍いたします。" />
+		<string id="FLT0000354" text="よかろう。再び我が旗を掲げよう。お前はその下で進軍するのだ。[if:convo_calm_friendly]" />
+		<string id="FLT0000355" text="弓" />
+		<string id="FLT0000356" text="クロスボウ" />
+		<string id="FLT0000357" text="彼女" />
+		<string id="FLT0000358" text="彼" />
+		<string id="FLT0000359" text="部隊指揮官：{PARTY_LEADER}{newline}{PARTY_TEXT}" />
+		<string id="FLT0000360" text="野営地に戻る" />
+		<string id="FLT0000361" text="" />
+		<string id="FLT0000362" text="装備を選択" />
+		<string id="FLT0000363" text="キャラクター切替" />
+		<string id="FLT0000364" text="装備をコピー" />
+		<string id="FLT0000365" text="選択" />
+		<string id="FLT0000366" text="プレビュー" />
+		<string id="FLT0000367" text="文化： " />
+		<string id="FLT0000368" text="文化なし" />
+		<string id="FLT0000369" text="この装備を与えるキャラクターを選択" />
+		<string id="FLT0000370" text="{NAME}に次の者と同じ装備を与える： " />
+		<string id="FLT0000371" text="{NAME}の装備" />
+		<string id="FLT0000372" text="{ITEM}は武器庫にない" />
+		<string id="FLT0000373" text="続ける" />
+		<string id="FLT0000374" text="Serve As Soldier：入隊中に戦闘で得る領主との関係値が{FACTOR}倍になる。" />
+		<string id="FLT0000375" text="Serve As Soldier：戦闘でクロスボウによるヘッドショットを決めると、スキル経験値が2倍になる。" />
+		<string id="FLT0000376" text="Serve As Soldier：戦闘でクロスボウにより敵を倒すと、名声を{RENOWN}得る。" />
+		<string id="FLT0000377" text="Serve As Soldier：入隊中、戦闘で敵を倒して得る名声が{PERCENT}%増える。" />
+		<string id="FLT0000378" text="Serve As Soldier：入隊中、毎日{XP}の追加兵役経験値を得る。" />
+		<string id="FLT0000379" text="Serve As Soldier：軍曹の任務中、領主の兵が毎日得る経験値が{XP}増える。" />
+		<string id="FLT0000380" text="Serve As Soldier：入隊中、領主の兵が毎日{XP}の経験値を得る。" />
+		<string id="FLT0000381" text="Serve As Soldier：入隊中、ティア{TIER}以下の領主の兵が毎日{XP}の経験値を得る。" />
+		<string id="FLT0000382" text="Serve As Soldier：領主の部隊が軍に属している間、毎日{PERCENT}%の確率でその軍のランダムな領主との関係が+1される。" />
+		<string id="FLT0000383" text="Serve As Soldier：入隊中、自分と同じ性別の領主から得る関係値が{PERCENT}%増える。" />
+		<string id="FLT0000384" text="Serve As Soldier：入隊中、自分と異なる性別の領主から得る関係値が{PERCENT}%増える。" />
+		<string id="FLT0000385" text="Serve As Soldier：敵の英雄の捕虜を領主に引き渡して得る金が{PERCENT}%増える。" />
+		<string id="FLT0000386" text="Serve As Soldier：騎兵出撃で村人や隊商を打ち負かすと、彼らが運んでいた品の価値の{PERCENT}%を得る。" />
+		<string id="FLT0000387" text="また新入りか。合う物を持っていけ、失くすなよ。何が要る？" />
+		<string id="FLT0000388" text="まだ五体満足のようだな。お前の装備もだいぶ使い込まれたな。何が要る？" />
+		<string id="FLT0000389" text="古参兵には古参兵の装備だ。何を用意しようか？" />
+		<string id="FLT0000390" text="指揮官殿。良い品はあなたと従者のために取ってあります。何になさいますか？" />
+		<string id="FLT0000391" text="あなたには、領主の金庫で買える最高の品を。何なりとお申し付けを。" />
+		<string id="FLT0000392" text="お前は隊列で踏みとどまり、まだ逃げ出していない。大抵の新兵にはそれすらできん。もはやお前はただの徴集兵ではない。鍛冶屋のところでもっと良い装備をもらえ。" />
+		<string id="FLT0000393" text="お前はこの旗のために幾度も血を流してきた。今日からお前は我が熟練兵の一人だ。鍛冶屋がお前にふさわしい装備を整えてくれるだろう。" />
+		<string id="FLT0000394" text="隊列が揺らぐ時、若い兵たちはお前を頼りにしている。お前をこの部隊の古参兵とする。鍛冶屋へ行け。装備は地位に見合ったものであるべきだ。" />
+		<string id="FLT0000395" text="この部隊で私がお前以上に信頼する者はいない。お前は我が勇士として私の傍らに立つのだ。鍛冶屋の最高の装備を受け取れ。お前は何度もそれに値する働きをしてきた。" />
+		<string id="FLT0000396" text="決して期待を裏切りません。" />
+		<string id="FLT0000397" text="戦況はいかがですか、閣下？" />
+		<string id="FLT0000398" text="私の評価はいかがでしょうか、閣下？" />
+		<string id="FLT0000399" text="何かご命令はありますか、閣下？" />
+		<string id="FLT0000400" text="兵士か。手短に話せ。" />
+		<string id="FLT0000401" text="{HERO}か。何の用だ？" />
+		<string id="FLT0000402" text="ああ、{HERO}。少し歩こう。" />
+		<string id="FLT0000403" text="我らは{ENEMIES}と交戦中だ。剣を研いでおけ。" />
+		<string id="FLT0000404" text="我らは{ARMY_LEADER}の軍と共に進軍している。旗から離れるな。" />
+		<string id="FLT0000405" text="城壁はいずれ崩れる。あとは時間と血の問題だ。" />
+		<string id="FLT0000406" text="今のところは静かだ。この機に訓練しておけ。" />
+		<string id="FLT0000407" text="お前は務めを果たしている。今のところはそれだけだ。" />
+		<string id="FLT0000408" text="よく仕えてくれている。私も気づいているぞ。" />
+		<string id="FLT0000409" text="お前は私の最良の兵の一人だ、{HERO}。忘れてなどいないぞ。" />
+		<string id="FLT0000410" text="新兵どもを教練しろ。次の戦いまでに使い物にしておきたい。" />
+		<string id="FLT0000411" text="便所の穴は勝手に掘られはせんし、柵には杭が要る。取りかかれ。" />
+		<string id="FLT0000412" text="今夜は街道から目を離すな。目覚めたら野営地に敵の騎兵がいた、などというのは御免だ。" />
+		<string id="FLT0000413" text="兵は腹で戦う。今夜は温かい物を食わせてやれ。" />
+		<string id="FLT0000415" text="天幕に負傷者がいる。熱にやられる前に診てやれ。" />
+		<string id="FLT0000416" text="攻城具と荷車を点検しろ。いつでも動けるようにしておきたい。" />
+		<string id="FLT0000417" text="物資と給料の箱を数えておけ。兵が金を求めてきた時に慌てたくはない。" />
+		<string id="FLT0000418" text="騎兵を連れて先行し、敵に見つかる前に敵を見つけ出せ。" />
+		<string id="FLT0000419" text="今夜は天幕に来い。次の一手についてお前の考えを聞きたい。" />
+		<string id="FLT0000420" text="この野営地の槍の半分はひびが入っている。鍛冶屋を働かせろ。" />
+		<string id="FLT0000421" text="足りない物を見つけてこい。どこから手に入れたかは言わんでいい。" />
+		<string id="FLT0000422" text="話をつけるべき村長たちがいる。誰の旗が彼らを守っているのか思い出させてやれ。" />
+		<string id="FLT0000423" text="品物は公正に売れ。我が野営地で兵たちがぼったくられるのは許さん。" />
+		<string id="FLT0000424" text="何か役に立つことを見つけろ。さもなくば私が見つけてやる。" />
+		<string id="FLT0000425" text="少し考えさせてください、閣下。" />
+		<string id="FLT0000426" text="あまり長くは待たんぞ。数日後にまた尋ねる。" />
+		<string id="FLT0000427" text="{SAS_SETTLEMENT}を訪れる" />
+		<string id="FLT0000428" text="野営地を離れられるのはティア{TIER}以上の兵士だけだ。" />
+		<string id="FLT0000429" text="斥候" />
+		<string id="FLT0000430" text="補給係" />
+		<string id="FLT0000431" text="軍医" />
+		<string id="FLT0000432" text="技師" />
+		<string id="FLT0000433" text="一等航海士" />
+		<string id="FLT0000434" text="航海士" />
+		<string id="FLT0000435" text="{HOLDER}がすでに部隊の{ROLE}を務めている。" />
+		<string id="FLT0000436" text="{LORD}のほうが{ROLE}として優れている（{SKILL}：{LORD_SKILL}、あなたは{PLAYER_SKILL}）。" />
+		<string id="FLT0000437" text="この部隊に{ROLE}は必要ない。" />
+		<string id="FLT0000438" text="{REASON}雑役に戻された。" />
+		<string id="FLT0000439" text="一等航海士：乗組員の規律を保ち、船体を修繕する。{newline}経験値：甲板長、船の損傷と修理から。" />
+		<string id="FLT0000440" text="航海士：針路を定め、風を読む。{newline}経験値：船長、航海中に。" />
+		<string id="FLT0000441" text="出航前に索具と船体を点検しろ。海上での浸水は御免だ。" />
+		<string id="FLT0000442" text="針路を定めろ。天候が崩れる前に上陸したい。" />
+		<string id="FLT0000443" text="[役職] 船と乗組員の規律を守りたいです。" />
+		<string id="FLT0000444" text="[役職] 海上で針路を定めたいです。" />
+		<string id="FLT0000445" text="実際の効果：領主の部隊は、あなたの偵察スキルと斥候のパークで移動し、敵を発見し、足跡を読む。" />
+		<string id="FLT0000446" text="実際の効果：領主の部隊は、食料の消費、兵の給料、戦闘時の士気にあなたの執事スキルと補給係のパークを用いる。" />
+		<string id="FLT0000447" text="実際の効果：領主の部隊はあなたの医術スキルと軍医のパークを用いるため、兵が戦死せず負傷で済むことが増える。" />
+		<string id="FLT0000448" text="実際の効果：領主の部隊は、攻城兵器の建造と攻城戦にあなたの工学スキルと技師のパークを用いる。" />
+		<string id="FLT0000449" text="実際の効果：領主の船はあなたの甲板長スキルと一等航海士のパークを用いる。船の損傷と修理から甲板長の経験値を得る。" />
+		<string id="FLT0000450" text="実際の効果：領主の部隊は海上であなたの船長スキルと航海士のパークを用いる。航海中に船長の経験値を得る。" />
+		<string id="FLT0000451" text="実際の効果：領主の兵はあなたの教練により毎日経験値を得る。あなたは毎日統率の経験値を得る。" />
+		<string id="FLT0000452" text="訓練のみで部隊への効果はない：毎日{SKILL}の経験値。" />
+		<string id="FLT0000453" text="あなたの{SKILL}：{PLAYER_SKILL}。{LORD}：{LORD_SKILL}。" />
+		<string id="FLT0000454" text="ティア{TIER}が必要。" />
+		<string id="FLT0000455" text="{SKILL}{VALUE}が必要。" />
+		<string id="FLT0000456" text="領主との関係{VALUE}が必要。" />
+		<string id="FLT0000457" text="領主との関係か魅力がもっと必要。" />
+		<string id="FLT0000458" text="入隊兵士の給料" />
+		<string id="FLT0000459" text="{LORD}のクランはあなたの給料を払えない。" />
+		<string id="FLT0000460" text="{PAYER}はあなたに支払うべき{AMOUNT}デナルを払えない。" />
+		<string id="FLT0000461" text="兵役日数" />
+		<string id="FLT0000462" text="この撃破で+{GOLD}デナル。撃破数：{KILLS}、勝利後の支払額：{TOTAL}デナル。" />
+		<string id="FLT0000463" text="戦いに敗れた。あなたが倒した{KILLS}人の敵に報酬を払う者はいない。" />
+		<string id="FLT0000464" text="{HERO}、お前が敵の隊列を切り裂くのを見ていたぞ。{KILLS}人がお前の手にかかって倒れた。お前が我が旗の下にいることを誇りに思う。この{GOLD}{COIN}を受け取れ。一枚残らずお前が稼いだものだ。" />
+		<string id="FLT0000465" text="{HERO}！今日は{KILLS}人の敵がお前の手で倒れたな。{LORD}様がご自身の目でご覧になって、お前を誇りに思っておられる。お前の取り分を届けるよう言いつかった。{GOLD}{COIN}だ。一枚残らずお前が稼いだものだ。" />
+		<string id="FLT0000466" text="務めを果たしたまでです。" />
+		<string id="FLT0000467" text="今夜の最初の一杯は俺のおごりだ。" />
+		<string id="FLT0000468" text="この試合で+{GOLD}デナル。勝利数：{KILLS}、訓練終了時の支払額：{TOTAL}デナル。" />
+		<string id="FLT0000469" text="兵たちは今日はもう訓練を済ませた。明日また来い。" />
+		<string id="FLT0000470" text="傷がひどくて訓練できない。" />
+		<string id="FLT0000471" text="{LORD}はこの戦いの報酬として、あなたの給料に{GOLD}デナルを上乗せした。" />
+		<string id="FLT0000472" text="兵卒" />
+		<string id="FLT0000473" text="兵士" />
+		<string id="FLT0000474" text="伍長" />
+		<string id="FLT0000475" text="軍曹" />
+		<string id="FLT0000476" text="古参兵" />
+		<string id="FLT0000477" text="隊長" />
+		<string id="FLT0000478" text="勇士" />
+		<string id="FLT0000479" text="階級" />
+		<string id="FLT0000480" text="{ICON}[ティア{TIER}] {RANK}" />
+		<string id="FLT0000481" text="" />
+		<string id="FLT0000482" text="現在の階級で許可" />
+		<string id="FLT0000483" text="上の階級で解放" />
+		<string id="FLT0000484" text="{RANK}：{TEXT}" />
+		<string id="FLT0000485" text="給料と装備：階級ごとに上がる日給と、自分のティアまでの兵の装備を武器鍛冶から受け取れる。" />
+		<string id="FLT0000486" text="拠点への訪問：野営地を離れ、領主の町や城、村を訪れられる。" />
+		<string id="FLT0000487" text="仲間：領主の部隊に最大{COUNT}人の仲間を置ける。給料は自分の財布から払う。" />
+		<string id="FLT0000488" text="軍曹の任務：領主の兵を教練する（兵は毎日経験値、あなたは統率の経験値）。統率と領主の信頼が必要。" />
+		<string id="FLT0000489" text="参謀の任務：毎日戦術の経験値。戦術と領主の信頼が必要。" />
+		<string id="FLT0000490" text="士官：隊列を指揮して戦闘前に選び、船の舵を取り、町や村で兵を募集し、外交官の任務を願い出て、クランの上限いっぱいまで仲間を抱えられる。" />
+		<string id="FLT0000491" text="勇士：すべての兵と領主の貴族兵の装備を武器鍛冶から受け取れる。" />
+		<string id="FLT0000492" text="" />
+		<string id="FLT0000493" text="領主の天幕からお達しが来た。お前は隊列を守り、逃げ出さなかった。大抵の新兵にはそれすらできん。今日からお前はただの徴集兵じゃない。鍛冶屋に行け。ボロ切れよりましな物をもらう資格がある。" />
+		<string id="FLT0000494" text="大したもんだな。兵たちもお前を褒めているし、俺もそうだ。命令が下った。お前は階級が上がる。刀鍛冶と防具職人のところで新しい装備を受け取れ。調子に乗るなよ。" />
+		<string id="FLT0000495" text="お前がまともに盾も構えられなかった頃を覚えているぞ。今やこの旗のために幾度も血を流し、今日から熟練兵の仲間入りだ。鍛冶屋がちゃんとした装備を整えてくれる。俺を誇らせてくれよ。" />
+		<string id="FLT0000496" text="隊列が揺らぐと、若い連中はもうお前を頼りにしている。俺も見たし、領主様もご覧になった。お前は今やこの部隊の古参兵だ。鍛冶屋へ行け。装備は地位に見合ったものであるべきだ。いつかお前は俺より上の階級になるかもしれんな。" />
+		<string id="FLT0000497" text="ありがとうございます。決して期待を裏切りません。" />
+		<string id="FLT0000498" text="こうした知らせは普通もっと上の階級の兵士が伝えるものだが、今、我が部隊にお前より上の者はいない。だから例外として、私が直々に伝える。" />
+		<string id="FLT0000499" text="よく聞け。これはどんな剣よりも重要なことだ。士官はただ旗に従うだけではない。旗の下で兵を率いるのだ。戦いでは自らの隊列を指揮し、戦いの前に配置を選ぶ。海では船の舵を取ることもできる。配下の兵の命は今やお前の手の中にある。安易に無駄にするな。" />
+		<string id="FLT0000500" text="町や村で兵を募集することも、私に外交官の任務を願い出ることも、仲間や身内の従者を存分に集めることもできる。彼らの給料はお前自身の財布から出る。" />
+		<string id="FLT0000501" text="それともう一つ。お前は野営地を離れる権利を得た。領主様の部隊が町や城、村に立ち寄ったら、一人で入っていい。ただし行軍前には戻れよ。" />
+		<string id="FLT0000502" text="お前は野営地を離れてよいという私の信頼も得た。町や城、村に立ち寄った時は、一人で訪れてよい。行軍前には戻れ。" />
+		<string id="FLT0000503" text="領主様は、お前が信頼する剣を自分で隊列に連れてきてもいいとおっしゃっている。仲間だ、いいか、給料は領主様じゃなく、お前の財布から出るんだぞ。" />
+		<string id="FLT0000504" text="信頼できる剣があるなら、自分の仲間を我が隊列に連れてきてよい。その給料はお前自身の財布から出る。" />
+		<string id="FLT0000505" text="それに、もう一人仲間をそばに置いていいぞ。これまでどおり自腹でな。" />
+		<string id="FLT0000506" text="もう一人仲間をそばに置いてもよい。給料はこれまでどおりお前の財布から払え。" />
+		<string id="FLT0000507" text="これでお前は領主様に軍曹の任務を願い出られる。新兵の教練だ。しっかりした声と領主様の信頼が要るが、新兵どもにはお前みたいな奴が必要だ。" />
+		<string id="FLT0000508" text="これからは軍曹の任務を願い出て、新兵を教練してよい。彼らを率いられると示せば、任せてやろう。" />
+		<string id="FLT0000509" text="戦術の腕が十分なら、領主様はお前を参謀として作戦卓のそばに置きたがるかもしれんぞ。" />
+		<string id="FLT0000510" text="戦術の才があるなら、我が参謀の一人として仕えることを願い出てよい。" />
+		<string id="FLT0000511" text="また食い扶持が一人増えたか。お前は隊の最後尾を歩き、便所の穴を掘り、言われたとおりにするのだ。長生きできれば、何か学べるかもしれんぞ。" />
+		<string id="FLT0000512" text="噂は聞いている。隊列を守れる兵士はパン代に見合う。お前を使ってやろう。" />
+		<string id="FLT0000513" text="お前ほどの者が我が隊列に？断るのは愚か者だけだ。我が兵たちはお前から多くを学べるだろう。" />
+		<string id="FLT0000514" text="矢が飛び交う中で踏みとどまれば、我が旗の下でうまくやっていけるだろう。" />
+		<string id="FLT0000515" text="英雄は要らん。必要なのは、給料を受け取れるまで生き延びる兵士だ。" />
+		<string id="FLT0000516" text="私は部下の面倒を見る。よく仕えれば、飢えることは決してない。" />
+		<string id="FLT0000517" text="お前に払う1デナルは、剣に使えない1デナルだ。それに見合う働きをしろ。" />
+		<string id="FLT0000518" text="決して私を見捨てて脱走しないと誓え。そうすればその言葉を信じよう。" />
+		<string id="FLT0000519" text="お前が以前何をしていたかは気にせん。ただ私から盗むな。" />
+		<string id="FLT0000520" text="我らは負傷者を置き去りにはしない。それを忘れなければ、戦友たちもお前を忘れないだろう。" />
+		<string id="FLT0000521" text="脱走兵は縛り首だ。それを覚えておけば、うまくやっていけるだろう。" />
+		<string id="FLT0000522" text="私は帳簿を細かくつけている。お前には取り決めたとおりの額を払う。1デナルたりとも多くはない。" />
+		<string id="FLT0000523" text="話はここまでだ。行軍は待ってくれん。" />
+		<string id="FLT0000524" text="お前の階級の標準給料は1日{WAGE}{COIN}、兵役期間は{TERM}日だ。" />
+		<string id="FLT0000525" text="承知しました。お仕えする準備はできています。" />
+		<string id="FLT0000526" text="標準給料ですか？私にはもっと価値があります。" />
+		<string id="FLT0000527" text="では我が戦団へようこそ。他の者たちと隊列に加われ。" />
+		<string id="FLT0000528" text="はっ！新兵にしては威勢のいい口をきく。よかろう、兵役期間が終わるまで1日{RAISE}{COIN}上乗せしてやる。それに見合う働きをしろよ。" />
+		<string id="FLT0000529" text="良い兵士はなかなか見つからん。兵役期間が終わるまで、1日{RAISE}{COIN}上乗せしよう。" />
+		<string id="FLT0000530" text="お前ほどの者なら、兵役期間が終わるまで1日{RAISE}{COIN}上乗せしてやれる。" />
+		<string id="FLT0000531" text="調子に乗るなよ、新兵。標準給料だ。嫌なら去れ。" />
+		<string id="FLT0000532" text="断る。標準給料はお前の階級の兵士なら誰もが受け取る額だ。嫌なら去れ。" />
+		<string id="FLT0000533" text="お前のことは買っているが、私の金庫にも限りがある。標準給料だ。嫌なら去れ。" />
+		<string id="FLT0000534" text="では標準給料で結構です。" />
+		<string id="FLT0000535" text="では別の領主を探します。" />
+		<string id="FLT0000536" text="給料を上げていただけるなら、再び契約します。" />
+		<string id="FLT0000537" text="成功の確率：{CHANCE}%" />
+		<string id="FLT0000538" text="交渉した給料" />
+		<string id="FLT0000539" text="私に話があるのか、{HERO}？" />
+		<string id="FLT0000540" text="閣下、お役御免を願い出ます。" />
+		<string id="FLT0000541" text="私の金を受け取ったばかりで、もう去りたいだと？お前は{TERM}日の契約を結んだのだ。持ち場に戻れ、兵士。" />
+		<string id="FLT0000542" text="お前は兵役期間が終わるまで仕えると誓った。あと{DAYS}日だ。早く抜けたいなら、お前の食い扶持と訓練にかかった費用を返してもらおう。{AMOUNT}{COIN}だ。" />
+		<string id="FLT0000543" text="兵役期間がまだ{DAYS}日残っている士官を手放すのは痛い。お前には願い出る権利がある。どうしてもと言うなら行け。だが、このことは忘れんぞ。" />
+		<string id="FLT0000544" text="金はここにあります。除隊させてください。" />
+		<string id="FLT0000545" text="では兵役期間を全うします。" />
+		<string id="FLT0000546" text="ありがとうございます、閣下。お暇いたします。" />
+		<string id="FLT0000547" text="考え直しました。残ります。" />
+		<string id="FLT0000548" text="{AMOUNT}{COIN}を持っていない。" />
+		<string id="FLT0000549" text="兵役記録" />
+		<string id="FLT0000550" text="次の階級：{RANK}、あと{XP}経験値" />
+		<string id="FLT0000551" text="最高階級に到達" />
+		<string id="FLT0000552" text="兵役期間：残り{DAYS}日" />
+		<string id="FLT0000553" text="兵役期間：満了" />
+		<string id="FLT0000554" text="評判" />
+		<string id="FLT0000555" text="他の王国" />
+		<string id="FLT0000556" text="この領主のもとに再び入隊すると、前回その領主のもとで就いていた階級から始まる。王国での評判が十分なら、さらに上の階級になる。脱走兵として去ると階級が1つ下がる。" />
+		<string id="FLT0000557" text="最高階級に達し、{KINGDOM}での評判が「{VALUED}」、{LORD}からの評判が「{FAVOURED}」になると、その王国の君主から臣従を申し出られる。" />
+		<string id="FLT0000558" text="海の上では逃げ場がない。" />
+		<string id="FLT0000559" text="{LORD}の野営地からこっそり抜け出す。気づかれずに逃げられる確率：{CHANCE}%。捕まっても捕まらなくても、{FACTION}はあなたに脱走兵の烙印を押す。" />
+		<string id="FLT0000560" text="誰にも見られずに野営地を抜け出すつもりだ。{LORD}の歩哨に捕まれば、本人の前で申し開きをすることになる。実行するか？" />
+		<string id="FLT0000561" text="誰にも見られずに野営地を抜け出した。{FACTION}はあなたを脱走兵として記憶するだろう。" />
+		<string id="FLT0000562" text="{HERO}。お前が野営地から見えなくなる前に、歩哨どもが引きずり戻してきた。何か申し開きはあるか？" />
+		<string id="FLT0000563" text="弁解の余地もございません、閣下。" />
+		<string id="FLT0000564" text="誰しも一度はつまずくものだ。鞭打ちを受け、愚行の代償を払い、階級を失ってもらう。その上で仕えるのだ。私に後悔させるなよ。" />
+		<string id="FLT0000565" text="我が軍よりましな軍でも脱走兵は縛り首だ。鎖につながれて朽ちるだけで済むことを幸運と思え。こいつを連れて行け！" />
+		<string id="FLT0000566" text="一度は許した。二度は許さん。こいつを連れて行け！" />
+		<string id="FLT0000567" text="鞭打ちを受け、{HP}のHPを失った。" />
+		<string id="FLT0000568" text="{AMOUNT}{COIN}の罰金を支払った。" />
+		<string id="FLT0000569" text="{RANK}に降格された。" />
+		<string id="FLT0000570" text="海上では不可能。" />
+		<string id="FLT0000571" text="{BANDITS}をおびき寄せて追わせるため、単騎でそちらへ向かう。" />
+		<string id="FLT0000572" text="{BANDITS}が囮に食いついた！奴らを背後に引き連れて{LORD}の部隊へ駆け戻る。" />
+		<string id="FLT0000573" text="{BANDITS}が囮に食いつき、追ってきている。" />
+		<string id="FLT0000574" text="{BANDITS}を{LORD}の部隊のど真ん中へ誘い込んだ。" />
+		<string id="FLT0000575" text="{BANDITS}に追いつかれた。振り切って{LORD}の部隊まで戻ったが、{HP}のHPを失った。" />
+		<string id="FLT0000576" text="諦めて引き返す" />
+		<string id="FLT0000577" text="諦めて{LORD}の部隊へ引き返した。" />
+		<string id="FLT0000578" text="{BANDITS}は追跡を諦めた。{LORD}の部隊へ引き返した。" />
+		<string id="FLT0000579" text="囮として出撃を任されるのはティア{TIER}以上の兵士だけだ。" />
+		<string id="FLT0000580" text="囮役：単騎で出撃し、近くの盗賊を領主の軍へおびき寄せる。" />
+		<string id="FLT0000581" text="それに、速い馬と度胸があるなら、今後は囮として出撃できるぞ。近くの盗賊に姿を見せて追わせれば、あとは領主様の兵がやってくれる。" />
+		<string id="FLT0000582" text="囮として出撃することも許そう。盗賊が近くに潜んでいたら姿を見せ、我らのもとまで追わせろ。我が兵が片付ける。" />
+		<string id="FLT0000583" text="{LORD}の騎兵{RIDERS}騎と共に{TARGET}を攻撃しに出撃する。" />
+		<string id="FLT0000584" text="騎兵と共に{LORD}の部隊へ戻る。" />
+		<string id="FLT0000585" text="出撃を中止する" />
+		<string id="FLT0000586" text="出撃を中止した。騎兵はあなたと共に{LORD}の部隊へ戻る。" />
+		<string id="FLT0000587" text="{LORD}の部隊が戦闘中だ。出撃を中止し、騎兵と共に戻る。" />
+		<string id="FLT0000588" text="騎兵は{LORD}の部隊に合流した。" />
+		<string id="FLT0000589" text="{LORD}の部隊が拠点にいる間は不可能。" />
+		<string id="FLT0000590" text="そのような襲撃で騎兵を率いることを任されるのはティア{TIER}以上の兵士だけだ。" />
+		<string id="FLT0000591" text="村人襲撃：領主の騎兵を率いて、街道の敵の村人を襲う。" />
+		<string id="FLT0000592" text="隊商襲撃：領主の騎兵を率いて、敵の隊商を襲う。" />
+		<string id="FLT0000593" text="それに領主様はもうお前に騎兵を任せてくださる。敵の村人が近くの街道にいたら、数騎を率いて捕らえに行けるぞ。" />
+		<string id="FLT0000594" text="我が騎兵もお前に任せよう。敵の村人が近くを通りかかったら、騎兵を連れて襲いかかれ。" />
+		<string id="FLT0000595" text="今度は敵の隊商もだ。近くを通りかかったら、領主様の騎兵を率いて襲撃できるぞ。" />
+		<string id="FLT0000596" text="敵の隊商が近くを通りかかった時も、我が騎兵を率いて襲ってよい。" />
+		<string id="FLT0000597" text="これ以上申し上げることはありません、閣下。" />
+		<string id="FLT0000598" text="はっ！それは簡単には退けられん言い分だな。[if:convo_calm_friendly]" />
+		<string id="FLT0000599" text="ふむ。一理あるな。[if:convo_thinking]" />
+		<string id="FLT0000600" text="黙れ！私を愚か者だと思っているのか？[if:convo_stern]" />
+		<string id="FLT0000601" text="もうよい！聞きたいことは全部聞いた。[if:convo_stern]" />
+		<string id="FLT0000602" text="私の忍耐を試すつもりか。値切り交渉はもう終わりだ！[if:convo_stern]" />
+		<string id="FLT0000603" text="断る。{FAIL_LINE}[if:convo_grave]" />
+		<string id="FLT0000604" text="もうよい！市場の魚売り女のように値切りおって。標準給料だ。まだそれを出してやるだけ幸運と思え。[if:convo_stern]" />
+		<string id="FLT0000605" text="3回の議論。うまく進むほど昇給額が大きくなる（{MIN}～{MAX}%）。説得できなければ関係{FAIL}、失言すれば{BLUNDER}。" />
+		<string id="FLT0000606" text="我が士官たちはすでに大抵の騎士の息子より良い給料をもらっている。これ以上何が欲しいのだ？[if:convo_thinking]" />
+		<string id="FLT0000607" text="我が隊列の古参兵は皆、自分は給料の倍の価値があると言い張る。お前は何が違うのだ？[if:convo_thinking]" />
+		<string id="FLT0000608" text="お前はまだ私のために血を流していない。野営地に迷い込んでくる次の農家の小僧より多く払う理由がどこにある？[if:convo_thinking]" />
+		<string id="FLT0000609" text="口先だけだな。そんな話は聞き飽きた。" />
+		<string id="FLT0000610" text="隊列が揺らいだ時に誰が踏みとどまったか、軍曹たちに聞いてください。私は戦いが最も激しい所で戦います。" />
+		<string id="FLT0000611" text="兵たちは私の言うことを聞きます。私に十分払えば、良い働きは報われると彼らにもわかるでしょう。" />
+		<string id="FLT0000612" text="優れた兵士に報いる領主が兵に困ることはありません。兵たちは焚き火を囲んで噂をするものです、閣下。" />
+		<string id="FLT0000613" text="私の金庫はお前が思うより乏しい。お前に使う1デナルは、兵のパンに使えない1デナルなのだ。[if:convo_grave]" />
+		<string id="FLT0000614" text="私は帳簿を細かくつけている。この昇給がどうやって元を取るのか示してみせろ。[if:convo_thinking]" />
+		<string id="FLT0000615" text="戦は兵よりも速く金を食い潰す。なぜお前にこれ以上使わねばならん？[if:convo_thinking]" />
+		<string id="FLT0000616" text="それで私の金庫は満たされん。" />
+		<string id="FLT0000617" text="私に数デナル多く払うほうが、私の代わりの兵を訓練するよりずっと安くつきます。" />
+		<string id="FLT0000618" text="私の価値に見合う額を払っていただければ、略奪品と身代金でその倍は稼いでみせます。" />
+		<string id="FLT0000619" text="他の領主からも誘いを受けています、閣下。それに見合うものがあれば、私は閣下の旗の下に残りたいのです。" />
+		<string id="FLT0000620" text="お前に払う額は、お前の階級の兵全員に払わねばならん。えこひいきはせんぞ。[if:convo_thinking]" />
+		<string id="FLT0000621" text="お前の給料を上げれば、明朝には野営地の半分が手を差し出して私の天幕に押しかけてくる。[if:convo_thinking]" />
+		<string id="FLT0000622" text="断る。そんな前例は作らん。" />
+		<string id="FLT0000623" text="ならば彼らにも私のように稼がせればよいのです。最も優れた者を昇給させれば、他の者ももっと奮闘するでしょう。" />
+		<string id="FLT0000624" text="えこひいきではなく、私の階級に対する給料とお考えください。帳簿はきれいなままで、兵たちには贈り物ではなく規則と映ります。" />
+		<string id="FLT0000625" text="では私たちだけの秘密にしておきましょう。決して自慢しないとお約束します。" />
+		<string id="FLT0000626" text="よかろう、言い分はわかった。兵役期間が終わるまで1日{RAISE}{COIN}上乗せしよう。それで満足か？[if:convo_thinking]" />
+		<string id="FLT0000627" text="承知しました、閣下。" />
+		<string id="FLT0000628" text="私にはそれ以上の価値があります。閣下もご存じのはずです。" />
+		<string id="FLT0000629" text="では決まりだ。新しい給料で、もう一期我が旗の下で務めよ。[if:convo_calm_friendly]" />
+		<string id="FLT0000630" text="議論を続ける：あと1回。良い答えなら提示額が上がり、失言すれば提示を失い、関係が{BLUNDER}下がる。" />
+		<string id="FLT0000631" text="お聞きください、閣下。もっと良い別れ方があります。" />
+		<string id="FLT0000632" text="私の答えは変わらん。条件は伝えたとおりだ。[if:convo_grave]" />
+		<string id="FLT0000633" text="もうよい！持ち場に戻れ。{DAYS}日の間、この件で私を煩わせるな。[if:convo_stern]" />
+		<string id="FLT0000634" text="3回の議論。勝てば関係{RELATION}の代わりに領主の好意を得て去れる。兵役期間中に1回のみ。失言すると関係が{BLUNDER}下がり、{DAYS}日間は願い出られなくなる。" />
+		<string id="FLT0000635" text="3回の議論。勝てば支払いなしで去れる。兵役期間中に1回のみ。失言すると関係が{BLUNDER}下がり、{DAYS}日間は願い出られなくなる。" />
+		<string id="FLT0000636" text="よかろう。私の祝福と共に行け。お前が自分の兵を持った時には、この家を快く思い出してくれ。[if:convo_calm_friendly]" />
+		<string id="FLT0000637" text="よかろう。お前は誠実に仕えてくれた。行け、金は取っておけ。[if:convo_calm_friendly]" />
+		<string id="FLT0000638" text="戦役の最中に士官が去れば、野営地全体が動揺する。兵たちは理由を問うだろう。[if:convo_thinking]" />
+		<string id="FLT0000639" text="お前はあと{DAYS}日の契約を結んでいる。兵士は約束を守るものだ。さもなくば兵士ではない。[if:convo_thinking]" />
+		<string id="FLT0000640" text="誓いは誓いだ。" />
+		<string id="FLT0000641" text="私は仕えた日々、毎日約束を守ってきました。お願いしたいのは約束を破らせてもらうことではなく、約束から解いていただくことです。" />
+		<string id="FLT0000642" text="故郷から知らせが届きました、閣下。家族が私を必要としているのです。そうでなければお願いなどしません。" />
+		<string id="FLT0000643" text="私の穴は日暮れまでに埋まります。後を継ぐ兵たちは私が鍛えておきました。" />
+		<string id="FLT0000644" text="お前を士官に育てるのに何年もかけたのだ。その償いは誰がする？[if:convo_grave]" />
+		<string id="FLT0000645" text="お前の食い扶持と訓練には{AMOUNT}{COIN}かかった。お前が去るなら、誰がそれを返すのだ？[if:convo_grave]" />
+		<string id="FLT0000646" text="大言壮語では帳尻は合わん。" />
+		<string id="FLT0000647" text="私が持ち帰った略奪品と、閣下にもたらした身代金を数えてください。その借りは十分以上に返しています。" />
+		<string id="FLT0000648" text="寛大な領主は、穏便に去らせた兵の一人ひとりに覚えられます。そんな旗のもとには兵が集まるものです。" />
+		<string id="FLT0000649" text="閣下のために戦ったすべての戦いで、その借りは血で返しました。" />
+		<string id="FLT0000650" text="では、またお前の剣が必要になったら？[if:convo_thinking]" />
+		<string id="FLT0000651" text="約束など安いものだ。" />
+		<string id="FLT0000652" text="その時はお知らせください、駆けつけます。誓ってお約束します。" />
+		<string id="FLT0000653" text="その時は、自らの兵を従えて備えている私をご覧になるでしょう。" />
+		<string id="FLT0000654" text="ここから海岸までのあらゆる酒場で閣下のことを褒めて回ります。良い兵士たちが閣下の旗を求めて集まるでしょう。" />
+		<string id="FLT0000655" text="お聞きください、閣下。お願いです。" />
+		<string id="FLT0000656" text="口が達者だな。そして私はお前を信じる気になった。階級は失うが、命と財布は残してやる。私に後悔させるなよ。[if:convo_calm_friendly]" />
+		<string id="FLT0000657" text="脱走に加えて嘘と言い訳か？もう十分だ。こいつを連れて行け！[if:convo_stern]" />
+		<string id="FLT0000658" text="3回の議論。領主の慈悲深さと、あなたへの評価が影響する。勝てば鞭打ち、罰金、1階級降格で赦される。見事に論じれば降格のみ。失敗すれば牢獄行きだ。" />
+		<string id="FLT0000659" text="我が野営地では、脱走兵は最寄りの木に吊るされる。縄を待たせる理由を一つでも言ってみろ。[if:convo_stern]" />
+		<string id="FLT0000660" text="自分の兵を罰するのは本意ではない。だがお前は我が旗の下で誓いを立て、夜陰に乗じてそれを破った。なぜだ？[if:convo_grave]" />
+		<string id="FLT0000661" text="お前は我が旗の下で誓いを立て、夜陰に乗じてそれを破った。なぜだ？[if:convo_grave]" />
+		<string id="FLT0000662" text="それでは何も変わらん。" />
+		<string id="FLT0000663" text="弁解の余地もございません、閣下。一夜だけ恐怖に負けてしまい、恥じております。" />
+		<string id="FLT0000664" text="逃げたのではありません、閣下。道を偵察しに出て、暗闇で道に迷ったのです。" />
+		<string id="FLT0000665" text="私が閣下の傍らでどう戦ったか、兵たちに聞いてください。一夜の過ちでそのすべてが帳消しになるわけではありません。" />
+		<string id="FLT0000666" text="これを見逃せば、次の新月までに野営地の半分がいなくなる。兵たちに何と言えというのだ？[if:convo_thinking]" />
+		<string id="FLT0000667" text="兵たちには弱さとしか映らん。" />
+		<string id="FLT0000668" text="私を罰し、そして助命したとお伝えください。兵たちは正義と慈悲の両方を見て、ますます閣下に従うでしょう。" />
+		<string id="FLT0000669" text="閣下は訓練された兵が不足しています。縄は兵士を一人失わせますが、鞭なら何も失いません。" />
+		<string id="FLT0000670" text="吊るされた男は誰のためにも戦えません、閣下。剣で償わせてください。" />
+		<string id="FLT0000671" text="では、なぜ私が再びお前を信用せねばならん？[if:convo_thinking]" />
+		<string id="FLT0000672" text="信頼は勝ち取るもので、乞うものではない。" />
+		<string id="FLT0000673" text="ここで、閣下の兵たちの前で約束するからです。もし再び破ったなら、閣下ご自身の手で私を打ち砕いてください。" />
+		<string id="FLT0000674" text="次の戦いで私を最前列に置いてください。もし怯んだら、閣下ご自身の手で私を吊るしてくださって構いません。" />
+		<string id="FLT0000675" text="この野営地で他に誰が逃げるつもりか知っているからです。私を助けていただければ、その者たちの名をお教えします。" />
+		<string id="FLT0000676" text="{LORD}はあと{DAYS}日間、除隊の願いを聞き入れない。" />
+		<string id="FLT0000677" text="新兵：{RECRUIT}" />
+		<string id="FLT0000678" text="訓練の進捗：{PROGRESS} / {GOAL}" />
+		<string id="FLT0000679" text="残りの新兵：{LEFT}" />
+		<string id="FLT0000680" text="倒した相手：{KILLS}" />
+		<string id="FLT0000681" text="新兵を使って試合に勝ち、訓練を進めよ。先に新兵が全員倒されると任務は失敗となる。" />
+		<string id="FLT0000682" text="訓練完了。Tabキーで領主に報告する。" />
+		<string id="FLT0000683" text="新兵が全員倒れた。Tabキーで闘技場を去る。" />
+		<string id="FLT0000684" text="Tabキーで闘技場を去る（今去ると任務は失敗）" />
+		<string id="FLT0000685" text="あなたの持ち物は保管のため輜重隊に預けられる。領主に除隊を許された時に返却されるが、それ以外の形で兵役が終わった場合は失われる。" />
+		<string id="FLT0000686" text="兵を訓練する（{SAS_TRAINING_FEE}{SAS_COIN}）" />
+		<string id="FLT0000687" text="訓練するには健在な兵が最低{COUNT}人必要だ。" />
+		<string id="FLT0000688" text="闘技場の主に払う料金がない。" />
+		<string id="FLT0000689" text="闘技場の主が{FEE}{COIN}で砂地と刃を潰した練習用武器一式を貸してくれる。兵たちがあなたと仲間に挑み、未熟な者から順に出てくる。倒された者は皆負傷する。" />
+		<string id="FLT0000690" text="敵の領主はあなたを憎んでいる" />
+		<string id="FLT0000691" text="現在の領主および勢力との関係が悪化する" />
+		<string id="FLT0000692" text="領主のクランが王国を離れたため、入隊は取り消された" />
+		<string id="FLT0000693" text="自動訓練が有効。Hキーで操作を引き継ぐ。" />
+		<string id="FLT0000694" text="Tabキーで訓練を終了" />
+		<string id="FLT0000695" text="倒した相手：{KILLS}（あなた自身の撃破：{OWN}）" />
+		<string id="FLT0000696" text="残りの相手：{LEFT}" />
+		<string id="FLT0000697" text="獲得した金：{GOLD}デナル（訓練終了時に支払い）" />
+		<string id="FLT0000698" text="兵役経験値：{XP} / {MAX}" />
+		<string id="FLT0000699" text="追加の領主評判：+{REPUTATION} / +{MAX}" />
+		<string id="FLT0000700" text="{PLAYER}は{RANK}として{LORD}の部隊に入隊した。" />
+		<string id="FLT0000701" text="{PLAYER}は{LORD}の部隊で{RANK}に昇進した。" />
+		<string id="FLT0000702" text="{PLAYER}は{LORD}の部隊で{RANK}に降格された。" />
+		<string id="FLT0000703" text="{PLAYER}は{LORD}の部隊で新たな任務に就いた。" />
+		<string id="FLT0000704" text="{PLAYER}は戦いの最中に{OLD_LORD}を見捨て、{LORD}の側に寝返った。" />
+		<string id="FLT0000705" text="{PLAYER}は{DAYS}日の勤めを終え、{RANK}として名誉ある形で{LORD}の軍務を退いた。" />
+		<string id="FLT0000706" text="{PLAYER}は{DAYS}日の軍務の後、{LORD}の部隊から脱走した。" />
+		<string id="FLT0000707" text="{PLAYER}は{LORD}の部隊から脱走しようとして捕まり、投獄された。" />
+		<string id="FLT0000708" text="{LORD}は任期満了前に{PLAYER}を除隊させた。" />
+		<string id="FLT0000709" text="{PLAYER}は{FACTION}の臣下となるため、{LORD}の部隊を離れた。" />
+		<string id="FLT0000710" text="{PLAYER}は{FACTION}の君主からの臣従の申し出に応じるため、{LORD}の部隊を離れた。" />
+		<string id="FLT0000711" text="{LORD}の死により、{PLAYER}の軍務は終わった。" />
+		<string id="FLT0000712" text="{LORD}が捕らえられたことで、{PLAYER}の軍務は終わった。" />
+		<string id="FLT0000713" text="{PLAYER}は捕虜となり、{LORD}の部隊での軍務は終わった。" />
+		<string id="FLT0000714" text="{LORD}の氏族が王国を離れたことで、{PLAYER}の軍務は終わった。" />
+		<string id="FLT0000715" text="{PLAYER}の{LORD}の部隊での軍務は{DAYS}日で終わった。" />
+		<string id="FLT0000716" text="{PLAYER}は{LORD}の部隊が野盗の待ち伏せを撃退するのを助けた。" />
+		<string id="FLT0000717" text="{PLAYER}は{LORD}の部隊を襲った野盗の待ち伏せで戦ったが、野盗が勝利した。" />
+		<string id="FLT0000718" text="{PLAYER}は{LORD}が{SETTLEMENT}から密猟者を追い払うのを助けた。" />
+		<string id="FLT0000719" text="{SETTLEMENT}の密猟者たちが{LORD}の兵と{PLAYER}を打ち負かした。" />
+		<string id="FLT0000720" text="{PLAYER}は{LORD}の部隊が{SETTLEMENT}を恐喝していた脱走兵を壊滅させるのを助けた。" />
+		<string id="FLT0000721" text="{SETTLEMENT}を恐喝していた脱走兵が{LORD}の部隊と{PLAYER}を打ち負かした。" />
+		<string id="FLT0000722" text="{PLAYER}は{SETTLEMENT}で{HERO}のために{RIVAL}の一味との路地裏の戦いに勝った。" />
+		<string id="FLT0000723" text="{PLAYER}は{SETTLEMENT}で{HERO}のために{RIVAL}の一味と路地裏で戦い、敗れた。" />
+		<string id="FLT0000724" text="{PLAYER}は{SETTLEMENT}で{RIVAL}の一味と戦うという{HERO}の申し出を断った。" />
+		<string id="FLT0000725" text="{PLAYER}は{SETTLEMENT}にある{HERO}の店から{RIVAL}のごろつきを追い出した。" />
+		<string id="FLT0000726" text="{RIVAL}のごろつきが{PLAYER}を打ち負かし、{SETTLEMENT}にある{HERO}の店を荒らした。" />
+		<string id="FLT0000727" text="{PLAYER}は{SETTLEMENT}で{RIVAL}のごろつきに立ち向かう{HERO}への助力を断った。" />
+		<string id="FLT0000728" text="{PLAYER}は{SETTLEMENT}の闘技場で{LORD}の新兵を訓練した。" />
+		<string id="FLT0000729" text="{PLAYER}は{SETTLEMENT}の闘技場で{LORD}の新兵の訓練に失敗した。" />
+		<string id="FLT0000730" text="{PLAYER}は{SETTLEMENT}で新兵を訓練せよという{LORD}の命令を拒んだ。" />
+		<string id="FLT0000731" text="{PLAYER}は略奪された{SETTLEMENT}の村で見つけた孤児{CHILD}を引き取った。" />
+		<string id="FLT0000732" text="{PLAYER}は略奪された{SETTLEMENT}の村に孤児を置き去りにした。" />
+		<string id="FLT0000733" text="輜重隊に預けていた持ち物は失われた。" />
+		<string id="FLT0000734" text="対戦相手の順番を選択" />
+		<string id="FLT0000735" text="倒した相手が強いほど、得られる兵役経験値が多くなる。" />
+		<string id="FLT0000736" text="弱い順" />
+		<string id="FLT0000737" text="自分の階級から" />
+		<string id="FLT0000738" text="強い順" />
+		<string id="FLT0000739" text="はしご" />
+		<string id="FLT0000740" text="ランダム" />
+		<string id="FLT0000741" text="新兵のみ" />
+		<string id="FLT0000742" text="最も低いティアから始まり、ティアごとに上がっていく。" />
+		<string id="FLT0000743" text="まず自分の階級と同じティアの兵、次に上位ティア、その後に下位ティアが強い順に出る。" />
+		<string id="FLT0000744" text="最も高いティアから始まり、ティアごとに下がっていく。" />
+		<string id="FLT0000745" text="低いティアから順に各ティア一人ずつ出て、また一番下から繰り返す。" />
+		<string id="FLT0000746" text="すべてのティアの兵がランダムな順番で出る。" />
+		<string id="FLT0000747" text="ティア{TIER}までの兵のみ。英雄は出ない。" />
+		<string id="FLT0000748" text="ティア{TIER}以下の健康な兵がいない。" />
+		<string id="FLT0000749" text="その後に部隊の他の英雄が続き、領主は最後に出る。" />
+		<string id="FLT0000750" text="領主と部隊の他の英雄が先に出る。" />
+		<string id="FLT0000751" text="お前は任期を立派に勤め上げた。喜んで迎え入れよう。" />
+		<string id="FLT0000752" text="一度は手放してやった。軍の外の暮らしは性に合わなかったか？" />
+		<string id="FLT0000753" text="お前は夜中に我が陣営から逃げ出した。もう一度だけ機会をやろう。一度だけだ。" />
+		<string id="FLT0000754" text="お前は夜中に我が陣営から逃げ出した。縛り首にすべきところだが、槍が足りん。一歩でも踏み外せば、あの時吊るされていればと思うことになるぞ。" />
+		<string id="FLT0000755" text="前にお前が我が軍を去ろうとした時、部下たちが鎖につないで連れ戻した。私に後悔させるなよ。" />
+		<string id="FLT0000756" text="お前は戦の最中に敵に寝返った。そのために縛り首にすべきところだ。一歩でも道を外れれば、そうしてやる。" />
+		<string id="FLT0000757" text="私が捕らわれた時、兵たちは散り散りになり、お前もその一人だった。見知った顔に会えて嬉しいぞ。" />
+		<string id="FLT0000758" text="お前は死んだか、奴隷商人に売られたものと思っていた。生きていてくれて嬉しいぞ。" />
+		<string id="FLT0000759" text="前回は道を違えたな。また会えて嬉しいぞ。" />
+		<string id="FLT0000760" text="大して離れていなかったな。" />
+		<string id="FLT0000761" text="久しぶりだな。" />
+		<string id="FLT0000762" text="以前の階級、{RANK}のままだ。" />
+		<string id="FLT0000763" text="以前の階級{OLD_RANK}はもうない。{RANK}からやり直しだ。" />
+		<string id="FLT0000764" text="一度は己の判断に背いてお前を受け入れた。二度目の機会はない。こいつを連れて行け！" />
+		<string id="FLT0000765" text="捕まれば、{LORD}はあなたの言い分を聞かない。そのまま牢へ直行となる。" />
+		<string id="FLT0000766" text="{PERK} ({HERO})" />
+		<string id="FLT0000767" text="{PERK} ×{COUNT}" />
+		<string id="FLT0000768" text="{PERK}：名声+{AMOUNT}" />
+		<string id="FLT0000769" text="{PERK}：デナル+{AMOUNT}" />
+		<string id="FLT0000770" text="{PERK}：入隊経験値+{AMOUNT}" />
+		<string id="FLT0000771" text="{PERK}：{LORD}からの評価+{AMOUNT}" />
+		<string id="FLT0000772" text="{PERK}：{LORD}との関係+{AMOUNT}" />
+		<string id="FLT0000773" text="{PERK}：{LORD}の兵に経験値+{AMOUNT}" />
+		<string id="FLT0000774" text="{PERK}：追加スキル経験値（命中：{COUNT}回）" />
+		<string id="FLT0000775" text="Serve As Soldier：戦闘中、徒歩での近接攻撃の命中と撃破で得る兵役経験値が{PERCENT}%増える。" />
+		<string id="FLT0000776" text="Serve As Soldier：戦闘で秒速{SPEED}メートルより速く動く敵にクロスボウを命中させると、スキル経験値が2倍になる。" />
+		<string id="FLT0000777" text="Serve As Soldier：新兵訓練イベントで、味方の命中と撃破で得る訓練の進み具合が{PERCENT}%増える。" />
+		<string id="FLT0000778" text="Serve As Soldier：戦闘で{DISTANCE}メートル以上離れた敵に投擲武器を命中させると、スキル経験値が2倍になる。" />
+		<string id="FLT0000779" text="Serve As Soldier：給金交渉、脱走の弁明、除隊の嘆願での論拠が通りやすくなる。" />
+		<string id="FLT0000780" text="Serve As Soldier：軍曹の任務中、ティア{TIER}以上の領主の兵が毎日得る経験値が{XP}増える。" />
+		<string id="FLT0000781" text="Serve As Soldier：村で脱走兵または密猟者を倒すと、その村の名士1人との関係が+{RELATION}。" />
+		<string id="FLT0000782" text="Serve As Soldier：町の強盗イベントと敵対ギャングイベントの金、敵対ギャングイベントの悪事経験値が{PERCENT}%増える。" />
+		<string id="FLT0000783" text="{PERK}：{SKILL}経験値+{AMOUNT}" />
+		<string id="FLT0000784" text="{PERK}：訓練の進み具合+{AMOUNT}" />
+		<string id="FLT0000785" text="{PERK}：論拠が通りやすくなる" />
+		<string id="FLT0000786" text="そなたに城を与えることはできぬ。我が氏族の城は少なすぎる。身内を守る城壁を彼らから奪うつもりはない。" />
+		<string id="FLT0000787" text="今日はそなたに城を与えることはできぬ。我が氏族が手放せる城は、我が居城か、包囲されているか、既に約束済みか、評議会の裁定を待っている。" />
+		<string id="FLT0000788" text="兵役による名声：+{AMOUNT}" />
+		<string id="FLT0000789" text="あなたと仲間の撃破" />
+		<string id="FLT0000791" text="兵役経験値：+{XP}" />
+		<string id="FLT0000792" text="命中と撃破" />
+		<string id="FLT0000795" text="{NAME}との評判：+{AMOUNT}" />
+		<string id="FLT0000796" text="撃破報酬：{KILLS}人撃破で{GOLD}デナル、戦闘後に支払い" />
+		<string id="FLT0000797" text="撃破報酬没収：{KILLS}人撃破で{GOLD}デナル、戦闘に敗北" />
+		<string id="FLT0000798" text="撃破報酬：{KILLS}人撃破で{GOLD}デナル、{LORD}の側が勝った場合のみ支払い" />
+		<string id="FLT0000799" text="投擲武器で倒した英雄" />
+		<string id="FLT0000800" text="支払者" />
+		<string id="FLT0000801" text="{PERK}：戦利品から+{GOLD}デナル、戦闘後に支払い" />
+		<string id="FLT0000802" text="彼らが運んでいた価値" />
+		<string id="FLT0000803" text="あなたの取り分" />
+		<string id="FLT0000804" text="戦利品は{LORD}のものとなる。" />
+		<string id="FLT0000805" text="略奪した金、物資、捕虜、解放された兵はすべて{LORD}の部隊のものとなる。" />
+		<string id="FLT0000806" text="あなたの部下" />
+		<string id="FLT0000807" text="輜重隊から自分の持ち物を返してもらいたい。" />
+		<string id="FLT0000808" text="士官の特権だ。荷車にあったお前の物はこれで全部だ。" />
+		<string id="FLT0000809" text="士官の特権だ。荷車にあったお前の物はこれで全部だ。軍の支給品は兵役が終わるまで輜重隊に残しておく。" />
+		<string id="FLT0000810" text="輜重：武具職人のところで輜重隊から自分の持ち物を取り戻せる。" />
+		<string id="FLT0000811" text="無名" />
+		<string id="FLT0000812" text="面識あり" />
+		<string id="FLT0000813" text="信頼" />
+		<string id="FLT0000814" text="重用" />
+		<string id="FLT0000815" text="寵遇" />
+		<string id="FLT0000816" text="{NAME}：{AMOUNT} / {MAX}（{BAND}）" />
+		<string id="FLT0000817" text="あなたの撃破" />
+		<string id="FLT0000818" text="あなたが討ち取った敵領主" />
+		<string id="FLT0000819" text="仲間と兵による撃破" />
+		<string id="FLT0000820" text="戦闘に勝利" />
+		<string id="FLT0000821" text="より強い敵を相手に" />
+		<string id="FLT0000822" text="攻城戦に勝利" />
+		<string id="FLT0000823" text="あなたの貢献（取り分{PERCENT}%）" />
+		<string id="FLT0000824" text="次の階級：{RANK}、あと{XP}経験値と{LORD}からの評判「{BAND}」" />
+		<string id="FLT0000825" text="{HERO}、お前の手で{KILLS}人の敵が倒れた。その分として{GOLD}{COIN}の借りがある。だが我が金庫は空で、払ってやれぬ。このことは忘れん。お前には感謝しているし、お前の名は私の中で高く評価されていると約束しよう。" />
+		<string id="FLT0000826" text="{HERO}！今日は{KILLS}人の敵がお前の手で倒れたな。{LORD}様がご自身の目でご覧になった。お前の取り分は{GOLD}{COIN}になるはずだったが、金庫が空なのだ。代わりに感謝のお言葉を預かってきた。このことは忘れないとのことだ。" />
+		<string id="FLT0000827" text="わかりました。厳しい時世ですから。" />
+		<string id="FLT0000828" text="お前の兵は私の兵に加わる。士官の階級に達するまで、自分の兵は率いられん。" />
+		<string id="FLT0000829" text="士官の階級に達するまでは自分の兵を率いられない。あなたの兵は今後{LORD}の部隊で仕える。" />
+		<string id="FLT0000830" text="{HERO}はティア{TIER}で入隊した。{LORD}のもとで最後に就いていた階級だ。" />
+		<string id="FLT0000831" text="{HERO}はティア{TIER}で入隊した。{LORD}のもとで最後に就いていた階級より1つ下だ。前回の去り方は忘れられていない。" />
+		<string id="FLT0000832" text="3回の議論。勝てば領主は新たな部隊を編成し、あなたはそこに入隊する。負ければ{DAYS}日間はこの話に耳を貸さない。失言するとさらに関係が{BLUNDER}下がる。" />
+		<string id="FLT0000833" text="前回の兵役がどう終わったか、領主は忘れていない。" />
+		<string id="FLT0000834" text="新たな部隊を任せるのは信頼する者だけだ。領主からの評判「{BAND}」（{NEEDED}）が必要。あなたの評判：{AMOUNT}。" />
+		<string id="FLT0000835" text="少し前に断られたばかりだ。{DAYS}日後にもう一度頼もう。" />
+		<string id="FLT0000836" text="{CLAN}はすでに上限まで部隊を率いている（{LIMIT}）。" />
+		<string id="FLT0000837" text="領主は今は部隊を率いることができない。" />
+		<string id="FLT0000838" text="いや。言葉だけで部隊を編成するつもりはない。[if:convo_grave]" />
+		<string id="FLT0000839" text="もうよい！身の程をわきまえろ。下がれ。[if:convo_stern]" />
+		<string id="FLT0000840" text="この私に、私自身の旗について説教するつもりか？[if:convo_stern]" />
+		<string id="FLT0000841" text="前回の遠征は無惨に終わり、私に従った者たちがその代償を払った。なぜまた率いねばならん？" />
+		<string id="FLT0000842" text="言葉で死者は戻らん。" />
+		<string id="FLT0000843" text="新たな部隊には金がかかる。兵、馬、食糧、給料。その金が私にあるとは限らん。" />
+		<string id="FLT0000844" text="美辞麗句では軍資金は満たせん。" />
+		<string id="FLT0000845" text="それに、今度こそお前が私のそばに立ち続けると、なぜ信じられる？" />
+		<string id="FLT0000846" text="そういう約束は前にも聞いた。" />
+		<string id="FLT0000847" text="城壁の陰に隠れる領主は忘れ去られます。もう一度お立ちください。兵たちはついてまいります。" />
+		<string id="FLT0000848" text="閣下はこの国を守ると誓われました。その誓いは一度の敗北で終わるものではありません。" />
+		<string id="FLT0000849" text="今や敵の戦い方はわかっています。次は我々が戦場を選びましょう。" />
+		<string id="FLT0000850" text="野に出た部隊は自らの費用を賄えます。戦利品、身代金、そして君主のご寵愛です。" />
+		<string id="FLT0000851" text="兵たちは給料を弾んでくれた領主を覚えています。皆、閣下の旗のもとに戻ってくるでしょう。" />
+		<string id="FLT0000852" text="閣下がここに座しておられる間に、好敵手たちが閣下のものとなるはずの封土と栄光を奪っていきます。" />
+		<string id="FLT0000853" text="以前も閣下に忠実にお仕えしました。またそういたします。" />
+		<string id="FLT0000854" text="戦列の最前に立ち、最後に戦場を去ります。" />
+		<string id="FLT0000855" text="閣下のやり方も兵たちのことも存じております。一から始めることにはなりません。" />
+		<string id="FLT0000856" text="戦場から逃げ、{LORD}を見捨てる。混乱の中では誰にも止められない。装備は手元に残るが、荷物は失われ、{FACTION}はあなたを脱走兵とみなすだろう。" />
+		<string id="FLT0000857" text="戦場から逃げ、{LORD}への奉公を捨てるつもりだ。誰にも止められないが、{LORD}と{FACTION}はあなたを脱走兵として記憶するだろう。実行するか？" />
+		<string id="FLT0000858" text="戦場から逃げ出した。{FACTION}はあなたを脱走兵として記憶するだろう。" />
+		<string id="FLT0000859" text="出撃の背後で城門は閉ざされた。敵を突破する以外に道はない。" />
+		<string id="FLT0000860" text="{SAS_PATRON.NAME}{?SAS_PATRON.GENDER}様{?}卿{\?}があなたの剣に金を払っている。契約を買い取るにはいくら必要だ？" />
+		<string id="FLT0000861" text="トーナメントの試合は昼間にしか行われない。" />
+		<string id="FLT0000862" text="{HERO}はティア{TIER}で入隊した。{OLD_LORD}のもとでの兵役が評価されたのだ。" />
+		<string id="FLT0000863" text="お前の兵役は中断したところから続く。残りは{DAYS}日、給料は1日{WAGE}{COIN}だ。" />
+		<string id="FLT0000864" text="お前の兵役は離れ離れになる前にすでに満了していた。この先のことは改めて話そう。それまでは1日{WAGE}{COIN}だ。" />
+		<string id="FLT0000865" text="{HERO}は{LORD}のもとに戻った。兵役は中断したところから続き、離れていた日数は数えられない。" />
+		<string id="FLT0000866" text="町が包囲されている間はできない。" />
+	</strings>
+</base>

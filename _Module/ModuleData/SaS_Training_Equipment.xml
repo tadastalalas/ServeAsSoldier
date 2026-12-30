@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Items>
+	<!--
+	thrust_speed on bows is responsible for their reload speed, higher is faster reload
+	missile_speed is responsible for the speed of the missle and factors into energy conversion in jules to damage
+	-->
+	<Item id="sas_training_bow" name="{=FLT0000308}120 Pound Training Bow" body_name="bo_composite_shotbow_b" mesh="shortbow_b" weight="0.3" difficulty="0" appearance="1" Type="Bow" value="600" item_holsters="bow_back_2:bow_hip:bow_hip_2:bow_back" is_merchandise="false">
+		<ItemComponent>
+			<Weapon weapon_class="Bow" ammo_class="Arrow" thrust_speed="171" speed_rating="75" missile_speed="120" weapon_length="106" thrust_damage="100" item_usage="bow" physics_material="wood_weapon" center_of_mass="0.0,0,-0.1" ammo_limit="3" accuracy="80" thrust_damage_type="Blunt" modifier_group="bow">
+				<WeaponFlags RangedWeapon="true" NotUsableWithOneHand="true" TwoHandIdleOnMount="true" HasString="true" StringHeldByHand="true" AutoReload="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags ForceAttachOffHandPrimaryItemBone="true"/>
+	</Item>
+	<Item id="sas_training_crossbow" name="{=FLT0000309}330 Pound Training Crossbow" body_name="bo_cross_bow_heavy" mesh="crossbow_a" weight="1" difficulty="0" appearance="0.3" Type="Crossbow" value="2000" item_holsters="crossbow_back:bow_hip:mace_right_hip:bow_hip_2" AmmoOffset="0.0, 0.02131, 0.24650" holster_position_shift="0.02,0,-0.4" is_merchandise="false">
+		<ItemComponent>
+			<Weapon weapon_class="Crossbow" ammo_class="Bolt" thrust_speed="40" speed_rating="80" missile_speed="330" weapon_length="95" thrust_damage="100" item_usage="crossbow_fast" physics_material="wood_weapon" center_of_mass="0,0,0.4" ammo_limit="1" accuracy="80" thrust_damage_type="Blunt" reload_phase_count="2" modifier_group="crossbow">
+				<WeaponFlags RangedWeapon="true" NotUsableWithOneHand="true" TwoHandIdleOnMount="true" HasString="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags UseTeamColor="true" Civilian="true"/>
+	</Item>
+	<!--
+	the weight is encoded in missile_speed which will impose things like maximum energy caps which translates to damage
+	k * pE (proportional to draw weight : missile_speed on weapon) / ammo weight (missile_speed on ammo)
+	thrust_damage factors into damage somehow, i think it's linear; a 500 damage arrow vs a 125 damage arrow was ~ 67 vs 320 damage
+	-->
+
+	<Item id="sas_training_arrows" name="{=FLT0000310}Training Arrows 20 grams" body_name="bo_capsule_arrow" mesh="arrow_bl_i" weight="0.02"  appearance="1" Type="Arrows" item_holsters="quiver_back_middle:quiver_bolts:quiver_bolts_2" holster_position_shift="0.0,0.0,0.15" is_merchandise="false" holster_body_name="bo_axe_short" holster_mesh="arrow_bl_i_quiver" holster_mesh_with_weapon="arrow_bl_i_quiver" flying_mesh="arrow_bl_flying">
+		<ItemComponent>
+			<Weapon weapon_class="Arrow" modifier_group="arrow" thrust_speed="0" speed_rating="0" missile_speed="40" weapon_length="97" thrust_damage="120" thrust_damage_type="Blunt" item_usage="arrow_right" physics_material="missile" center_of_mass="0,0,0" stack_amount="30" sticking_position="0,-0.97,0" sticking_rotation="90,0,0" rotation="0, -80, 25" passby_sound_code="event:/mission/combat/missile/passby">
+				<WeaponFlags Consumable="true" AmmoSticksWhenShot="true" AmmoBreaksOnBounceBack="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags Civilian="true"/>
+	</Item>
+	<Item id="sas_training_bolts" name="{=FLT0000311}Training Bolts 10 grams" body_name="bo_capsule_arrow" mesh="bolt_bl_c" weight="0.01"  appearance="1" Type="Bolts" item_holsters="quiver_bolts:quiver_bolts_2:quiver_back_middle:quiver_back_top" is_merchandise="false" holster_body_name="bo_axe_short" holster_mesh="bolt_bl_a_quiver" holster_mesh_with_weapon="bolt_bl_a_quiver" flying_mesh="bolt_bl_flying">
+		<ItemComponent>
+			<Weapon weapon_class="Bolt" modifier_group="bolt" thrust_speed="0" speed_rating="0" missile_speed="50" weapon_length="47" thrust_damage="150" thrust_damage_type="Blunt" item_usage=" " physics_material="missile" center_of_mass="0,0,0" stack_amount="30" sticking_position="0,-0.47,0" sticking_rotation="90,0,0" rotation="180, 0, 0" passby_sound_code="event:/mission/combat/missile/passby">
+				<WeaponFlags Consumable="true" AmmoSticksWhenShot="true" AmmoBreaksOnBounceBack="true" AttachAmmoToVisual="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags ForceAttachOffHandPrimaryItemBone="true" Civilian="true"/>
+	</Item>
+</Items>

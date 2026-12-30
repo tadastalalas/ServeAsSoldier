@@ -1,0 +1,868 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Türkçe" />
+	</tags>
+	<strings>
+		<string id="FLT0000000" text="{HERO} {TIER}. kademeye terfi etti" />
+		<string id="FLT0000001" text="{HERO}, {TERM} günlük hizmet süren doldu. Onurunla emekli olup teçhizatını yanında götürebilirsin, ama iyi askerlere ihtiyacım var. Bir dönem daha yazılırsan sana {AMOUNT} {COIN} öderim." />
+		<string id="FLT0000002" text="Yeniden yazılacağım." />
+		<string id="FLT0000003" text="Emekli olacağım." />
+		<string id="FLT0000004" text="{HERO}, eşi benzeri olmayan bir savaşçı olduğunu kanıtladın. Düşmanlarımdan yüzlercesi senin elinde can verdi. Krallığımda senin gibilere ihtiyacım var. Seni diyarımın vasalı yapmaya hazırım. Kabul edersen sana cömert bir ödül de vereceğim." />
+		<string id="FLT0000005" text="Hizmetinin karşılığı olarak sana şahsi tımarın olarak {FIEF} yerleşimini bağışlayacağım." />
+		<string id="FLT0000006" text="Benim yerim savaş meydanında, bir asker olarak." />
+		<string id="FLT0000007" text="Fikrini değiştirirsen benimle yine konuş." />
+		<string id="FLT0000008" text="Size hizmet etmek benim için bir onurdur, efendim." />
+		<string id="FLT0000009" text="Hizmetinin karşılığı olarak sana {AMOUNT} {COIN} bağışlayacağım." />
+		<string id="FLT0000010" text="{HERO}, krallığımızın hükümdarı {KING}'dan bir haber aldım. {KING_GENDER_PRONOUN} krallığımızda sana beylik teklif etmek için seninle şahsen konuşmak istiyor. Savaş grubumdan ayrılmana izin veriyorum." />
+		<string id="FLT0000011" text="Burada kalmayı tercih ederim." />
+		<string id="FLT0000012" text="O halde izninizle ayrılıyorum." />
+		<string id="FLT0000013" text="Adamlar senden övgüyle söz ediyor, çavuşlarım da öyle. Saflarda daha iyi bir yeri hak ettin. Yeni teçhizatın için kılıç ustama ve zırhçıma uğra." />
+		<string id="FLT0000014" text="Bu bir onurdur, beyim." />
+		<string id="FLT0000015" text="Savaş grubunuzda asker olarak hizmet etmek istiyorum." />
+		<string id="FLT0000016" text="Senin gibi aranan bir suçlunun saflarıma katılmasına asla izin vermem." />
+		<string id="FLT0000017" text="Seni savaş grubumda istemiyorum. Seninle anlaşamıyoruz." />
+		<string id="FLT0000018" text="Bana teklif ettiğiniz beylik hakkında..." />
+		<string id="FLT0000019" text="{HERO}, eşi benzeri olmayan bir savaşçı olduğunu kanıtladın. Düşmanlarımdan yüzlercesi senin elinde can verdi. Krallığımda senin gibilere ihtiyacım var." />
+		<string id="FLT0000020" text="Size hizmet etmek benim için bir onurdur, efendim." />
+		<string id="FLT0000021" text="Fikrimi değiştirdim." />
+		<string id="FLT0000022" text="Hizmetinin karşılığı olarak sana şu yerleşimi bağışlayacağım: " />
+		<string id="FLT0000023" text=" - bundan böyle senin şahsi tımarındır." />
+		<string id="FLT0000024" text="Hizmetinin karşılığı olarak sana {AMOUNT} {COIN} bağışlayacağım." />
+		<string id="FLT0000025" text="" />
+		<string id="FLT0000026" text="{HERO}, {FACTION} nezdindeki yüksek itibarı sayesinde {TIER}. kademeden askere yazıldı" />
+		<string id="FLT0000027" text="Silah Ustasını Ziyaret Et" />
+		<string id="FLT0000028" text="Askerlerle idman yap" />
+		<string id="FLT0000029" text="Beyin birliğinde yeterli sayıda adam ya da yaralı olmayan adam yok" />
+		<string id="FLT0000030" text="Savaş Komutları : Tümü" />
+		<string id="FLT0000031" text="Savaş sırasında tüm düzenlerin komutları yüksek sesle verilecek{newline}Değiştirmek için tıkla" />
+		<string id="FLT0000032" text="Savaş Komutları : Yalnızca Oyuncunun Düzeni" />
+		<string id="FLT0000033" text="Savaş sırasında yalnızca oyuncunun düzeninin komutları yüksek sesle verilecek{newline}Değiştirmek için tıkla" />
+		<string id="FLT0000034" text="Turnuvaya katıl" />
+		<string id="FLT0000035" text="" />
+		<string id="FLT0000036" text="Komutandan izin iste" />
+		<string id="FLT0000037" text="Başka bir görev iste" />
+		<string id="FLT0000038" text="Haydutlar için yem olarak at sür" />
+		<string id="FLT0000039" text="En yakın haydutlara ({BANDITS}) tek başına at sür ve seni {LORD} adlı beyin birliğine kadar kovalamalarını sağla; orada ordu onlarla savaşır.{newline}Yaralanma ihtimali: %{CHANCE} (Taktik becerin arttıkça ve haydutlar yakınlaştıkça düşer).{newline}Dönüş yolunda seni yakalarlarsa daha ağır yaralanırsın.{newline}Kazanç: Taktik deneyimi." />
+		<string id="FLT0000040" text="Bunu yapmak için atlı olmalısın" />
+		<string id="FLT0000041" text="Yaralısın" />
+		<string id="FLT0000042" text="Haydutlar tuzağına düşmedi." />
+		<string id="FLT0000043" text="Haydutlar seni kovalarken hafif yaralar aldın." />
+		<string id="FLT0000044" text="Birliği Terk Et" />
+		<string id="FLT0000045" text="" />
+		<string id="FLT0000046" text="" />
+		<string id="FLT0000047" text="Evet" />
+		<string id="FLT0000048" text="Hayır" />
+		<string id="FLT0000049" text="Geri" />
+		<string id="FLT0000050" text="{HERO}, şu anki görevinden memnun olmadığını duydum. Bunun yerine ne yapmak isterdin?" />
+		<string id="FLT0000051" text="Şu {GOLD}{COIN} altınlık kese fikrinizi değiştirir mi?" />
+		<string id="FLT0000052" text="Peki, bunu yapabilirsin." />
+		<string id="FLT0000053" text="[Eğitim] Beden işi yapmak istiyorum." />
+		<string id="FLT0000054" text="[Eğitim] Nöbet tutmak istiyorum." />
+		<string id="FLT0000055" text="[Eğitim] Yemekleri hazırlamak istiyorum." />
+		<string id="FLT0000057" text="[Görev] Askerleri talim ettirmek istiyorum." />
+		<string id="FLT0000058" text="Elbette, dostum." />
+		<string id="FLT0000059" text="Tabii ki, bu iş için biçilmiş kaftansın." />
+		<string id="FLT0000060" text="Üzgünüm ama bu iş için gereken becerilere sahip olduğunu sanmıyorum." />
+		<string id="FLT0000061" text="Pekâlâ, teşekkürler. Hoşça kalın." />
+		<string id="FLT0000062" text="Çok ikna edici konuştun. Peki, çavuşlarımdan biri olabilirsin." />
+		<string id="FLT0000063" text="[Görev] Keşif seferlerine öncülük etmek istiyorum." />
+		<string id="FLT0000064" text="Çok ikna edici konuştun. Peki, öncülerimin başına geçebilirsin." />
+		<string id="FLT0000065" text="[Görev] İkmal işlerini yönetmek istiyorum." />
+		<string id="FLT0000066" text="Çok ikna edici konuştun. Peki, levazım subayım olabilirsin." />
+		<string id="FLT0000067" text="[Görev] Savaş makineleri inşa etmek istiyorum." />
+		<string id="FLT0000068" text="Çok ikna edici konuştun. Peki, mühendis olabilirsin." />
+		<string id="FLT0000069" text="[Görev] Yaralılarla ilgilenmek istiyorum." />
+		<string id="FLT0000070" text="Çok ikna edici konuştun. Peki, cerrah olabilirsin." />
+		<string id="FLT0000071" text="[Eğitim] Savaş stratejilerini tartışmak istiyorum." />
+		<string id="FLT0000072" text="Çok ikna edici konuştun. Peki, stratejistim olabilirsin." />
+		<string id="FLT0000073" text="{HERO}, askerlik sözleşmenin süresi henüz dolmadı. Askerlerimin canları istediğinde çekip gitmesine izin veremem." />
+		<string id="FLT0000074" text="Haklısınız beyim. Görevlerime döneceğim." />
+		<string id="FLT0000075" text="Paraya gerçekten ihtiyacım var... Peki, gidebilirsin." />
+		<string id="FLT0000076" text="Kullanılacak teçhizatı seç" />
+		<string id="FLT0000077" text="Devam" />
+		<string id="FLT0000078" text="Kamp kuruyor" />
+		<string id="FLT0000079" text="Bekliyor" />
+		<string id="FLT0000080" text="{TARGET_PARTY} ile çarpışıyor" />
+		<string id="FLT0000081" text="{TARGET_PARTY} birliğini kovalıyor" />
+		<string id="FLT0000082" text="{TARGET_PARTY} birliğinden kaçıyor" />
+		<string id="FLT0000083" text="{TARGET_PARTY} birliğinden yerleşime kaçıyor" />
+		<string id="FLT0000084" text="{TARGET_SETTLEMENT} yerleşimini savunuyor" />
+		<string id="FLT0000085" text="{TARGET_SETTLEMENT} yerleşimini yağmalıyor" />
+		<string id="FLT0000086" text="{TARGET_SETTLEMENT} yerleşimini kuşatıyor" />
+		<string id="FLT0000087" text="{TARGET_SETTLEMENT} çevresinde devriye geziyor" />
+		<string id="FLT0000088" text="Devriye geziyor" />
+		<string id="FLT0000089" text="Yolculuk ediyor" />
+		<string id="FLT0000090" text="Ordu topluyor" />
+		<string id="FLT0000091" text="{TARGET_PARTY} birliğine koşuyor" />
+		<string id="FLT0000092" text="{TARGET_PARTY} birliğine gidiyor" />
+		<string id="FLT0000093" text="Bir yerleşime gidiyor" />
+		<string id="FLT0000094" text="{TARGET_SETTLEMENT} yerleşimine saldırıyor" />
+		<string id="FLT0000095" text="{TARGET_PARTY} birliğini takip ediyor" />
+		<string id="FLT0000096" text="Bilinmeyen Davranış" />
+		<string id="FLT0000097" text="Atlı Okçu" />
+		<string id="FLT0000098" text="Süvari" />
+		<string id="FLT0000099" text="Menzilli" />
+		<string id="FLT0000100" text="Piyade" />
+		<string id="FLT0000101" text="Birlik Hedefi" />
+		<string id="FLT0000102" text="Ordu Hedefi" />
+		<string id="FLT0000103" text="Askerlik Süresi" />
+		<string id="FLT0000104" text="Askerlik Kademesi" />
+		<string id="FLT0000105" text="Düzen" />
+		<string id="FLT0000106" text="Maaş" />
+		<string id="FLT0000107" text="Deneyim" />
+		<string id="FLT0000108" text="" />
+		<string id="FLT0000109" text="Görev" />
+		<string id="FLT0000110" text="Angarya: yük taşıma, hendek kazma ve kimsenin istemediği her iş.{newline}Günlük XP: Atletizm, biraz Mühendislik." />
+		<string id="FLT0000111" text="Nöbet görevi: nöbet tutar, öncülerin raporlarını subaylara iletirsin.{newline}Günlük XP: Keşif, biraz Taktik." />
+		<string id="FLT0000112" text="Aşçı: arabalarda ne varsa onunla kampı doyurursun.{newline}Günlük XP: Kâhyalık, biraz Tıp." />
+		<string id="FLT0000114" text="Cerrah: birliğin yaralılarına bakarsın.{newline}Günlük XP: Tıp, artı beyin kazandığı Tıp XP'si." />
+		<string id="FLT0000113" text="" />
+		<string id="FLT0000115" text="Mühendis: birlik, savaş makineleri için senin kuşatma ustalığına güvenir.{newline}Günlük XP: Mühendislik, artı beyin kazandığı Mühendislik XP'si." />
+		<string id="FLT0000116" text="Levazım subayı: birliğin erzakını sağlar, askerlerin maaşlarını zamanında ödersin.{newline}Günlük XP: Kâhyalık, artı beyin kazandığı Kâhyalık XP'si." />
+		<string id="FLT0000117" text="Öncü: düşmanları ve güvenli geçitleri arayan keşif kollarına önderlik edersin.{newline}XP: beyin kazandığı Keşif XP'si." />
+		<string id="FLT0000118" text="Çavuş: adamları talim ettirir, onları hizada tutarsın.{newline}Günlük XP: Liderlik; beyin askerleri her gün XP kazanır." />
+		<string id="FLT0000119" text="Stratejist: günlerini komutanın çadırında savaşı planlayarak geçirirsin.{newline}Günlük XP: Taktik, artı beyin kazandığı Taktik XP'si." />
+		<string id="FLT0000120" text="Görev yok: boş saatlerini içerek, kumar oynayarak ve adamlarla sohbet ederek geçirirsin." />
+		<string id="FLT0000121" text="Ben buraya siz sefil kurtçuklara dövüşmeyi öğretmeye geldim, o yüzden iyi dinleyin ve ne dersem onu yapın!" />
+		<string id="FLT0000122" text="Acemileri yönet ve düellolarla onları yükseltip görevi tamamlamaya yetecek kadar XP kazan." />
+		<string id="FLT0000123" text="Acemilerin hepsi yeterli XP'yi kazanmadan nakavt olursa görevi başaramazsın." />
+		<string id="FLT0000124" text="Kalan acemiler" />
+		<string id="FLT0000125" text="Eğitim Tamamlandı" />
+		<string id="FLT0000126" text="Eğitim ilerlemesi" />
+		<string id="FLT0000127" text="Eğitim bitmeden ayrılamazsın!" />
+		<string id="FLT0000128" text="Adamların dinlenip toparlanmaya ihtiyacı var. Dövüşecek kimse kalmadı" />
+		<string id="FLT0000129" text="Kendimi ciddi şekilde yaralamadan durmalıyım" />
+		<string id="FLT0000130" text="Sen kazandın, pes ediyorum!" />
+		<string id="FLT0000131" text="Ah, bu gerçekten acıttı, bu kadarı yeter!" />
+		<string id="FLT0000132" text="Sadece şanslıydın, bir dahakine seni yeneceğim!" />
+		<string id="FLT0000133" text="Sabah her yerim sızlayacak!" />
+		<string id="FLT0000134" text="İyi dövüştün, dostum!" />
+		<string id="FLT0000135" text="Bunu kabul etmemeliydim!" />
+		<string id="FLT0000136" text="Ahhh! Sanırım bir kemiğim kırıldı!" />
+		<string id="FLT0000137" text="Talim silahlarının bu kadar acıtacağını beklemiyordum!" />
+		<string id="FLT0000138" text="Haksızlık bu, hile yaptın!" />
+		<string id="FLT0000139" text="Teslim oluyorum!" />
+		<string id="FLT0000140" text="Piyade" />
+		<string id="FLT0000141" text="Okçular" />
+		<string id="FLT0000142" text="Süvari" />
+		<string id="FLT0000143" text="Atlı okçular" />
+		<string id="FLT0000144" text="Avcı erler" />
+		<string id="FLT0000145" text="Ağır piyade" />
+		<string id="FLT0000146" text="Hafif süvari" />
+		<string id="FLT0000147" text="Ağır süvari" />
+		<string id="FLT0000148" text="{HERO}, iyi iş çıkardın, acemiler artık gerçekten kendilerini savunabiliyor. [rf:very_positive_hi, rb:very_positive]" />
+		<string id="FLT0000149" text="Sadece işimi yapıyorum!" />
+		<string id="FLT0000150" text="{HERO}, senden daha iyisini beklerdim! [rf:very_positive_ag, rb:very_positive]" />
+		<string id="FLT0000151" text="Özür dilerim beyim." />
+		<string id="FLT0000152" text="{HERO}, sana bir görevim var! Savaşta pek işe yaramayacak bir sürü yeni acemim var. Onları eğitip ordunun geri kalanının seviyesine getirmeni istiyorum. Eğitim için arenadaki talim teçhizatını kullanabilirsin. [rf:very_positive_ag, rb:very_positive]" />
+		<string id="FLT0000153" text="Elbette beyim!" />
+		<string id="FLT0000154" text="Bir avuç köylüyü bir gecede askere çeviremem, bunu ancak nice savaşın sınavı başarabilir." />
+		<string id="FLT0000155" text="Teşekkürler {HERO}, dükkânımı kurtardın! Şükranımın nişanesi olarak şu {NUMBER} {ITEM} ve {GOLD} dinarı al![rf:very_positive_hi, rb:very_positive]" />
+		<string id="FLT0000156" text="{HERO}, iyi misin?[rf:unsure_hi, rb:unsure]" />
+		<string id="FLT0000157" text="İyiyim. Haydutların kaçmasına izin verdiğim için üzgünüm." />
+		<string id="FLT0000158" text="Kendini kötü hissetme, haydutlar senden kalabalıktı. O kadar adama karşı hiç şansın yoktu. O kavganın gürültüsü kasabadaki bütün muhafızların dikkatini çekti. Haydutlar öyle hızlı kaçmak zorunda kaldı ki mallarımdan hiçbirini yanlarında götüremediler." />
+		<string id="FLT0000159" text="Yardım edebildiğime sevindim." />
+		<string id="FLT0000160" text="Muhafızlar! Muhafızlar! {ROBBER}'ın haydutları dükkânımdaki bütün malları çalıyor! Kaçmadan çabuk gelin![rf:very_negative_hi, rb:very_negative]" />
+		<string id="FLT0000161" text="Ben bir askerim, muhafız değil! Bu beni ilgilendirmez!" />
+		<string id="FLT0000162" text="{RIVAL_GANG_LEADER} Çetesi" />
+		<string id="FLT0000163" text="Birliğinden birkaç adam baygın bedenini bulup kampa geri getirdi." />
+		<string id="FLT0000164" text="Aferin {HERO}, işte sana söz verdiğim para![rf:very_positive_hi, rb:very_positive]" />
+		<string id="FLT0000165" text="Kolay yoldan biraz altın kazanmak ister misin? {RIVAL} adında türedi biriyle başım dertte. {GENDER_PRONOUN} koruması altımızdaki dükkân sahiplerini rahatsız ediyor, para istiyor ve tehditler savuruyor. Sana bir şey söyleyeyim - o dükkân sahipleri benim sağmal ineklerim, başka kimse onları sağamaz. Ben ve adamlarım onlara bir ders vermeye can atıyoruz ama biraz daha kas gücünün zararı olmaz diye düşündüm." />
+		<string id="FLT0000166" text="Kolay altın mı dedin, ben varım!" />
+		<string id="FLT0000167" text="Bu işin bir parçası olmak istemiyorum." />
+		<string id="FLT0000168" text="Adamlar! Silahlarınızı hazırlayın! Bu kaçak avcı pisliklerini bir daha buraya gelmemeleri için uyarmıştım! [rf:very_negative_hi, rb:very_negative]" />
+		<string id="FLT0000169" text="O alçaklara bir ders vermenin vakti geldi!" />
+		<string id="FLT0000170" text="Köyümüzü koruduğunuz için çok teşekkür ederiz! Lütfen, bunu kabul edin. Toplayabildiğimiz her şey bu.[rf:very_positive_hi, rb:very_positive]" />
+		<string id="FLT0000171" text="Adamlar! Bir süre bu köyde kalacağız. Yerliler, bir grup ordu firarisinin köylülerden haraç topladığını söyledi. Evlere saklanacak ve haydutlar yeniden ortaya çıktığında onları pusuya düşüreceğiz." />
+		<string id="FLT0000172" text="Alarm verin! Saldırı altındayız! Silah başına, adamlar! [ib:aggressive][if:convo_furious][rf:very_negative_hi, rb:very_negative]" />
+		<string id="FLT0000173" text="Bunlar nereden çıktı?" />
+		<string id="FLT0000174" text="Haydut Pusu Birliği" />
+		<string id="FLT0000175" text="Harap olmuş köyde yürürken, özellikle bir evin kanla kaplı olduğunu fark ediyorsun. Yaklaştıkça ölüm kokusu burnuna çarpıyor. Burada ne olduğu sana açıkça anlaşılıyor. Bu evin inatçı ama akılsız ailesi geride kalıp sahip oldukları azıcık şeyi savunmaya karar vermiş. Ordunun yağmacı askerleri direnenlere karşı pek sabırlı değilmiş ve aileyi oldukları yerde kılıçtan geçirmiş." />
+		<string id="FLT0000176" text="Birden çığlıklar ve ağlama sesleri dikkatini çekiyor. İçeride hâlâ biri var. Ne olduğunu anlamak için içeri girdiğinde sesin kaynağını hemen buluyorsun. Bir çocuk bu, bebeklikten yeni çıkmış. Daha önce buradan geçen askerler ya onu fark etmemiş ya da çocuğu öldürmeye yürekleri el vermemiş. Bütün köylüler kaçırıldığına göre birilerinin dönmesinin günler, hatta haftalar sürebileceğini ve o zamana kadar çocuğa ne olacağını bilemeyeceğini anlıyorsun." />
+		<string id="FLT0000177" text="Çocuğu yanına al." />
+		<string id="FLT0000178" text="Ayrıl." />
+		<string id="FLT0000179" text="{HERO}, {CHILD} adında bir çocuğu evlat edindi." />
+		<string id="FLT0000180" text="Yakın Dövüş" />
+		<string id="FLT0000181" text="Menzilli" />
+		<string id="FLT0000182" text="Süvari" />
+		<string id="FLT0000183" text="İdman türünü seç" />
+		<string id="FLT0000184" text="Düşman köylülere saldır" />
+		<string id="FLT0000185" text="{LORD} adlı beyin atlılarından {RIDERS} kişiyi en yakın düşman köylülerin ({TARGET}, {MEN} adam) üzerine sür. Birlikte at sürer, onlara saldırır ve çarpışmadan sonra {LORD} adlı beyin birliğine geri dönersiniz.{newline}Süvari gücü: {STRENGTH} (köylüler için gereken: {NEED})." />
+		<string id="FLT0000186" text="Köylüler kaçmayı başardı" />
+		<string id="FLT0000187" text="Süvari Müfrezesi" />
+		<string id="FLT0000188" text="Düşman kervanına saldır" />
+		<string id="FLT0000189" text="{LORD} adlı beyin atlılarından {RIDERS} kişiyi en yakın düşman kervanının ({TARGET}, {MEN} adam) üzerine sür. Birlikte at sürer, ona saldırır ve çarpışmadan sonra {LORD} adlı beyin birliğine geri dönersiniz.{newline}Süvari gücü: {STRENGTH} (bir kervan için gereken: {NEED})." />
+		<string id="FLT0000190" text="Kervan kaçmayı başardı" />
+		<string id="FLT0000191" text="Asker Olarak Hizmet Temeli" />
+		<string id="FLT0000192" text="Tıp Becerisi" />
+		<string id="FLT0000193" text="Kendini her meydanda ve her kampta defalarca kanıtladın. Bugünden itibaren bölüğümün bir subayısın." />
+		<string id="FLT0000194" text="Maiyeti Yönet" />
+		<string id="FLT0000195" text="Tek elli : " />
+		<string id="FLT0000196" text="İki elli : " />
+		<string id="FLT0000197" text="Mızrak : " />
+		<string id="FLT0000198" text="Yay : " />
+		<string id="FLT0000199" text="Arbalet : " />
+		<string id="FLT0000200" text="Atma : " />
+		<string id="FLT0000201" text="Binicilik : " />
+		<string id="FLT0000202" text="Atletizm : " />
+		<string id="FLT0000203" text="Sana katılacak yoldaş(lar)ı seç" />
+		<string id="FLT0000204" text="Atma" />
+		<string id="FLT0000205" text="Asker Olarak Hizmet : Askerdeyken turnuva kazanmak terfiler için %{PERCENT} daha fazla XP sağlar." />
+		<string id="FLT0000206" text="Asker Olarak Hizmet : İdman sırasında beceri XP kazancı hesaplanırken hasar {FACTOR} ile çarpılır." />
+		<string id="FLT0000207" text="Asker Olarak Hizmet : Savaşta iki elli silahlarla yere sermek {RENOWN} şöhret kazandırır." />
+		<string id="FLT0000208" text="Asker Olarak Hizmet : Savaşta canın %{PERCENT} altındayken yapılan yakın dövüş öldürmeleri {RENOWN} şöhret kazandırır." />
+		<string id="FLT0000209" text="Asker Olarak Hizmet : Savaşta yayayken mızrak dürtüşüyle geri itmek {RENOWN} şöhret kazandırır." />
+		<string id="FLT0000210" text="Asker Olarak Hizmet : Kazanılan maaş %{PERCENT} artar." />
+		<string id="FLT0000211" text="Asker Olarak Hizmet : Savaşta yayla yapılan öldürmeler {RENOWN} şöhret kazandırır." />
+		<string id="FLT0000212" text="Asker Olarak Hizmet : Savaşta yayla kafaya isabetler iki kat beceri XP'si kazandırır." />
+		<string id="FLT0000213" text="Asker Olarak Hizmet : Savaşta {DISTANCE} metreden uzaktan isabet eden arbalet atışları iki kat beceri XP'si kazandırır." />
+		<string id="FLT0000214" text="Asker Olarak Hizmet : Savaşta atlıyken yapılan arbalet atışları iki kat beceri XP'si kazandırır." />
+		<string id="FLT0000215" text="Asker Olarak Hizmet : Savaşta atma silahıyla bir düşman kahramanı öldürmek, beyinin klanından {GOLD} altın ödül kazandırır." />
+		<string id="FLT0000216" text="Asker Olarak Hizmet : İdman sırasında atma silahlarıyla yapılan öldürmeler {RENOWN} şöhret kazandırır." />
+		<string id="FLT0000217" text="İdmandan {SKILL} becerisinde bir odak puanı kazanıldı." />
+		<string id="FLT0000218" text="İdmandan {ATTRIBUTE} özelliğinde bir nitelik puanı kazanıldı." />
+		<string id="FLT0000219" text="Yedekte bekle" />
+		<string id="FLT0000220" text="Yedekte bekliyorsun" />
+		<string id="FLT0000222" text="Savaşa yeniden katıl" />
+		<string id="FLT0000223" text="Günlük görevden {SKILL} becerisinde bir odak puanı kazanıldı" />
+		<string id="FLT0000224" text="Günlük görevden {ATTRIBUTE} özelliğinde bir nitelik puanı kazanıldı" />
+		<string id="FLT0000225" text="Karakter değiştirmek için U'ya bas" />
+		<string id="FLT0000226" text="Oynanan karakter: {CHARACTER}" />
+		<string id="FLT0000227" text="Otomatik idmanı açıp kapatmak için H'ye bas" />
+		<string id="FLT0000228" text="Yenilen rakipler : {KILLS}" />
+		<string id="FLT0000229" text="{LORD}, {HERO} adlı kişiyi işe aldı" />
+		<string id="FLT0000230" text="{HERO} artık {CLAN} hizmetinde değil" />
+		<string id="FLT0000231" text="Karşı tarafa geç" />
+		<string id="FLT0000232" text="Yalnızca bir krallığa bağlı beylere hizmet edilebilir" />
+		<string id="FLT0000233" text="Devlet Malı {ITEMNAME}" />
+		<string id="FLT0000234" text="Maiyetimde senin gibi birini kullanabilirim." />
+		<string id="FLT0000235" text="Üzgünüm ama {LORD} beye hizmet etmekten memnunum." />
+		<string id="FLT0000236" text="Üzgünüm ama seninle bir türlü anlaşamıyoruz." />
+		<string id="FLT0000237" text="Olur, ama ucuz değilim. {LORD} ile olan mevcut askerlik sözleşmemi ödemeye yetecek kadar altın lazım, üstüne kendime de biraz kalsın isterim. Toplamda {GOLD}{COIN} gerekiyor." />
+		<string id="FLT0000238" text="Olur, ama ucuz değilim. Toplamda {GOLD}{COIN} gerekiyor." />
+		<string id="FLT0000239" text="Hadi meyhaneye gidip birer içki içelim! Benden!" />
+		<string id="FLT0000240" text="Tam olarak ne planlıyorsun? İçkime zehir mi katacaksın, yoksa sızınca kesemi mi çalacaksın? Bir iş çevirdiğin belli. Söyleyecek başka bir şeyin yoksa gözüme görünme." />
+		<string id="FLT0000241" text="Teklifin için sağ ol ama biraz daha içersem komutan derimi yüzer." />
+		<string id="FLT0000242" text="Düzgün bir içki içmeyeli asırlar oldu! Hadi gidelim!" />
+		<string id="FLT0000243" text="Sağ olun yüzbaşım, ama biraz daha içersem görevlerimi yerine getiremem." />
+		<string id="FLT0000244" text="Yaralı görünüyorsun. Bırak yaralarını sarayım. Ne de olsa kampın cerrahıyım." />
+		<string id="FLT0000245" text="Seni işe yaramaz aylak! Neredeydin şu sırada - Boş ver. Acele et de işi bitir artık!" />
+		<string id="FLT0000246" text="{BODY_PART} bölgeme bir bakabilir misin? Çok ağrıyor." />
+		<string id="FLT0000247" text="baş" />
+		<string id="FLT0000248" text="kol" />
+		<string id="FLT0000249" text="boyun" />
+		<string id="FLT0000250" text="göğüs" />
+		<string id="FLT0000251" text="bacak" />
+		<string id="FLT0000252" text="ayak" />
+		<string id="FLT0000253" text="el" />
+		<string id="FLT0000254" text="sırt" />
+		<string id="FLT0000255" text="Yağmaya katıl" />
+		<string id="FLT0000256" text="öldür, yağmala, ırzına geç - bu seçenek için captivity events modunu indirmelisin{newline}Bu, birlikteki merhametli özelliğe sahip diğer askerlerle ilişkilerine zarar verebilir." />
+		<string id="FLT0000257" text="Yurdumuzu ne pahasına olursa olsun savunmalıyız!" />
+		<string id="FLT0000258" text="Bu köyü zaten yağmaladın." />
+		<string id="FLT0000259" text="Bu köylü domuzlarını kılıçtan geçirin ve değerli ne varsa alın!" />
+		<string id="FLT0000260" text="Düzgün ganimetin hepsi alınmadan yola koyulsam iyi olur" />
+		<string id="FLT0000261" text="Lütfen merhamet edin!" />
+		<string id="FLT0000262" text="Lütfen çocuklara dokunmayın!" />
+		<string id="FLT0000263" text="Ne istersen veririm, yeter ki beni öldürme!" />
+		<string id="FLT0000264" text="İmdat! İmdat!" />
+		<string id="FLT0000265" text="Teslim oluyorum!" />
+		<string id="FLT0000266" text="Köyümüzden defolun, alçaklar!" />
+		<string id="FLT0000267" text="Askerlerle idman yap" />
+		<string id="FLT0000268" text="İdmanını bitirmek istiyor musun?" />
+		<string id="FLT0000269" text="Acemi eğitimi görevi" />
+		<string id="FLT0000270" text="Arenadan ayrıl?" />
+		<string id="FLT0000271" text="Eğitim tamamlanmadan ayrılırsan görevi başaramazsın.{newline}Arenadan ayrıl?" />
+		<string id="FLT0000272" text="Komutan bu kasabaya merhamet göstermeye karar verdi" />
+		<string id="FLT0000273" text="Öldürmeye izin yok, ama mal alarak yine de epey altın kazanabilirsin.{newline}Yağmaya katılmak itibarını ve özelliklerini etkileyecek." />
+		<string id="FLT0000274" text="Birliğinizdeki başka biriyle konuşabilir miyim?" />
+		<string id="FLT0000275" text="Bunun yerine benim için çalışmaya ne dersin? Belki şu {GOLD}{COIN} kese seni ikna eder?" />
+		<string id="FLT0000276" text="Böyle cömert bir teklife nasıl hayır diyebilirim. Anlaştık!" />
+		<string id="FLT0000277" text="Sadakatimi altınla satın alamazsın!" />
+		<string id="FLT0000278" text="" />
+		<string id="FLT0000279" text="Devlet Malı Safkan" />
+		<string id="FLT0000280" text="Esirleri teslim et" />
+		<string id="FLT0000281" text="{HERO}, düşmanı esir almakta iyi iş çıkardın! Bu elbette bir ödülü hak ediyor. Ne istersin?" />
+		<string id="FLT0000282" text="Altın{COIN}, lütfen." />
+		<string id="FLT0000283" text="Bir terfi fena olmazdı." />
+		<string id="FLT0000284" text="{AMOUNT} askerlik XP'si kazanıldı" />
+		<string id="FLT0000285" text="Bağlılık" />
+		<string id="FLT0000286" text="Topraklarda savaş kızışırken, şu tarafın kuvvetleri için savaştın:" />
+		<string id="FLT0000287" text="{LEADER} ve {KINGDOM} beylerinin hizmetinde savaştın" />
+		<string id="FLT0000288" text="Deneyim" />
+		<string id="FLT0000289" text="Savaşlarda kendini gösterdin ve şu rütbeye terfi ettin:" />
+		<string id="FLT0000290" text="Becerilerin şu değerlere yükseltilecek: Tek Elli : {ONEHANDED}, İki Elli : {TWOHANDED}, Mızrak : {POLEARM}, Yay : {BOW}, Arbalet : {CROSSBOW}, Atma : {THROWING}, Binicilik : {RIDING}, Atletizm : {ATHLETICS}. Ayrıca seçtiğin krallığa hemen {TIER}. kademeden yazılabileceksin" />
+		<string id="FLT0000291" text="[Eğitim] Demircilerle çalışmak istiyorum." />
+		<string id="FLT0000292" text="[Eğitim] Adamların ihtiyaç duydukları her şeye sahip olduğundan emin olmak istiyorum." />
+		<string id="FLT0000293" text="[Eğitim] Beyim adına konuşmak isterim." />
+		<string id="FLT0000294" text="Sıradan bir asker neden benim adıma konuşsun?" />
+		<string id="FLT0000295" text="Bu konuda sana güvenemem." />
+		<string id="FLT0000296" text="Konuşabilirsin, sözlerin paylaşılmaya değer bir bilgelik taşıyor." />
+		<string id="FLT0000297" text="[Eğitim] Askerlerle ticaret yapmak istiyorum." />
+		<string id="FLT0000298" text="Şu anki görevime devam edeceğim." />
+		<string id="FLT0000299" text="O halde vaktimi boşa harcamaya gerek yok." />
+		<string id="FLT0000300" text="Zanaatkâr: askerleri silahlandırmak ve teçhizatlarını onarmak için demircilerle çalışırsın.{newline}Günlük XP: Demircilik, biraz Ticaret." />
+		<string id="FLT0000301" text="Tedarikçi: her şeye bir alıcı, adamların ihtiyacı olan her şeye de bir satıcı bilirsin.{newline}Günlük XP: Düzenbazlık, biraz Cazibe." />
+		<string id="FLT0000302" text="Elçi: köy ihtiyarları, tüccarlar ve muhafız yüzbaşılarıyla bey adına konuşursun.{newline}Günlük XP: biraz Cazibe, Liderlik, Kâhyalık, Ticaret ve Taktik." />
+		<string id="FLT0000303" text="Ordu esnafı: birkaç yük hayvanıyla askerlerin fazlasını satın alır, eksiklerini onlara satarsın.{newline}Günlük XP: Ticaret, biraz Kâhyalık." />
+		<string id="FLT0000304" text="" />
+		<string id="FLT0000305" text="Yakında haydut yok." />
+		<string id="FLT0000306" text="Yakında yağmalanacak köylü yok." />
+		<string id="FLT0000307" text="Yakında yağmalanacak kervan yok." />
+		<string id="FLT0000308" text="120 Librelik İdman Yayı" />
+		<string id="FLT0000309" text="330 Librelik İdman Arbaleti" />
+		<string id="FLT0000310" text="20 Gramlık İdman Okları" />
+		<string id="FLT0000311" text="10 Gramlık İdman Cıvataları" />
+		<string id="FLT0000312" text="Asker Maaşı" />
+		<string id="FLT0000314" text="Kasabaya Girerken Duraklat : " />
+		<string id="FLT0000315" text="Birkaç alçağın dürüst bir tüccarı haraca bağlamasına izin vermem." />
+		<string id="FLT0000316" text="Böyle bir şiddet kimsenin başına gelmemeli." />
+		<string id="FLT0000317" text="Bağlantıları güçlü bir tüccara yardım etmeye her zaman değer." />
+		<string id="FLT0000318" text="Zorluklara karşı cesaretimi sınama fırsatı mı? Kaçırmam." />
+		<string id="FLT0000319" text="Yardımlaşma hepimizi zenginleştirir." />
+		<string id="FLT0000320" text="Barış için yeteneğimi paylaşmaya her zaman hazırım." />
+		<string id="FLT0000321" text="Kanunsuzlar kılıcım için layık bir hedef." />
+		<string id="FLT0000322" text="Şansın ne olduğunu ancak toz duman dağıldıktan sonra bilmeye değer." />
+		<string id="FLT0000323" text="Umarım bu mallar kavgada zarar görmemiştir." />
+		<string id="FLT0000324" text="Bu, göze aldığım riski yeterince karşılar." />
+		<string id="FLT0000325" text="Yeterli altın yok..." />
+		<string id="FLT0000326" text="Yeterli altın" />
+		<string id="FLT0000327" text="Yolu göster!" />
+		<string id="FLT0000328" text="{LORD} adlı beyin süvarisi yeterince güçlü değil: güç {STRENGTH}, gereken {NEED}." />
+		<string id="FLT0000329" text="Soylunun katılınacak bir birliği yok." />
+		<string id="FLT0000330" text="Soylu birliğin başında değil." />
+		<string id="FLT0000331" text="Paralı asker klanına yazılamazsın." />
+		<string id="FLT0000332" text="Soylu bir krallığa bağlı değil." />
+		<string id="FLT0000333" text="Bu savaştan geri çekilemezsin." />
+		<string id="FLT0000334" text="{ENEMY_KINGDOM}, {SERVING_KINGDOM} krallığına savaş ilan etti." />
+		<string id="FLT0000335" text="{SERVING_KINGDOM}, {OTHER_KINGDOM} ile barış yaptı." />
+		<string id="FLT0000336" text="Neye ihtiyacın var?" />
+		<string id="FLT0000337" text="Yeni bir silah (yuva 1, mevcut: {WEAPON_1_COUNT})" />
+		<string id="FLT0000338" text="Yeni bir silah (yuva 2, mevcut: {WEAPON_2_COUNT})" />
+		<string id="FLT0000339" text="Yeni bir silah (yuva 3, mevcut: {WEAPON_3_COUNT})" />
+		<string id="FLT0000340" text="Yeni bir silah (yuva 4, mevcut: {WEAPON_4_COUNT})" />
+		<string id="FLT0000341" text="Yeni bir miğfer (mevcut: {HELMET_COUNT})" />
+		<string id="FLT0000342" text="Yeni bir pelerin (mevcut: {CAPE_COUNT})" />
+		<string id="FLT0000343" text="Yeni bir gövde zırhı (mevcut: {BODY_COUNT})" />
+		<string id="FLT0000344" text="Yeni eldivenler (mevcut: {GLOVES_COUNT})" />
+		<string id="FLT0000345" text="Yeni çizmeler (mevcut: {BOOTS_COUNT})" />
+		<string id="FLT0000346" text="Yeni bir at (mevcut: {HORSE_COUNT})" />
+		<string id="FLT0000347" text="Yeni bir at koşumu (mevcut: {HARNESS_COUNT})" />
+		<string id="FLT0000348" text="Boş ver" />
+		<string id="FLT0000349" text="Buyur!" />
+		<string id="FLT0000350" text="Başka bir şeye ihtiyacım var." />
+		<string id="FLT0000351" text="Başka neye ihtiyacın var?" />
+		<string id="FLT0000352" text="Hepsi bu, teşekkürler." />
+		<string id="FLT0000353" text="Beyim, sancağınızın yeri bir duvar değil, savaş meydanıdır. Adamlarınızı yeniden toplayın, ben de emrinizde yürüyeyim." />
+		<string id="FLT0000354" text="Pekâlâ. Sancağımı yeniden kaldıracağım, sen de onun altında yürüyeceksin.[if:convo_calm_friendly]" />
+		<string id="FLT0000355" text="Yay" />
+		<string id="FLT0000356" text="Arbalet" />
+		<string id="FLT0000357" text="O" />
+		<string id="FLT0000358" text="O" />
+		<string id="FLT0000359" text="Birlik Lideri: {PARTY_LEADER}{newline}{PARTY_TEXT}" />
+		<string id="FLT0000360" text="Kampa dön" />
+		<string id="FLT0000361" text="" />
+		<string id="FLT0000362" text="Teçhizat Seç" />
+		<string id="FLT0000363" text="Karakter Değiştir" />
+		<string id="FLT0000364" text="Teçhizatı Kopyala" />
+		<string id="FLT0000365" text="Seç" />
+		<string id="FLT0000366" text="Önizleme" />
+		<string id="FLT0000367" text="Kültür: " />
+		<string id="FLT0000368" text="Kültür Yok" />
+		<string id="FLT0000369" text="Teçhizatla donatılacak karakter(ler)i seç" />
+		<string id="FLT0000370" text="{NAME} adlı kişiye şu kişinin teçhizatının aynısını ver: " />
+		<string id="FLT0000371" text="{NAME} - Teçhizat" />
+		<string id="FLT0000372" text="{ITEM} cephanelikte mevcut değil" />
+		<string id="FLT0000373" text="Devam" />
+		<string id="FLT0000374" text="Asker Olarak Hizmet : Askerdeyken savaşta kazanılan bey itibarı {FACTOR} ile çarpılır." />
+		<string id="FLT0000375" text="Asker Olarak Hizmet : Savaşta arbaletle kafaya isabetler iki kat beceri XP'si kazandırır." />
+		<string id="FLT0000376" text="Asker Olarak Hizmet : Savaşta arbaletle yapılan öldürmeler {RENOWN} şöhret kazandırır." />
+		<string id="FLT0000377" text="Asker Olarak Hizmet : Askerdeyken savaştaki öldürmelerden kazanılan şöhret %{PERCENT} artar." />
+		<string id="FLT0000378" text="Asker Olarak Hizmet : Askerdeyken günde {XP} ek hizmet XP'si kazandırır." />
+		<string id="FLT0000379" text="Asker Olarak Hizmet : Çavuşluk görevindeyken beyin askerleri günde {XP} daha fazla XP kazanır." />
+		<string id="FLT0000380" text="Asker Olarak Hizmet : Sen askerdeyken beyin askerleri günde {XP} XP kazanır." />
+		<string id="FLT0000381" text="Asker Olarak Hizmet : Sen askerdeyken beyin {TIER}. kademeye kadarki askerleri günde {XP} XP kazanır." />
+		<string id="FLT0000382" text="Asker Olarak Hizmet : Beyin birliği bir ordudayken, her gün %{PERCENT} ihtimalle o ordudaki rastgele bir beyle ilişki +1 artar." />
+		<string id="FLT0000383" text="Asker Olarak Hizmet : Askerdeyken kendi cinsiyetindeki bir beyden kazanılan itibar %{PERCENT} artar." />
+		<string id="FLT0000384" text="Asker Olarak Hizmet : Askerdeyken karşı cinsiyetteki bir beyden kazanılan itibar %{PERCENT} artar." />
+		<string id="FLT0000385" text="Asker Olarak Hizmet : Düşman kahraman esirlerini beyine teslim etmenin altın karşılığı %{PERCENT} artar." />
+		<string id="FLT0000386" text="Asker Olarak Hizmet : Bir süvari akınında köylüleri ya da bir kervanı yenmek, taşıdıkları değerin %{PERCENT} kadarını sana kazandırır." />
+		<string id="FLT0000387" text="Yine yeni biri. Üstüne uyanı al ve kaybetme. Neye ihtiyacın var?" />
+		<string id="FLT0000388" text="Hâlâ tek parçasın, görüyorum. Teçhizatın epey yıpranmış. Neye ihtiyacın var?" />
+		<string id="FLT0000389" text="Kıdemliye kıdemli teçhizatı. Sana ne vereyim?" />
+		<string id="FLT0000390" text="Komutanım. En iyi parçalar size ve maiyetinize ayrıldı. Ne olsun?" />
+		<string id="FLT0000391" text="Senin için beyin hazinesinin alabileceği en iyisi. Söyle yeter." />
+		<string id="FLT0000392" text="Safta yerini korudun ve henüz kaçmadın. Bu, acemilerin çoğunun başarabildiğinden fazlası. Artık ham bir levent değilsin. Daha iyi teçhizat için demircilere git." />
+		<string id="FLT0000393" text="Bu sancak için birden çok kez kan döktün. Bugünden itibaren tecrübeli askerlerimden birisin. Demirciler seni gereği gibi donatacak." />
+		<string id="FLT0000394" text="Saf sarsıldığında genç askerler sana bakıyor. Seni bu bölüğün kıdemlisi yapıyorum. Demircilere git; teçhizatın mevkinle uyumlu olmalı." />
+		<string id="FLT0000395" text="Bu bölükte senden daha çok güvendiğim kimse yok. Şampiyonum olarak yanımda duracaksın. Demircilerin elindeki en iyi teçhizatı al; bunu defalarca hak ettin." />
+		<string id="FLT0000396" text="Sizi hayal kırıklığına uğratmayacağım." />
+		<string id="FLT0000397" text="Sefer nasıl gidiyor, beyim?" />
+		<string id="FLT0000398" text="Gözünüzde ne durumdayım, beyim?" />
+		<string id="FLT0000399" text="Bana bir emriniz var mı, beyim?" />
+		<string id="FLT0000400" text="Asker. Çabuk söyle." />
+		<string id="FLT0000401" text="{HERO}. Ne var?" />
+		<string id="FLT0000402" text="Ah, {HERO}. Benimle yürü." />
+		<string id="FLT0000403" text="{ENEMIES} ile savaştayız. Kılıcını keskin tut." />
+		<string id="FLT0000404" text="{ARMY_LEADER} komutasındaki orduyla yürüyoruz. Sancağın yakınında kal." />
+		<string id="FLT0000405" text="Surlar düşecek. Bu yalnızca bir zaman ve kan meselesi." />
+		<string id="FLT0000406" text="Şimdilik sakin. Bunu idman için kullan." />
+		<string id="FLT0000407" text="Görevini yapıyorsun. Şimdilik bundan fazlası değil." />
+		<string id="FLT0000408" text="İyi hizmet ettin. Fark ettim." />
+		<string id="FLT0000409" text="En iyilerimden birisin, {HERO}. Bunu unuttuğumu sanma." />
+		<string id="FLT0000410" text="Yeni adamları talim ettir; bir sonraki çarpışmadan önce hazır olmalarını istiyorum." />
+		<string id="FLT0000411" text="Helalar kendi kendine kazılmayacak, çitin de kazıklara ihtiyacı var. İşe koyul." />
+		<string id="FLT0000412" text="Bu gece gözün yolda olsun. Kampta düşman atlılarıyla uyanmak istemiyorum." />
+		<string id="FLT0000413" text="Asker midesiyle savaşır. Bu gece sıcak bir şeyler yediklerinden emin ol." />
+		<string id="FLT0000415" text="Çadırlarda yaralılar var. Humma onları bulmadan sen onlarla ilgilen." />
+		<string id="FLT0000416" text="Kuşatma teçhizatına ve arabalara bir göz at. Her şeyin yola çıkmaya hazır olmasını istiyorum." />
+		<string id="FLT0000417" text="Erzakı ve maaş sandıklarını say. Adamlar paralarını istediğinde sürpriz istemiyorum." />
+		<string id="FLT0000418" text="Atlılarını önden götür ve düşman bizi bulmadan sen onu bul." />
+		<string id="FLT0000419" text="Bu gece çadırda bana katıl. Bir sonraki hamlemiz hakkında fikrini almak istiyorum." />
+		<string id="FLT0000420" text="Bu kamptaki mızrakların yarısı çatlak. Demircileri işe koş." />
+		<string id="FLT0000421" text="Eksiğimiz neyse bul getir, ama nereden geldiğini bana söyleme." />
+		<string id="FLT0000422" text="Konuşulması gereken köy muhtarları var. Onlara hangi sancağın kendilerini koruduğunu hatırlat." />
+		<string id="FLT0000423" text="Mallarını adil fiyattan sat. Kendi kampımda askerlerimin soyulmasına izin vermem." />
+		<string id="FLT0000424" text="Yapacak işe yarar bir şey bul, yoksa ben senin için bulurum." />
+		<string id="FLT0000425" text="Biraz düşüneyim, beyim." />
+		<string id="FLT0000426" text="Çok oyalanma. Birkaç gün içinde yine soracağım." />
+		<string id="FLT0000427" text="{SAS_SETTLEMENT} yerleşimini ziyaret et" />
+		<string id="FLT0000428" text="Yalnızca {TIER}. kademe ve üstündeki askerler kamptan ayrılabilir." />
+		<string id="FLT0000429" text="öncüsü" />
+		<string id="FLT0000430" text="levazım subayı" />
+		<string id="FLT0000431" text="cerrahı" />
+		<string id="FLT0000432" text="mühendisi" />
+		<string id="FLT0000433" text="ikinci kaptanı" />
+		<string id="FLT0000434" text="rotacısı" />
+		<string id="FLT0000435" text="{HOLDER} zaten birliğin {ROLE} olarak görev yapıyor." />
+		<string id="FLT0000436" text="{LORD} bu görevde senden daha iyi: {ROLE} ({SKILL} {LORD_SKILL}, seninki {PLAYER_SKILL})." />
+		<string id="FLT0000437" text="Bu birliğin {ROLE} görevine ihtiyacı yok." />
+		<string id="FLT0000438" text="{REASON} Angarya işlerine geri döndün." />
+		<string id="FLT0000439" text="İkinci kaptan: mürettebatı düzende, gövdeleri yamalı tutarsın.{newline}XP: Lostromo, gemi hasarı ve onarımlarından." />
+		<string id="FLT0000440" text="Rotacı: rotayı çizer, rüzgârları okursun.{newline}XP: Kaptanlık, yelken açarken." />
+		<string id="FLT0000441" text="Yelken açmadan önce armayı ve gövdeleri kontrol et. Denizde su almak istemiyorum." />
+		<string id="FLT0000442" text="Bize bir rota çiz. Hava bozmadan karaya çıkmak istiyorum." />
+		<string id="FLT0000443" text="[Görev] Gemileri ve mürettebatlarını düzende tutmak istiyorum." />
+		<string id="FLT0000444" text="[Görev] Denizde rotayı çizmek istiyorum." />
+		<string id="FLT0000445" text="Gerçek etki: beyin birliği senin Keşif becerin ve Öncü yetenekleriyle yol alır, düşmanları fark eder ve izleri okur." />
+		<string id="FLT0000446" text="Gerçek etki: beyin birliği yiyecek tüketimi, asker maaşları ve savaş morali için senin Kâhyalık becerini ve Levazım Subayı yeteneklerini kullanır." />
+		<string id="FLT0000447" text="Gerçek etki: beyin birliği senin Tıp becerini ve Cerrah yeteneklerini kullanır, böylece askerlerinin daha çoğu ölmek yerine yaralanır." />
+		<string id="FLT0000448" text="Gerçek etki: beyin birliği kuşatma makineleri inşa etmek ve kuşatma yürütmek için senin Mühendislik becerini ve Mühendis yeteneklerini kullanır." />
+		<string id="FLT0000449" text="Gerçek etki: beyin gemileri senin Lostromo becerini ve İkinci Kaptan yeteneklerini kullanır. Gemi hasarı ve onarımlarından Lostromo XP'si." />
+		<string id="FLT0000450" text="Gerçek etki: beyin birliği denizde senin Kaptanlık becerini ve Rotacı yeteneklerini kullanır. Yelken açarken Kaptanlık XP'si." />
+		<string id="FLT0000451" text="Gerçek etki: beyin askerleri talimlerinden günlük XP kazanır. Sana günlük Liderlik XP'si." />
+		<string id="FLT0000452" text="Yalnızca eğitim, birliğe etkisi yok: günlük {SKILL} XP'si." />
+		<string id="FLT0000453" text="Senin {SKILL} değerin: {PLAYER_SKILL}. {LORD}: {LORD_SKILL}." />
+		<string id="FLT0000454" text="{TIER}. kademe gerekir." />
+		<string id="FLT0000455" text="{SKILL} {VALUE} gerekir." />
+		<string id="FLT0000456" text="Beyinle {VALUE} ilişki gerekir." />
+		<string id="FLT0000457" text="Beyinle daha fazla ilişki ya da daha fazla Cazibe gerekir." />
+		<string id="FLT0000458" text="Askerin maaşı" />
+		<string id="FLT0000459" text="{LORD} klanı maaşını ödeyemiyor." />
+		<string id="FLT0000460" text="{PAYER} sana borçlu olduğu {AMOUNT} dinarı ödeyemiyor." />
+		<string id="FLT0000461" text="Hizmet Günleri" />
+		<string id="FLT0000462" text="Bu öldürme için +{GOLD} dinar. Öldürmeler: {KILLS}, zaferden sonra ödenecek: {TOTAL} dinar." />
+		<string id="FLT0000463" text="Savaş kaybedildi. Alt ettiğin {KILLS} düşman için kimse ödeme yapmayacak." />
+		<string id="FLT0000464" text="{HERO}, saflarını nasıl yardığını izledim: {KILLS} tanesi senin elinde düştü. Seni sancağımın altında görmekten gurur duyuyorum. Şu {GOLD}{COIN} senin; her sikkesini hak ettin." />
+		<string id="FLT0000465" text="{HERO}! Bugün düşmandan {KILLS} kişi senin elinde düştü. {LORD} bunu kendi gözleriyle gördü ve seninle gurur duyuyor. Payını benimle gönderdi: {GOLD}{COIN}. Her sikkesini hak ettin." />
+		<string id="FLT0000466" text="Sadece görevimi yaptım." />
+		<string id="FLT0000467" text="Bu gece ilk kadehler benden." />
+		<string id="FLT0000468" text="Bu karşılaşma için +{GOLD} dinar. Kazanılan karşılaşmalar: {KILLS}, idman bitince ödenecek: {TOTAL} dinar." />
+		<string id="FLT0000469" text="Adamlar bugün zaten idman yaptı. Yarın tekrar gel." />
+		<string id="FLT0000470" text="İdman yapamayacak kadar ağır yaralısın." />
+		<string id="FLT0000471" text="{LORD} bu çarpışma için maaşına {GOLD} dinar ekliyor." />
+		<string id="FLT0000472" text="Er" />
+		<string id="FLT0000473" text="Asker" />
+		<string id="FLT0000474" text="Onbaşı" />
+		<string id="FLT0000475" text="Çavuş" />
+		<string id="FLT0000476" text="Kıdemli" />
+		<string id="FLT0000477" text="Yüzbaşı" />
+		<string id="FLT0000478" text="Şampiyon" />
+		<string id="FLT0000479" text="Rütbe" />
+		<string id="FLT0000480" text="{ICON}[Kademe {TIER}] {RANK}" />
+		<string id="FLT0000481" text="" />
+		<string id="FLT0000482" text="Rütbende izin verilenler" />
+		<string id="FLT0000483" text="Sonraki rütbelerle açılanlar" />
+		<string id="FLT0000484" text="{RANK}: {TEXT}" />
+		<string id="FLT0000485" text="Maaş ve teçhizat: her rütbede artan günlük maaş ve silah ustasından senin kademene kadarki askerlerin teçhizatı." />
+		<string id="FLT0000486" text="Yerleşim ziyaretleri: beyin kasabasını, kalesini ya da köyünü ziyaret etmek için kamptan ayrıl." />
+		<string id="FLT0000487" text="Yoldaşlar: beyin birliğinde, kendi kesenden maaş ödeyerek {COUNT} yoldaşa kadar bulundur." />
+		<string id="FLT0000488" text="Çavuşluk görevi: beyin askerlerini talim ettir (onlara günlük XP, sana Liderlik XP'si). Liderlik ve beyin güveni gerekir." />
+		<string id="FLT0000489" text="Stratejistlik görevi: günlük Taktik XP'si. Taktik ve beyin güveni gerekir." />
+		<string id="FLT0000490" text="Subay: bir düzene komuta et ve onu savaştan önce seç, bir geminin dümenine geç, kasaba ve köylerden asker topla, Elçilik görevini iste ve klanının tam yoldaş sayısını yanında bulundur." />
+		<string id="FLT0000491" text="Şampiyon: silah ustasından tüm askerlerin ve beyin soylularının teçhizatı." />
+		<string id="FLT0000492" text="" />
+		<string id="FLT0000493" text="Beyin çadırından haber geldi. Safta yerini korudun ve kaçmadın; bu, acemilerin çoğunun başarabildiğinden fazlası. Bugünden itibaren ham bir levent değilsin. Demircilere git; paçavralardan daha iyisini hak ettin." />
+		<string id="FLT0000494" text="Şuna bak hele. Adamlar senden övgüyle söz ediyor, ben de öyle. Emir verildi: saflarda yükseliyorsun. Yeni teçhizatın için kılıç ustasına ve zırhçıya git, ama bu da başına vurmasın." />
+		<string id="FLT0000495" text="Bir kalkanı düzgün tutamadığın günleri hatırlıyorum. Şimdi bu sancak için birden çok kez kan döktün ve bugünden itibaren tecrübeli askerlerle birlikte duruyorsun. Demirciler seni gereği gibi donatacak. Beni gururlandır." />
+		<string id="FLT0000496" text="Saf sarsıldığında gençler şimdiden sana bakıyor. Ben de gördüm, bey de gördü. Artık bu bölüğün kıdemlisisin. Demircilere git; teçhizatın mevkinle uyumlu olmalı. Bir gün rütbede beni bile geçebilirsin." />
+		<string id="FLT0000497" text="Teşekkürler. Sizi hayal kırıklığına uğratmayacağım." />
+		<string id="FLT0000498" text="Böyle haberler genellikle daha yüksek rütbeli bir askerden gelir, ama şu anda birliğimde senden üstün kimse yok. Bu yüzden bir istisna yapıp sana bizzat kendim söylüyorum." />
+		<string id="FLT0000499" text="Beni iyi dinle, çünkü bu her kılıçtan daha önemli. Bir subay yalnızca sancağı izlemez, sancağın altında önderlik eder. Savaşta kendine ait bir düzene komuta edecek ve çarpışmadan önce yerini seçeceksin, denizde ise bir geminin dümenine geçebilirsin. Emrindeki adamların canları artık senin ellerinde. Onları ucuza harcama." />
+		<string id="FLT0000500" text="Ayrıca kasaba ve köylerden adam toplayabilir, benden elçilik görevi isteyebilir, yoldaşlar ve akrabalardan oluşan tam bir maiyet kurabilirsin. Maaşları kendi kesenden çıkar." />
+		<string id="FLT0000501" text="Bir şey daha: kamptan ayrılma hakkını kazandın. Beyin birliği bir kasabada, kalede ya da köyde durduğunda, kendi başına içeri girebilirsin. Yalnızca yürüyüşten önce geri dön." />
+		<string id="FLT0000502" text="Kamptan ayrılmak için güvenimi de kazandın. Bir kasabada, kalede ya da köyde durduğumuzda, orayı kendi başına ziyaret edebilirsin. Yola çıkmadan önce geri dön." />
+		<string id="FLT0000503" text="Bey ayrıca saflara güvendiğin kendi kılıcını getirebileceğini söylüyor. Bir yoldaş, dikkat et, maaşı beyin değil senin kesenden ödenir." />
+		<string id="FLT0000504" text="Güvendiğin bir kılıç varsa, saflarıma kendine ait bir yoldaş getirebilirsin. Maaşı kendi kesenden çıkar." />
+		<string id="FLT0000505" text="Bir yoldaşı daha yanında tutabilirsin, yine eskisi gibi kendi paranla." />
+		<string id="FLT0000506" text="Bir yoldaşı daha yanında tutabilirsin, maaşı yine eskisi gibi kendi kesenden ödenir." />
+		<string id="FLT0000507" text="Artık beyden çavuşluk görevi isteyebilirsin: yeni adamları talim ettirmek. Sert bir sese ve beyin güvenine ihtiyacın olacak, ama acemilerin senin gibi birine ihtiyacı var." />
+		<string id="FLT0000508" text="Artık benden çavuşluk görevi isteyip yeni adamları talim ettirebilirsin. Onlara önderlik edebileceğini göster, ben de bu işi sana emanet edeyim." />
+		<string id="FLT0000509" text="Taktik kafan yeterince iyiyse, bey seni artık bir stratejist olarak savaş masasının yanında bile isteyebilir." />
+		<string id="FLT0000510" text="Taktik kafan varsa, artık stratejistlerimden biri olarak hizmet etmeyi isteyebilirsin." />
+		<string id="FLT0000511" text="Doyurulacak bir boğaz daha. Arkada yürüyecek, helaları kazacak ve sana ne söylenirse onu yapacaksın. Yeterince uzun yaşarsan belki bir şeyler de öğrenirsin." />
+		<string id="FLT0000512" text="Seni duydum. Safını koruyabilen bir asker ekmeğini hak eder. Sana ihtiyacım var." />
+		<string id="FLT0000513" text="Senin mevkinde biri, benim saflarımda mı? Reddetsem aptallık etmiş olurum. Adamlarım senden çok şey öğrenebilir." />
+		<string id="FLT0000514" text="Oklar uçuşurken yerini koru, sancağımın altında iyi iş çıkarırsın." />
+		<string id="FLT0000515" text="Kahramanlara ihtiyacım yok. Maaşlarını alacak kadar uzun yaşayan askerlere ihtiyacım var." />
+		<string id="FLT0000516" text="Adamlarıma iyi bakarım. Bana iyi hizmet edersen asla aç kalmazsın." />
+		<string id="FLT0000517" text="Sana ödediğim her dinar kılıçlara harcamadığım bir dinardır. Hakkını ver." />
+		<string id="FLT0000518" text="Beni asla terk etmeyeceğine yemin et, ben de sözüne güveneyim." />
+		<string id="FLT0000519" text="Daha önce ne yaptığın umurumda değil. Yeter ki benden çalma." />
+		<string id="FLT0000520" text="Yaralılarımızı geride bırakmayız. Bunu unutma, silah arkadaşların da seni unutmaz." />
+		<string id="FLT0000521" text="Firariler asılır. Bunu aklında tut, iyi anlaşırız." />
+		<string id="FLT0000522" text="Hesaplarımı titizlikle tutarım. Anlaştığımız neyse tam olarak o ödenir, bir dinar fazlası değil." />
+		<string id="FLT0000523" text="Bu kadar laf yeter. Yürüyüş bizi beklemez." />
+		<string id="FLT0000524" text="Rütbendeki standart maaş, {TERM} günlük bir dönem için günde {WAGE}{COIN}." />
+		<string id="FLT0000525" text="Anlaştık. Hizmete hazırım." />
+		<string id="FLT0000526" text="Standart maaş mı? Ben bundan fazlasını ederim." />
+		<string id="FLT0000527" text="O halde savaş grubuma hoş geldin. Diğerleriyle birlikte sıraya gir." />
+		<string id="FLT0000528" text="Ha! Bir acemiden cüretkâr sözler. Peki, dönemin dolana kadar günde {RAISE}{COIN} fazla. Buna değdiğinden emin ol." />
+		<string id="FLT0000529" text="İyi asker bulmak zordur. Dönemin dolana kadar günde {RAISE}{COIN} fazla." />
+		<string id="FLT0000530" text="Senin mevkindeki biri için dönemin dolana kadar günde {RAISE}{COIN} fazlasını bulabilirim." />
+		<string id="FLT0000531" text="Şansını zorlama, acemi. Standart maaş, istersen al istersen bırak." />
+		<string id="FLT0000532" text="Hayır. Standart maaş, senin rütbendeki her askerin aldığıdır. İstersen al istersen bırak." />
+		<string id="FLT0000533" text="Sana değer veriyorum ama hazinemin de sınırları var. Standart maaş, istersen al istersen bırak." />
+		<string id="FLT0000534" text="O halde standart maaş olsun." />
+		<string id="FLT0000535" text="O halde başka bir bey bulurum." />
+		<string id="FLT0000536" text="Maaşım artarsa yeniden yazılırım." />
+		<string id="FLT0000537" text="Başarı ihtimali: %{CHANCE}" />
+		<string id="FLT0000538" text="Pazarlıkla belirlenen maaş" />
+		<string id="FLT0000539" text="Benimle konuşmak mı istedin, {HERO}?" />
+		<string id="FLT0000540" text="Beyim, hizmetinizden ayrılmama izin vermenizi istiyorum." />
+		<string id="FLT0000541" text="Paramı daha yeni aldın, şimdiden gitmek mi istiyorsun? {TERM} gün için yazıldın. Görevinin başına dön, asker." />
+		<string id="FLT0000542" text="Dönemin dolana kadar, yani {DAYS} gün daha hizmet edeceğine yemin ettin. Erken çıkmak istiyorsan, iaşen ve eğitiminin bana maliyetini geri öde: {AMOUNT}{COIN}." />
+		<string id="FLT0000543" text="Dönemin bitmesine daha {DAYS} gün varken bir subaydan vazgeçmek bana ağır gelir. Sormaya hakkın var, gitmen gerekiyorsa git, ama bunu unutmayacağım." />
+		<string id="FLT0000544" text="İşte para. Beni serbest bırakın." />
+		<string id="FLT0000545" text="O halde dönemimi tamamlayacağım." />
+		<string id="FLT0000546" text="Teşekkürler beyim. Gidiyorum." />
+		<string id="FLT0000547" text="Bir daha düşündüm de, kalacağım." />
+		<string id="FLT0000548" text="{AMOUNT}{COIN} paran yok." />
+		<string id="FLT0000549" text="Hizmet kaydı" />
+		<string id="FLT0000550" text="Sonraki rütbe: {RANK}, {XP} XP kaldı" />
+		<string id="FLT0000551" text="Ulaşılan en yüksek rütbe" />
+		<string id="FLT0000552" text="Hizmet dönemi: {DAYS} gün kaldı" />
+		<string id="FLT0000553" text="Hizmet dönemi: tamamlandı" />
+		<string id="FLT0000554" text="İtibar" />
+		<string id="FLT0000555" text="Diğer krallıklar" />
+		<string id="FLT0000556" text="Bu beyin hizmetine yeniden yazılırsan, onun yanında en son sahip olduğun rütbeden başlarsın; krallık nezdindeki itibarın hak ettiriyorsa daha yükseğinden. Asker kaçağı olarak ayrılmak bir rütbeye mal olur." />
+		<string id="FLT0000557" text="En yüksek rütbede, {KINGDOM} nezdinde {VALUED} ve {LORD} nezdinde {FAVOURED} olduğunda, krallığın hükümdarı sana vasallık teklif edecek." />
+		<string id="FLT0000558" text="Denizde kaçacak yer yok." />
+		<string id="FLT0000559" text="{LORD} adlı beyin kampından gizlice sıvış. Görülmeden kaçma ihtimali: %{CHANCE}. Yakalansan da yakalanmasan da {FACTION} seni firari olarak damgalayacak." />
+		<string id="FLT0000560" text="Kamptan görülmeden sıvışmaya niyetlisin. {LORD} adlı beyin nöbetçileri seni yakalarsa, bunun hesabını ona vereceksin. Devam edilsin mi?" />
+		<string id="FLT0000561" text="Kamptan görülmeden sıvıştın. {FACTION} seni bir firari olarak hatırlayacak." />
+		<string id="FLT0000562" text="{HERO}. Nöbetçilerim seni daha kamptan gözden kaybolmadan sürükleyip geri getirdi. Kendini savunmak için ne diyeceksin?" />
+		<string id="FLT0000563" text="Hiçbir mazeretim yok, beyim." />
+		<string id="FLT0000564" text="Herkes bir kez tökezler. Kırbaç yiyecek, ahmaklığının bedelini ödeyecek ve rütbeni kaybedeceksin, sonra da hizmet edeceksin. Beni pişman etme." />
+		<string id="FLT0000565" text="Benimkinden iyi ordular firarilerini asar. Sadece zincirlerde çürüyeceğin için kendini şanslı say. Götürün bunu!" />
+		<string id="FLT0000566" text="Seni bir kez affettim. İkinci kez affetmeyeceğim. Götürün bunu!" />
+		<string id="FLT0000567" text="Kırbaç yedin ve {HP} can puanı kaybettin." />
+		<string id="FLT0000568" text="{AMOUNT}{COIN} para cezası ödedin." />
+		<string id="FLT0000569" text="Rütben {RANK} rütbesine düşürüldü." />
+		<string id="FLT0000570" text="Denizde mümkün değil." />
+		<string id="FLT0000571" text="{BANDITS} grubunu seni kovalamaya kışkırtmak için tek başına onlara doğru at sürüyorsun." />
+		<string id="FLT0000572" text="{BANDITS} yemi yuttu! Onlar peşindeyken {LORD} adlı beyin birliğine geri at sürüyorsun." />
+		<string id="FLT0000573" text="{BANDITS} yemi yuttu ve seni kovalıyor." />
+		<string id="FLT0000574" text="{BANDITS} grubunu doğruca {LORD} adlı beyin birliğinin üstüne sürdün." />
+		<string id="FLT0000575" text="{BANDITS} sana yetişti. Kurtulup {LORD} adlı beyin birliğine dönmeyi başardın, ama {HP} can puanı kaybettin." />
+		<string id="FLT0000576" text="Vazgeç ve geri dön" />
+		<string id="FLT0000577" text="Vazgeçip {LORD} adlı beyin birliğine geri döndün." />
+		<string id="FLT0000578" text="{BANDITS} kovalamaktan vazgeçti. {LORD} adlı beyin birliğine geri döndün." />
+		<string id="FLT0000579" text="Yalnızca {TIER}. kademe ve üstündeki askerlere yem olarak at sürme konusunda güvenilir." />
+		<string id="FLT0000580" text="Yem akınları: yakındaki haydutları beyin ordusuna çekmek için tek başına at sür." />
+		<string id="FLT0000581" text="Hızlı bir atın ve sağlam sinirlerin varsa, artık yem olarak at sürebilirsin. Yakındaki haydutlara kendini göster, seni geri kovalasınlar, gerisini beyin adamları halleder." />
+		<string id="FLT0000582" text="Yem olarak da at sürebilirsin. Yakında haydutlar pusuya yattığında kendini göster, seni bize kadar kovalasınlar, adamlarım da işlerini bitirsin." />
+		<string id="FLT0000583" text="{TARGET} hedefine saldırmak için {LORD} adlı beyin atlılarından {RIDERS} kişiyle at sürüyorsun." />
+		<string id="FLT0000584" text="Atlılarla birlikte {LORD} adlı beyin birliğine geri dönüyorsun." />
+		<string id="FLT0000585" text="Akını iptal et" />
+		<string id="FLT0000586" text="Akını iptal ettin. Atlılar seninle birlikte {LORD} adlı beyin birliğine dönüyor." />
+		<string id="FLT0000587" text="{LORD} adlı beyin birliği savaşta. Akını iptal edip atlılarla birlikte geri dönüyorsun." />
+		<string id="FLT0000588" text="Atlılar {LORD} adlı beyin birliğine yeniden katıldı." />
+		<string id="FLT0000589" text="{LORD} adlı beyin birliği bir yerleşimdeyken mümkün değil." />
+		<string id="FLT0000590" text="Böyle bir akında süvariye önderlik etme konusunda yalnızca {TIER}. kademe ve üstündeki askerlere güvenilir." />
+		<string id="FLT0000591" text="Köylü baskınları: yoldaki düşman köylülere karşı beyin atlılarına önderlik et." />
+		<string id="FLT0000592" text="Kervan baskınları: düşman kervanlarına karşı beyin atlılarına önderlik et." />
+		<string id="FLT0000593" text="Bey artık atlıları da sana emanet ediyor. Yakındaki yolda düşman köylüler olduğunda, birkaç atlıyı alıp üzerlerine gidebilirsin." />
+		<string id="FLT0000594" text="Artık atlılarımı da sana emanet ediyorum. Düşman köylüler yakından geçtiğinde, birkaç atlı al ve üzerlerine çullan." />
+		<string id="FLT0000595" text="Artık düşman kervanları da. Biri yakından geçtiğinde, beyin atlılarını onun üzerine sürebilirsin." />
+		<string id="FLT0000596" text="Artık yakından geçen düşman kervanlarına karşı da atlılarıma önderlik edebilirsin." />
+		<string id="FLT0000597" text="Söyleyecek başka bir şeyim yok, beyim." />
+		<string id="FLT0000598" text="Ha! İşte bu kolayca geçiştirebileceğim bir sav değil.[if:convo_calm_friendly]" />
+		<string id="FLT0000599" text="Hmm. Bunda bir şey var.[if:convo_thinking]" />
+		<string id="FLT0000600" text="Sessiz ol! Beni aptal mı sanıyorsun?[if:convo_stern]" />
+		<string id="FLT0000601" text="Yeter! Duymak istediğim her şeyi duydum.[if:convo_stern]" />
+		<string id="FLT0000602" text="Sabrımı sınıyorsun. Bu pazarlık burada biter![if:convo_stern]" />
+		<string id="FLT0000603" text="Hayır. {FAIL_LINE}[if:convo_grave]" />
+		<string id="FLT0000604" text="Yeter! Pazardaki balıkçı kadınlar gibi pazarlık ediyorsun. Standart maaş, hâlâ teklif ettiğim için de şükret.[if:convo_stern]" />
+		<string id="FLT0000605" text="Üç tur tartışma. Ne kadar iyi giderse zam o kadar büyük olur (%{MIN}–{MAX}). İkna edemezsen: {FAIL} ilişki; büyük bir gaf: {BLUNDER}." />
+		<string id="FLT0000606" text="Subaylarım zaten çoğu şövalye oğlundan daha iyi maaş alıyor. Daha ne isteyebilirsin?[if:convo_thinking]" />
+		<string id="FLT0000607" text="Saflarımdaki her kıdemli, maaşının iki katını hak ettiğine yemin eder. Senin onlardan ne farkın var?[if:convo_thinking]" />
+		<string id="FLT0000608" text="Henüz benim için kan dökmedin. Neden sana kampa çıkagelen sıradan bir çiftçi oğlundan fazlasını ödeyeyim?[if:convo_thinking]" />
+		<string id="FLT0000609" text="Laf. Hepsini daha önce duydum." />
+		<string id="FLT0000610" text="Saf sarsıldığında onu kimin tuttuğunu çavuşlarınıza sorun. Ben savaşın en kızıştığı yerde dövüşürüm." />
+		<string id="FLT0000611" text="Adamlar beni dinler. Bana iyi ödeyin, onlar da iyi hizmetin ödüllendirildiğini görsün." />
+		<string id="FLT0000612" text="En iyi askerlerini ödüllendiren bir bey onların yokluğunu hiç çekmez. Adamlar kamp ateşlerinin başında konuşur, beyim." />
+		<string id="FLT0000613" text="Hazinem sandığından daha cılız. Sana harcadığım her dinar, adamların ekmeğine harcayamadığım bir dinardır.[if:convo_grave]" />
+		<string id="FLT0000614" text="Hesaplarımı titizlikle tutarım. Bu zammın kendini nasıl amorti edeceğini göster bana.[if:convo_thinking]" />
+		<string id="FLT0000615" text="Savaş altını adamlardan daha hızlı yer bitirir. Neden onu sana daha fazla harcayayım?[if:convo_thinking]" />
+		<string id="FLT0000616" text="Bu benim hazinemi doldurmaz." />
+		<string id="FLT0000617" text="Bana birkaç dinar fazlası, yerimi alacak bir adamı eğitmekten çok daha ucuza gelir." />
+		<string id="FLT0000618" text="Bana değerim kadar ödeyin, ben de bunu ganimet ve fidyelerle iki katıyla geri kazandırayım." />
+		<string id="FLT0000619" text="Başka beyler de bana teklifte bulundu, beyim. Emeğime değecekse sancağınızın altında kalmayı tercih ederim." />
+		<string id="FLT0000620" text="Sana ne ödersem senin rütbendeki her adama da ödemek zorundayım. Kimseyi kayırmam.[if:convo_thinking]" />
+		<string id="FLT0000621" text="Maaşını artırırsam, sabaha kampın yarısı avuç açmış halde çadırımın önünde olur.[if:convo_thinking]" />
+		<string id="FLT0000622" text="Hayır. Böyle bir örnek oluşturmayacağım." />
+		<string id="FLT0000623" text="O halde onlar da benim gibi hak etsin. En iyiye verilen zam, diğerlerini daha sıkı dövüşmeye iter." />
+		<string id="FLT0000624" text="Bunu bir iyilik değil, rütbemin maaşı sayın. Defterleriniz temiz kalır, adamlar da bir hediye değil bir kural görür." />
+		<string id="FLT0000625" text="O halde aramızda kalsın. Bununla övünmeyeceğime söz veriyorum." />
+		<string id="FLT0000626" text="Pekâlâ, derdini anlattın. Dönemin dolana kadar günde {RAISE}{COIN} fazla. Bu seni tatmin eder mi?[if:convo_thinking]" />
+		<string id="FLT0000627" text="Anlaştık, beyim." />
+		<string id="FLT0000628" text="Ben bundan fazlasını ederim ve bunu siz de biliyorsunuz." />
+		<string id="FLT0000629" text="O halde karar verildi. Yeni maaşınla sancağımın altında bir dönem daha.[if:convo_calm_friendly]" />
+		<string id="FLT0000630" text="Tartışmaya devam: bir tur daha. İyi bir cevap teklifi artırır; büyük bir gaf teklifi kaybettirir ve {BLUNDER} ilişkiye mal olur." />
+		<string id="FLT0000631" text="Beni dinleyin, beyim. Ayrılmanın daha iyi bir yolu var." />
+		<string id="FLT0000632" text="Cevabım değişmedi. Şartlar sana söylediğim gibi.[if:convo_grave]" />
+		<string id="FLT0000633" text="Yeter! Görevinin başına dön ve {DAYS} gün boyunca beni bu konuyla bir daha rahatsız etme.[if:convo_stern]" />
+		<string id="FLT0000634" text="Üç tur tartışma. Kazanırsan, {RELATION} ilişki yerine onun iyi niyetiyle ayrılırsın. Her dönemde bir kez; büyük bir gaf {BLUNDER} ilişkiye mal olur ve {DAYS} gün boyunca sormanı engeller." />
+		<string id="FLT0000635" text="Üç tur tartışma. Kazanırsan, ödeme yapmadan ayrılırsın. Her dönemde bir kez; büyük bir gaf {BLUNDER} ilişkiye mal olur ve {DAYS} gün boyunca sormanı engeller." />
+		<string id="FLT0000636" text="Pekâlâ. Benim hayır duamla git ve kendi adamların olduğunda bu haneyi hayırla an.[if:convo_calm_friendly]" />
+		<string id="FLT0000637" text="Pekâlâ. Bana dürüstçe hizmet ettin. Git, paran da sende kalsın.[if:convo_calm_friendly]" />
+		<string id="FLT0000638" text="Seferin ortasında ayrılan bir subay bütün kampı huzursuz eder. Adamlar nedenini soracak.[if:convo_thinking]" />
+		<string id="FLT0000639" text="{DAYS} gün daha hizmet etmek için yazıldın. Asker sözünü tutar, yoksa hiç asker değildir.[if:convo_thinking]" />
+		<string id="FLT0000640" text="Yemin yemindir." />
+		<string id="FLT0000641" text="Hizmet ettiğim her gün sözümü tuttum. Sizden sözümü bozmama izin vermenizi değil, beni ondan azat etmenizi istiyorum." />
+		<string id="FLT0000642" text="Evden haber geldi, beyim. Ailemin bana ihtiyacı var. Yoksa bunu istemezdim." />
+		<string id="FLT0000643" text="Yerim gün batmadan dolar. Oraya geçecek adamları ben eğittim." />
+		<string id="FLT0000644" text="Senden bir subay yaratmak için yıllarımı harcadım. Bunu kim ödeyecek?[if:convo_grave]" />
+		<string id="FLT0000645" text="İaşen ve eğitimin bana {AMOUNT}{COIN} mal oldu. Çekip gidersen bunu kim ödeyecek?[if:convo_grave]" />
+		<string id="FLT0000646" text="Övünmek hesap kapatmaz." />
+		<string id="FLT0000647" text="Getirdiğim ganimetleri ve size kazandırdığım fidyeleri sayın. O borç ödendi, hem de fazlasıyla." />
+		<string id="FLT0000648" text="Cömert bir bey, huzur içinde gitmesine izin verdiği her adam tarafından hatırlanır. Böyle bir sancağa adamlar akın eder." />
+		<string id="FLT0000649" text="Sizin için savaştığım her muharebe o borcu kanla ödedi." />
+		<string id="FLT0000650" text="Peki ya kılıcına yine ihtiyacım olursa?[if:convo_thinking]" />
+		<string id="FLT0000651" text="Vaatler ucuzdur." />
+		<string id="FLT0000652" text="O zaman haber gönderin, gelirim. Bunun üzerine yemin ederim." />
+		<string id="FLT0000653" text="O zaman beni ardımda kendi adamlarımla hazır bulursunuz." />
+		<string id="FLT0000654" text="Buradan kıyıya kadar her meyhanede sizi hayırla anacağım. İyi askerler sancağınızı arayıp bulacak." />
+		<string id="FLT0000655" text="Beni dinleyin, beyim. Yalvarırım." />
+		<string id="FLT0000656" text="İyi konuşuyorsun ve sana inandığımı görüyorum. Rütbeni kaybedersin ama derini ve keseni korursun. Beni pişman etme.[if:convo_calm_friendly]" />
+		<string id="FLT0000657" text="Firarın üstüne bir de yalanlar ve mazeretler mi? Yeterince duydum. Götürün bunu![if:convo_stern]" />
+		<string id="FLT0000658" text="Üç tur tartışma; onun Merhameti ve onun gözündeki itibarın da hesaba katılır. Kazanırsan seni kırbaç, para cezası ve bir rütbe indirimiyle affeder; parlak bir savunma yaparsan yalnızca rütbe gider. Başaramazsan zindan." />
+		<string id="FLT0000659" text="Benim kampımda firariler en yakın ağaca asılır. Bana ipin beklemesi için tek bir sebep söyle.[if:convo_stern]" />
+		<string id="FLT0000660" text="Kendi adamlarımı cezalandırmaktan zevk almam. Ama sancağımın altında yemin ettin ve gecenin karanlığında onu bozdun. Neden?[if:convo_grave]" />
+		<string id="FLT0000661" text="Sancağımın altında yemin ettin ve gecenin karanlığında onu bozdun. Neden?[if:convo_grave]" />
+		<string id="FLT0000662" text="Bu hiçbir şeyi değiştirmez." />
+		<string id="FLT0000663" text="Hiçbir mazeretim yok, beyim. Bir gecelik korkuya yenik düştüm ve bundan utanıyorum." />
+		<string id="FLT0000664" text="Kaçmıyordum, beyim. Yolu keşfetmek için at sürdüm ve karanlıkta yolumu kaybettim." />
+		<string id="FLT0000665" text="Adamlara yanınızda nasıl dövüştüğümü sorun. Tek bir kötü gece bütün bunları silmez." />
+		<string id="FLT0000666" text="Bunu görmezden gelirsem, bir sonraki yeni aya kadar kampın yarısı gitmiş olur. Onlara ne dememi istersin?[if:convo_thinking]" />
+		<string id="FLT0000667" text="Adamlar yalnızca zayıflık görür." />
+		<string id="FLT0000668" text="Onlara beni cezalandırdığınızı ve canımı bağışladığınızı söyleyin. Hem adaleti hem merhameti görürler ve bunun için sizi daha çok izlerler." />
+		<string id="FLT0000669" text="Eğitimli adamınız az. İp size bir askere mal olur; kırbaç ise hiçbir şeye." />
+		<string id="FLT0000670" text="Asılmış bir adam kimse için dövüşmez, beyim. Borcumu kılıcımla ödememe izin verin." />
+		<string id="FLT0000671" text="Peki sana neden bir daha güveneyim?[if:convo_thinking]" />
+		<string id="FLT0000672" text="Güven kazanılır, dilenilmez." />
+		<string id="FLT0000673" text="Çünkü size burada, adamlarınızın önünde söz veriyorum. Bir daha bozarsam beni kendi ellerinizle cezalandırın." />
+		<string id="FLT0000674" text="Bir sonraki savaşta beni ön safa koyun. Gözümü kırparsam beni kendi ellerinizle asabilirsiniz." />
+		<string id="FLT0000675" text="Çünkü bu kampta başka kimin kaçmaya niyetli olduğunu biliyorum. Beni bağışlayın, isimleri sizin olsun." />
+		<string id="FLT0000676" text="{LORD}, {DAYS} gün daha ayrılma talebi dinlemeyecek." />
+		<string id="FLT0000677" text="Acemiler: {RECRUIT}" />
+		<string id="FLT0000678" text="Eğitim ilerlemesi: {PROGRESS} / {GOAL}" />
+		<string id="FLT0000679" text="Kalan acemiler: {LEFT}" />
+		<string id="FLT0000680" text="Yenilen rakipler: {KILLS}" />
+		<string id="FLT0000681" text="Eğitimi tamamlamak için acemilerinle karşılaşmalar kazan. Acemilerin hepsi önce nakavt olursa görev başarısız olur." />
+		<string id="FLT0000682" text="Eğitim tamamlandı. Beyine rapor vermek için Tab'a bas." />
+		<string id="FLT0000683" text="Bütün acemiler yerde. Arenadan ayrılmak için Tab'a bas." />
+		<string id="FLT0000684" text="Arenadan ayrılmak için Tab'a bas (şimdi ayrılırsan görev başarısız olur)" />
+		<string id="FLT0000685" text="Eşyaların güvende kalması için ağırlık kafilesine gider. Lordun gitmene izin verdiğinde onları geri alırsın; hizmetin başka bir şekilde sona ererse kaybolurlar." />
+		<string id="FLT0000686" text="Askerlerini eğit ({SAS_TRAINING_FEE}{SAS_COIN})" />
+		<string id="FLT0000687" text="Eğitim için en az {COUNT} sağlıklı askere ihtiyacın var." />
+		<string id="FLT0000688" text="Arena ustasının ücretini ödeyemezsin." />
+		<string id="FLT0000689" text="Arena ustası sana kumu ve bir raf körleştirilmiş talim silahını {FEE}{COIN} karşılığında kiralıyor. Adamların sana ve yoldaşlarına karşı çıkar, en acemileri önce. Nakavt olan her adam yaralanır." />
+		<string id="FLT0000690" text="Düşman bey senden nefret ediyor" />
+		<string id="FLT0000691" text="Bu, mevcut beyin ve fraksiyonunla ilişkilerine zarar verecek" />
+		<string id="FLT0000692" text="Beyin klanı krallığı terk ettiği için askerlik iptal edildi" />
+		<string id="FLT0000693" text="Otomatik idman açık. Kontrolü almak için H'ye bas." />
+		<string id="FLT0000694" text="İdmanı bitirmek için Tab'a bas" />
+		<string id="FLT0000695" text="Yenilen rakipler: {KILLS} (senin elinle: {OWN})" />
+		<string id="FLT0000696" text="Kalan rakipler: {LEFT}" />
+		<string id="FLT0000697" text="Kazanılan altın: {GOLD} dinar (idman bitince ödenir)" />
+		<string id="FLT0000698" text="Hizmet XP'si: {XP} / {MAX}" />
+		<string id="FLT0000699" text="Ek bey itibarı: +{REPUTATION} / +{MAX}" />
+		<string id="FLT0000700" text="{PLAYER}, {LORD} birliğine {RANK} rütbesiyle katıldı." />
+		<string id="FLT0000701" text="{PLAYER}, {LORD} birliğinde {RANK} rütbesine terfi etti." />
+		<string id="FLT0000702" text="{PLAYER}, {LORD} birliğinde {RANK} rütbesine düşürüldü." />
+		<string id="FLT0000703" text="{PLAYER}, {LORD} birliğinde yeni bir görev üstlendi." />
+		<string id="FLT0000704" text="{PLAYER}, savaşın ortasında {OLD_LORD} adlı lordu bırakıp {LORD} tarafına geçti." />
+		<string id="FLT0000705" text="{PLAYER}, {DAYS} günün ardından {RANK} rütbesiyle {LORD} hizmetinden onurla ayrıldı." />
+		<string id="FLT0000706" text="{PLAYER}, {DAYS} günlük hizmetin ardından {LORD} birliğinden firar etti." />
+		<string id="FLT0000707" text="{PLAYER}, {LORD} birliğinden firar etmeye çalıştı ve zindanı boyladı." />
+		<string id="FLT0000708" text="{LORD}, hizmet süresi dolmadan {PLAYER} için terhis izni verdi." />
+		<string id="FLT0000709" text="{PLAYER}, {FACTION} vasalı olmak için {LORD} birliğinin saflarından ayrıldı." />
+		<string id="FLT0000710" text="{PLAYER}, {FACTION} hükümdarının vasallık teklifine yanıt vermek için {LORD} birliğinden ayrıldı." />
+		<string id="FLT0000711" text="{PLAYER} için hizmet, {LORD} öldüğünde sona erdi." />
+		<string id="FLT0000712" text="{PLAYER} için hizmet, {LORD} esir düştüğünde sona erdi." />
+		<string id="FLT0000713" text="{PLAYER} esir düştü ve {LORD} birliğindeki hizmeti sona erdi." />
+		<string id="FLT0000714" text="{PLAYER} için hizmet, {LORD} klanı krallığından ayrıldığında sona erdi." />
+		<string id="FLT0000715" text="{PLAYER} için {LORD} birliğindeki hizmet {DAYS} günün ardından sona erdi." />
+		<string id="FLT0000716" text="{PLAYER}, {LORD} birliğinin bir haydut pususunu püskürtmesine yardım etti." />
+		<string id="FLT0000717" text="{PLAYER}, {LORD} birliğine kurulan bir haydut pususunda savaştı ve haydutlar kazandı." />
+		<string id="FLT0000718" text="{PLAYER}, kaçak avcıları {SETTLEMENT} köyünden kovmakta {LORD} adlı lorda yardım etti." />
+		<string id="FLT0000719" text="{SETTLEMENT} köyündeki kaçak avcılar {LORD} adamlarını ve {PLAYER} adlı askeri yendi." />
+		<string id="FLT0000720" text="{PLAYER}, {SETTLEMENT} köyünden haraç toplayan firarileri yok etmekte {LORD} birliğine yardım etti." />
+		<string id="FLT0000721" text="{SETTLEMENT} köyünden haraç toplayan firariler {LORD} birliğini ve {PLAYER} adlı askeri yendi." />
+		<string id="FLT0000722" text="{PLAYER}, {SETTLEMENT} şehrinde {HERO} adına {RIVAL} çetesine karşı bir sokak kavgası kazandı." />
+		<string id="FLT0000723" text="{PLAYER}, {SETTLEMENT} şehrinde {HERO} adına {RIVAL} çetesine karşı bir sokak kavgası kaybetti." />
+		<string id="FLT0000724" text="{PLAYER}, {HERO} adlı kişinin {SETTLEMENT} şehrinde {RIVAL} çetesiyle dövüşme teklifini reddetti." />
+		<string id="FLT0000725" text="{PLAYER}, {RIVAL} adamlarını {SETTLEMENT} şehrindeki {HERO} dükkânından kovdu." />
+		<string id="FLT0000726" text="{RIVAL} adamları {PLAYER} adlı askeri dövüp {SETTLEMENT} şehrindeki {HERO} dükkânını soydu." />
+		<string id="FLT0000727" text="{PLAYER}, {SETTLEMENT} şehrinde {RIVAL} adamlarına karşı {HERO} adlı kişiye yardım etmeyi reddetti." />
+		<string id="FLT0000728" text="{PLAYER}, {SETTLEMENT} arenasında {LORD} birliğinin acemilerini eğitti." />
+		<string id="FLT0000729" text="{PLAYER}, {SETTLEMENT} arenasında {LORD} birliğinin acemilerini eğitmeyi başaramadı." />
+		<string id="FLT0000730" text="{PLAYER}, {LORD} adlı lordun {SETTLEMENT} şehrinde acemileri eğitme emrini reddetti." />
+		<string id="FLT0000731" text="{PLAYER}, yağmalanmış {SETTLEMENT} köyünde bulunan yetim {CHILD} adlı çocuğu yanına aldı." />
+		<string id="FLT0000732" text="{PLAYER}, yağmalanmış {SETTLEMENT} köyünde bir yetimi geride bıraktı." />
+		<string id="FLT0000733" text="Ağırlık kafilesinde bıraktığın eşyalar kayboldu." />
+		<string id="FLT0000734" text="Rakip sırasını seç" />
+		<string id="FLT0000735" text="Yendiğin rakip ne kadar güçlüyse o kadar çok hizmet XP'si kazanırsın." />
+		<string id="FLT0000736" text="Önce en zayıflar" />
+		<string id="FLT0000737" text="Rütbemden başla" />
+		<string id="FLT0000738" text="Önce en güçlüler" />
+		<string id="FLT0000739" text="Merdiven" />
+		<string id="FLT0000740" text="Karışık" />
+		<string id="FLT0000741" text="Yalnızca acemi birlikler" />
+		<string id="FLT0000742" text="Önce en düşük kademe, sonra kademe kademe yukarı." />
+		<string id="FLT0000743" text="Önce rütbenin kademesindeki birlikler, sonra daha yüksek kademeler, ardından daha düşükler en güçlüden aşağıya doğru." />
+		<string id="FLT0000744" text="Önce en yüksek kademe, sonra kademe kademe aşağı." />
+		<string id="FLT0000745" text="En düşükten yukarı her kademeden bir asker, sonra yeniden en alttan." />
+		<string id="FLT0000746" text="Tüm kademelerden birlikler rastgele sırayla." />
+		<string id="FLT0000747" text="Yalnızca {TIER}. kademeye kadar birlikler, kahraman yok." />
+		<string id="FLT0000748" text="{TIER}. kademeye kadar sağlıklı birlik yok." />
+		<string id="FLT0000749" text="Ardından birliğin diğer kahramanları gelir, lord en son çıkar." />
+		<string id="FLT0000750" text="Lord ve birliğin diğer kahramanları onlardan önce çıkar." />
+		<string id="FLT0000751" text="Hizmet süreni şerefle tamamladın. Seni memnuniyetle geri alırım." />
+		<string id="FLT0000752" text="Seni bir kez bıraktım. Demek saflar dışındaki hayat sana göre değilmiş?" />
+		<string id="FLT0000753" text="Gece vakti kampımdan kaçtın. Sana bir şans daha vereceğim, ama yalnızca bir tane." />
+		<string id="FLT0000754" text="Gece vakti kampımdan kaçtın. Seni asmalıyım, ama mızrakçım az. Bir yanlış adım at, keşke asılsaydım dersin." />
+		<string id="FLT0000755" text="Hizmetimden son ayrılmaya çalıştığında adamlarım seni zincirler içinde geri sürükledi. Beni pişman etme." />
+		<string id="FLT0000756" text="Savaşın ortasında düşmanlarımın tarafına geçtin. Bunun için seni asmalıyım. Bir adım çizgiyi aşarsan, asarım." />
+		<string id="FLT0000757" text="Esir düştüğümde adamlarım dağıldı, sen de onlarla birlikte. Tanıdık bir yüz görmek güzel." />
+		<string id="FLT0000758" text="Öldüğünü ya da köle tüccarlarına satıldığını sandık. Seni sağ görmek güzel." />
+		<string id="FLT0000759" text="Geçen sefer yollarımız ayrıldı. Seni yeniden görmek güzel." />
+		<string id="FLT0000760" text="Uzun süre uzak kalmadın." />
+		<string id="FLT0000761" text="Uzun zaman oldu." />
+		<string id="FLT0000762" text="Eski rütben olan {RANK} rütbesini koruyorsun." />
+		<string id="FLT0000763" text="Eski rütben olan {OLD_RANK} gitti. {RANK} rütbesiyle yeniden başlıyorsun." />
+		<string id="FLT0000764" text="Sağduyuma rağmen seni bir kez geri aldım. İkinci bir şans olmayacak. Götürün bunu!" />
+		<string id="FLT0000765" text="Yakalanırsan {LORD} seni dinlemeyecek: doğrudan zindana gideceksin." />
+		<string id="FLT0000766" text="{PERK} ({HERO})" />
+		<string id="FLT0000767" text="{PERK} ×{COUNT}" />
+		<string id="FLT0000768" text="{PERK}: +{AMOUNT} şöhret" />
+		<string id="FLT0000769" text="{PERK}: +{AMOUNT} altın" />
+		<string id="FLT0000770" text="{PERK}: +{AMOUNT} askerlik XP'si" />
+		<string id="FLT0000771" text="{PERK}: {LORD} ile +{AMOUNT} itibar" />
+		<string id="FLT0000772" text="{PERK}: {LORD} ile +{AMOUNT} ilişki" />
+		<string id="FLT0000773" text="{PERK}: {LORD} adlı beyin askerlerine +{AMOUNT} XP" />
+		<string id="FLT0000774" text="{PERK}: ekstra beceri XP'si (isabet: {COUNT})" />
+		<string id="FLT0000775" text="Asker Olarak Hizmet : Savaşta yayayken yakın dövüş isabetleri ve öldürmeleri %{PERCENT} daha fazla hizmet XP'si kazandırır." />
+		<string id="FLT0000776" text="Asker Olarak Hizmet : Savaşta saniyede {SPEED} metreden hızlı hareket eden bir düşmana isabet eden arbalet atışları iki kat beceri XP'si kazandırır." />
+		<string id="FLT0000777" text="Asker Olarak Hizmet : Acemi eğitimi olayında tarafının isabetleri ve öldürmeleri %{PERCENT} daha fazla eğitim ilerlemesi sağlar." />
+		<string id="FLT0000778" text="Asker Olarak Hizmet : Savaşta {DISTANCE} metreden uzaktan isabet eden fırlatma silahı atışları iki kat beceri XP'si kazandırır." />
+		<string id="FLT0000779" text="Asker Olarak Hizmet : Maaş pazarlığında, firar için af dileğinde ve terhis ricasında argümanların daha kolaydır." />
+		<string id="FLT0000780" text="Asker Olarak Hizmet : Çavuşluk görevindeyken beyin {TIER}. kademe ve üstü askerleri günde {XP} daha fazla XP kazanır." />
+		<string id="FLT0000781" text="Asker Olarak Hizmet : Bir köyde firarileri veya kaçak avcıları yenmek oradaki bir eşrafla +{RELATION} ilişki kazandırır." />
+		<string id="FLT0000782" text="Asker Olarak Hizmet : Şehir hırsızı ve rakip çete olaylarından gelen altın ile rakip çete olayından gelen Hilekârlık XP'si %{PERCENT} artar." />
+		<string id="FLT0000783" text="{PERK}: +{AMOUNT} {SKILL} XP'si" />
+		<string id="FLT0000784" text="{PERK}: +{AMOUNT} eğitim ilerlemesi" />
+		<string id="FLT0000785" text="{PERK}: argümanların daha kolay" />
+		<string id="FLT0000786" text="Sana bir kale veremem. Klanımın elinde çok az kale var ve kendi akrabalarımı onları koruyan surlardan yoksun bırakmam." />
+		<string id="FLT0000787" text="Bugün sana bir kale veremem. Klanımın verebileceği kaleler ya benim makamım, ya kuşatma altında, ya çoktan söz verilmiş ya da konseyin kararını bekliyor." />
+		<string id="FLT0000788" text="Hizmetinden gelen ün: +{AMOUNT}" />
+		<string id="FLT0000789" text="Senin ve yoldaşlarının öldürdükleri" />
+		<string id="FLT0000791" text="Hizmet XP'si: +{XP}" />
+		<string id="FLT0000792" text="Vuruşlar ve öldürmeler" />
+		<string id="FLT0000795" text="{NAME} ile itibar: +{AMOUNT}" />
+		<string id="FLT0000796" text="Öldürme ödemesi: {KILLS} öldürme için {GOLD} dinar, savaştan sonra ödenir" />
+		<string id="FLT0000797" text="Öldürme ödemesi kaybedildi: {KILLS} öldürme için {GOLD} dinar, savaş kaybedildi" />
+		<string id="FLT0000798" text="Öldürme ödemesi: {KILLS} öldürme için {GOLD} dinar, yalnızca {LORD} tarafı kazanırsa ödenir" />
+		<string id="FLT0000799" text="Atma silahlarıyla öldürülen kahramanlar" />
+		<string id="FLT0000800" text="Ödeyen" />
+		<string id="FLT0000801" text="{PERK}: ganimetten +{GOLD} dinar, savaştan sonra ödenir" />
+		<string id="FLT0000802" text="Taşıdıklarının değeri" />
+		<string id="FLT0000803" text="Senin payın" />
+		<string id="FLT0000804" text="Ganimet {LORD} için." />
+		<string id="FLT0000805" text="Yağmalanan altın, mallar, esirler ve kurtarılan birlikler hepsi {LORD} grubuna gider." />
+		<string id="FLT0000806" text="Adamların" />
+		<string id="FLT0000807" text="Eşyalarımı ağırlık kafilesinden geri almak istiyorum." />
+		<string id="FLT0000808" text="Bir subay ayrıcalığı. Arabalardaki tüm eşyaların bunlar." />
+		<string id="FLT0000809" text="Bir subay ayrıcalığı. Arabalardaki tüm eşyaların bunlar. Ordunun verdiği teçhizat hizmetin bitene kadar kafilede kalır." />
+		<string id="FLT0000810" text="Ağırlık: Silah ustasından ağırlık kafilesindeki kendi eşyalarını geri al." />
+		<string id="FLT0000811" text="Yabancı" />
+		<string id="FLT0000812" text="Tanınan" />
+		<string id="FLT0000813" text="Güvenilen" />
+		<string id="FLT0000814" text="Değerli" />
+		<string id="FLT0000815" text="Gözde" />
+		<string id="FLT0000816" text="{NAME}: {AMOUNT} / {MAX} ({BAND})" />
+		<string id="FLT0000817" text="Senin öldürdüklerin" />
+		<string id="FLT0000818" text="Yere serdiğin düşman beyler" />
+		<string id="FLT0000819" text="Yoldaşlarının ve askerlerinin öldürdükleri" />
+		<string id="FLT0000820" text="Kazanılan savaş" />
+		<string id="FLT0000821" text="Daha güçlü bir düşmana karşı" />
+		<string id="FLT0000822" text="Kazanılan kuşatma saldırısı" />
+		<string id="FLT0000823" text="Hizmetin ({PERCENT}% pay)" />
+		<string id="FLT0000824" text="Sonraki rütbe: {RANK}, {XP} XP kaldı ve {LORD} nezdinde {BAND} seviyesinde itibar gerekli" />
+		<string id="FLT0000825" text="{HERO}, düşmandan {KILLS} kişi senin elinde düştü ve bunun için sana {GOLD}{COIN} borçluyum. Hazinem boş; sana ödeme yapamam. Bunu unutmayacağım: minnettarlığım senin, ve sana söz veriyorum, adın benim nezdimde yüksektir." />
+		<string id="FLT0000826" text="{HERO}! Bugün düşmandan {KILLS} kişi senin elinde düştü. {LORD} bunu kendi gözleriyle gördü. Payın {GOLD}{COIN} olacaktı ama hazinesi boş. Bunun yerine teşekkürlerini gönderiyor ve bunu unutmayacak." />
+		<string id="FLT0000827" text="Anlıyorum. Zor zamanlar." />
+		<string id="FLT0000828" text="Adamların benimkilere katılacak. Subay rütbesinin altında kendi askerlerine komuta edemezsin." />
+		<string id="FLT0000829" text="Subay rütbesinin altında kendi askerlerine komuta edemezsin: adamların artık {LORD} birliğinde hizmet ediyor." />
+		<string id="FLT0000830" text="{HERO}, {LORD} hizmetinde en son sahip olduğu rütbe olan {TIER}. kademeden askere yazıldı." />
+		<string id="FLT0000831" text="{HERO}, {LORD} hizmetinde en son sahip olduğu rütbenin bir altı olan {TIER}. kademeden askere yazıldı: işin nasıl bittiği unutulmadı." />
+		<string id="FLT0000832" text="Üç tur tartışma. Kazanırsan yeni bir birlik kurar ve sen de onun hizmetine yazılırsın. Kaybedersen {DAYS} gün boyunca bunu bir daha duymak istemez; büyük bir gaf ayrıca {BLUNDER} ilişkiye mal olur." />
+		<string id="FLT0000833" text="Onun yanındaki son hizmetinin nasıl bittiğini unutmadı." />
+		<string id="FLT0000834" text="Yeni bir birliği ancak güvendiği birine emanet eder: onun nezdinde {BAND} seviyesinde itibar ({NEEDED}). Seninki: {AMOUNT}." />
+		<string id="FLT0000835" text="Seni kısa süre önce geri çevirdi. {DAYS} gün sonra yeniden sor." />
+		<string id="FLT0000836" text="{CLAN} zaten önderlik edebileceği kadar birliğe önderlik ediyor ({LIMIT})." />
+		<string id="FLT0000837" text="Şu anda bir birliğe önderlik edemez." />
+		<string id="FLT0000838" text="Hayır. Sadece laf üzerine birlik kurmam.[if:convo_grave]" />
+		<string id="FLT0000839" text="Yeter! Haddini unutuyorsun. Bırak beni.[if:convo_stern]" />
+		<string id="FLT0000840" text="Bana kendi sancağım hakkında ders vermeye mi cüret ediyorsun?[if:convo_stern]" />
+		<string id="FLT0000841" text="Son seferim kötü bitti ve beni izleyen adamlar bunun bedelini ödedi. Neden yeniden önderlik edeyim?" />
+		<string id="FLT0000842" text="Sözler ölüleri geri getirmez." />
+		<string id="FLT0000843" text="Yeni bir birlik altına mal olur: adamlar, atlar, erzak ve maaşlar. Belki de elimde olmayan bir altın." />
+		<string id="FLT0000844" text="Güzel sözler savaş sandığını doldurmaz." />
+		<string id="FLT0000845" text="Peki bu sefer yanımda duracağına neden güveneyim?" />
+		<string id="FLT0000846" text="Böyle vaatleri daha önce de duydum." />
+		<string id="FLT0000847" text="Surların ardına saklanan bir bey unutulur. Yeniden ayağa kalkın, adamlar da sizi izleyecektir." />
+		<string id="FLT0000848" text="Bu diyarı savunmaya yemin ettiniz. O yemin kaybedilen tek bir savaşla sona ermedi." />
+		<string id="FLT0000849" text="Artık nasıl savaştıklarını biliyoruz. Bir dahaki sefere araziyi biz seçeriz." />
+		<string id="FLT0000850" text="Sahadaki bir birlik kendi masrafını çıkarır: ganimet, fidyeler ve hükümdarın lütfu." />
+		<string id="FLT0000851" text="Adamlar kendilerine iyi ödeme yapan beyi hatırlar. Sancağınıza geri döneceklerdir." />
+		<string id="FLT0000852" text="Siz burada otururken, rakipleriniz sizin olması gereken tımarları ve şanı alıyor." />
+		<string id="FLT0000853" text="Size daha önce sadakatle hizmet ettim. Yine edeceğim." />
+		<string id="FLT0000854" text="Safta ilk ben olacağım, meydanı en son ben terk edeceğim." />
+		<string id="FLT0000855" text="Usullerinizi ve adamlarınızı biliyorum. Sıfırdan başlamayacaksınız." />
+		<string id="FLT0000856" text="Savaştan kaç ve {LORD} adlı beyin saflarından firar et. Kargaşada kimse seni durdurmaz. Teçhizatın sende kalır, ağırlıkların kaybolur ve {FACTION} seni firari olarak damgalar." />
+		<string id="FLT0000857" text="Savaştan kaçıp {LORD} adlı beyin hizmetinden ayrılmaya niyetlisin. Kimse seni durdurmayacak, ama {LORD} ve {FACTION} seni bir firari olarak hatırlayacak. Devam edilsin mi?" />
+		<string id="FLT0000858" text="Savaştan kaçtın. {FACTION} seni bir firari olarak hatırlayacak." />
+		<string id="FLT0000859" text="Huruç harekâtının ardından kapılar kapandı. Düşmanın içinden geçmekten başka çıkış yok." />
+		<string id="FLT0000860" text="{?SAS_PATRON.GENDER}Leydi{?}Lord{\?} {SAS_PATRON.NAME} kılıcın için para ödüyor. Sözleşmeni satın almak ne kadar tutar?" />
+		<string id="FLT0000861" text="Turnuva dövüşleri yalnızca gündüz yapılır." />
+		<string id="FLT0000862" text="{HERO}, {OLD_LORD} hizmetindeki geçmişi sayesinde {TIER}. kademeden askere yazıldı." />
+		<string id="FLT0000863" text="Hizmet dönemin kaldığı yerden devam ediyor: {DAYS} günü kaldı, günde {WAGE}{COIN}." />
+		<string id="FLT0000864" text="Hizmet dönemin biz ayrılmadan önce zaten dolmuştu, sonrasını konuşuruz. O zamana kadar günde {WAGE}{COIN}." />
+		<string id="FLT0000865" text="{HERO}, yeniden {LORD} hizmetinde. Dönem kaldığı yerden devam ediyor; uzakta geçen günler sayılmaz." />
+		<string id="FLT0000866" text="Şehir kuşatma altındayken olmaz." />
+	</strings>
+</base>

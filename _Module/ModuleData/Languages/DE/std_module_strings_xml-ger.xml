@@ -1,0 +1,868 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Deutsch" />
+	</tags>
+	<strings>
+		<string id="FLT0000000" text="{HERO} wurde in Rang {TIER} befördert" />
+		<string id="FLT0000001" text="{HERO}, deine Dienstzeit von {TERM} Tagen ist abgeleistet. Du kannst ehrenhaft ausscheiden und deine Ausrüstung behalten, doch ich brauche gute Soldaten. Verpflichte dich für eine weitere Dienstzeit, und ich zahle dir {AMOUNT} {COIN}." />
+		<string id="FLT0000002" text="Ich verpflichte mich erneut." />
+		<string id="FLT0000003" text="Ich scheide aus dem Dienst aus." />
+		<string id="FLT0000004" text="{HERO}, du hast dich als Krieger ohnegleichen erwiesen. Hunderte meiner Feinde sind durch deine Hand gefallen. Ich brauche Leute wie dich in meinem Königreich. Ich bin bereit, dich zum Vasallen meines Reiches zu machen. Wenn du einwilligst, erhältst du eine großzügige Belohnung." />
+		<string id="FLT0000005" text="Als Lohn für deine Dienste gewähre ich dir die Siedlung {FIEF} als dein persönliches Lehen." />
+		<string id="FLT0000006" text="Mein Platz ist als Soldat auf dem Schlachtfeld." />
+		<string id="FLT0000007" text="Sprich mich wieder an, falls du es dir anders überlegst." />
+		<string id="FLT0000008" text="Es wäre mir eine Ehre, Euch zu dienen, mein Lehnsherr." />
+		<string id="FLT0000009" text="Als Lohn für deine Dienste gewähre ich dir eine Summe von {AMOUNT} {COIN}." />
+		<string id="FLT0000010" text="{HERO}, ich habe eine Nachricht von {KING} erhalten, dem Herrscher unseres Königreichs. {KING_GENDER_PRONOUN} möchte persönlich mit dir sprechen, um dir eine Lordschaft in unserem Königreich anzubieten. Du hast die Erlaubnis, meine Kriegerschar zu verlassen." />
+		<string id="FLT0000011" text="Ich bleibe lieber hier." />
+		<string id="FLT0000012" text="Dann verabschiede ich mich." />
+		<string id="FLT0000013" text="Die Männer sprechen gut von dir, und meine Feldwebel ebenso. Du hast dir einen besseren Platz in den Reihen verdient. Geh zu meinem Klingenschmied und meinem Rüstmeister, um deine neue Ausrüstung abzuholen." />
+		<string id="FLT0000014" text="Es ist mir eine Ehre, mein Lord." />
+		<string id="FLT0000015" text="Ich möchte in Eurer Kriegerschar als Soldat dienen." />
+		<string id="FLT0000016" text="Niemals lasse ich einen gesuchten Verbrecher wie dich in meine Reihen." />
+		<string id="FLT0000017" text="Ich will dich nicht in meiner Kriegerschar. Wir beide kommen nicht miteinander aus." />
+		<string id="FLT0000018" text="Was die Lordschaft betrifft, die Ihr mir angeboten habt ..." />
+		<string id="FLT0000019" text="{HERO}, du hast dich als Krieger ohnegleichen erwiesen. Hunderte meiner Feinde sind durch deine Hand gefallen. Ich brauche Leute wie dich in meinem Königreich." />
+		<string id="FLT0000020" text="Es wäre mir eine Ehre, Euch zu dienen, mein Lehnsherr." />
+		<string id="FLT0000021" text="Ich habe es mir anders überlegt." />
+		<string id="FLT0000022" text="Als Lohn für deine Dienste gewähre ich dir die Siedlung " />
+		<string id="FLT0000023" text=" als dein persönliches Lehen." />
+		<string id="FLT0000024" text="Als Lohn für deine Dienste gewähre ich dir eine Summe von {AMOUNT} {COIN}." />
+		<string id="FLT0000025" text="" />
+		<string id="FLT0000026" text="{HERO} wurde dank hohen Ansehens bei {FACTION} auf Rang {TIER} angeworben" />
+		<string id="FLT0000027" text="Waffenschmied aufsuchen" />
+		<string id="FLT0000028" text="Mit den Truppen üben" />
+		<string id="FLT0000029" text="Nicht genug Männer oder unverletzte Männer im Trupp des Lords" />
+		<string id="FLT0000030" text="Schlachtbefehle: Alle" />
+		<string id="FLT0000031" text="Befehle für alle Formationen werden in der Schlacht gerufen{newline}Klicken zum Umschalten" />
+		<string id="FLT0000032" text="Schlachtbefehle: Nur eigene Formation" />
+		<string id="FLT0000033" text="Nur Befehle für die Formation des Spielers werden in der Schlacht gerufen{newline}Klicken zum Umschalten" />
+		<string id="FLT0000034" text="Am Turnier teilnehmen" />
+		<string id="FLT0000035" text="" />
+		<string id="FLT0000036" text="Den Befehlshaber um Urlaub bitten" />
+		<string id="FLT0000037" text="Um eine andere Aufgabe bitten" />
+		<string id="FLT0000038" text="Als Köder für Banditen ausreiten" />
+		<string id="FLT0000039" text="Reite allein zu den nächsten Banditen ({BANDITS}) und lass dich von ihnen zurück zum Trupp von {LORD} jagen, wo das Heer sie bekämpft.{newline}Verletzungsgefahr: {CHANCE} % (geringer mit mehr Taktik und näheren Banditen).{newline}Holen sie dich auf dem Rückweg ein, wirst du schwerer verletzt.{newline}Gewinn: Taktik-Erfahrung." />
+		<string id="FLT0000040" text="Dafür musst du beritten sein" />
+		<string id="FLT0000041" text="Du bist verwundet" />
+		<string id="FLT0000042" text="Die Banditen sind nicht auf deine Falle hereingefallen." />
+		<string id="FLT0000043" text="Du hast bei der Verfolgung durch die Banditen leichte Verletzungen erlitten." />
+		<string id="FLT0000044" text="Trupp verlassen" />
+		<string id="FLT0000045" text="" />
+		<string id="FLT0000046" text="" />
+		<string id="FLT0000047" text="Ja" />
+		<string id="FLT0000048" text="Nein" />
+		<string id="FLT0000049" text="Zurück" />
+		<string id="FLT0000050" text="{HERO}, ich habe gehört, du bist mit deiner jetzigen Aufgabe nicht zufrieden. Was würdest du stattdessen lieber tun?" />
+		<string id="FLT0000051" text="Würde dieser Beutel mit {GOLD}{COIN} Gold Eure Meinung ändern?" />
+		<string id="FLT0000052" text="Na gut, das darfst du tun." />
+		<string id="FLT0000053" text="[Ausbildung] Ich möchte körperliche Arbeit verrichten." />
+		<string id="FLT0000054" text="[Ausbildung] Ich möchte Wache halten." />
+		<string id="FLT0000055" text="[Ausbildung] Ich möchte die Mahlzeiten zubereiten." />
+		<string id="FLT0000057" text="[Rolle] Ich möchte die Truppen drillen." />
+		<string id="FLT0000058" text="Aber gewiss, Freund." />
+		<string id="FLT0000059" text="Natürlich, du bist genau der Richtige für diese Aufgabe." />
+		<string id="FLT0000060" text="Tut mir leid, aber ich glaube nicht, dass du die Fähigkeiten dafür hast." />
+		<string id="FLT0000061" text="Gut, habt Dank. Lebt wohl." />
+		<string id="FLT0000062" text="Du hast sehr überzeugend gesprochen. Also gut, du kannst einer meiner Feldwebel sein." />
+		<string id="FLT0000063" text="[Rolle] Ich möchte die Spähtrupps anführen." />
+		<string id="FLT0000064" text="Du hast sehr überzeugend gesprochen. Also gut, du kannst meine Späher anführen." />
+		<string id="FLT0000065" text="[Rolle] Ich möchte mich um den Nachschub kümmern." />
+		<string id="FLT0000066" text="Du hast sehr überzeugend gesprochen. Also gut, du kannst mein Quartiermeister sein." />
+		<string id="FLT0000067" text="[Rolle] Ich möchte Kriegsmaschinen bauen." />
+		<string id="FLT0000068" text="Du hast sehr überzeugend gesprochen. Also gut, du kannst Ingenieur sein." />
+		<string id="FLT0000069" text="[Rolle] Ich möchte mich um die Verwundeten kümmern." />
+		<string id="FLT0000070" text="Du hast sehr überzeugend gesprochen. Also gut, du kannst Wundarzt sein." />
+		<string id="FLT0000071" text="[Ausbildung] Ich möchte Kriegsstrategien besprechen." />
+		<string id="FLT0000072" text="Du hast sehr überzeugend gesprochen. Also gut, du kannst mein Stratege sein." />
+		<string id="FLT0000073" text="{HERO}, deine Dienstverpflichtung ist noch nicht abgelaufen. Ich kann nicht zulassen, dass meine Soldaten gehen, wann immer es ihnen beliebt." />
+		<string id="FLT0000074" text="Ihr habt recht, mein Lord. Ich kehre zu meinen Pflichten zurück." />
+		<string id="FLT0000075" text="Ich kann das Geld wirklich gebrauchen ... Also gut, du darfst gehen." />
+		<string id="FLT0000076" text="Zu verwendende Ausrüstung wählen" />
+		<string id="FLT0000077" text="Weiter" />
+		<string id="FLT0000078" text="Lagert" />
+		<string id="FLT0000079" text="Hält Stellung" />
+		<string id="FLT0000080" text="Greift {TARGET_PARTY} an" />
+		<string id="FLT0000081" text="Verfolgt {TARGET_PARTY}" />
+		<string id="FLT0000082" text="Flieht vor {TARGET_PARTY}" />
+		<string id="FLT0000083" text="Flieht vor {TARGET_PARTY} zu einer Siedlung" />
+		<string id="FLT0000084" text="Verteidigt {TARGET_SETTLEMENT}" />
+		<string id="FLT0000085" text="Plündert {TARGET_SETTLEMENT}" />
+		<string id="FLT0000086" text="Belagert {TARGET_SETTLEMENT}" />
+		<string id="FLT0000087" text="Patrouilliert um {TARGET_SETTLEMENT}" />
+		<string id="FLT0000088" text="Patrouilliert" />
+		<string id="FLT0000089" text="Reist" />
+		<string id="FLT0000090" text="Sammelt ein Heer" />
+		<string id="FLT0000091" text="Eilt zu {TARGET_PARTY}" />
+		<string id="FLT0000092" text="Reist zu {TARGET_PARTY}" />
+		<string id="FLT0000093" text="Reist zu einer Siedlung" />
+		<string id="FLT0000094" text="Greift {TARGET_SETTLEMENT} an" />
+		<string id="FLT0000095" text="Folgt {TARGET_PARTY}" />
+		<string id="FLT0000096" text="Unbekanntes Verhalten" />
+		<string id="FLT0000097" text="Berittener Bogenschütze" />
+		<string id="FLT0000098" text="Kavallerie" />
+		<string id="FLT0000099" text="Fernkampf" />
+		<string id="FLT0000100" text="Infanterie" />
+		<string id="FLT0000101" text="Ziel des Trupps" />
+		<string id="FLT0000102" text="Ziel des Heeres" />
+		<string id="FLT0000103" text="Dienstzeit" />
+		<string id="FLT0000104" text="Dienstrang" />
+		<string id="FLT0000105" text="Formation" />
+		<string id="FLT0000106" text="Sold" />
+		<string id="FLT0000107" text="Erfahrung" />
+		<string id="FLT0000108" text="" />
+		<string id="FLT0000109" text="Dienst" />
+		<string id="FLT0000110" text="Schwerarbeit: Schleppen, Graben und jede Arbeit, die sonst niemand will.{newline}Tägliche EP: Athletik, etwas Ingenieurwesen." />
+		<string id="FLT0000111" text="Wachdienst: Du hältst Wache und bringst die Berichte der Späher zu den Offizieren.{newline}Tägliche EP: Spähen, etwas Taktik." />
+		<string id="FLT0000112" text="Koch: Du verpflegst das Lager mit allem, was die Wagen hergeben.{newline}Tägliche EP: Verwaltung, etwas Medizin." />
+		<string id="FLT0000114" text="Wundarzt: Du versorgst die Verwundeten des Trupps.{newline}Tägliche EP: Medizin, dazu die Medizin-EP, die der Lord erhält." />
+		<string id="FLT0000113" text="" />
+		<string id="FLT0000115" text="Ingenieur: Der Trupp verlässt sich bei seinen Kriegsmaschinen auf deine Belagerungskunst.{newline}Tägliche EP: Ingenieurwesen, dazu die Ingenieurwesen-EP, die der Lord erhält." />
+		<string id="FLT0000116" text="Quartiermeister: Du hältst den Trupp versorgt und zahlst den Truppen pünktlich ihren Sold.{newline}Tägliche EP: Verwaltung, dazu die Verwaltungs-EP, die der Lord erhält." />
+		<string id="FLT0000117" text="Späher: Du führst die Spähtrupps an und suchst nach Feinden und sicheren Wegen.{newline}EP: die Spähen-EP, die der Lord erhält." />
+		<string id="FLT0000118" text="Feldwebel: Du drillst die Männer und hältst sie in Zucht.{newline}Tägliche EP: Führung; die Truppen des Lords erhalten jeden Tag EP." />
+		<string id="FLT0000119" text="Stratege: Du verbringst deine Tage im Zelt des Befehlshabers und planst den Krieg.{newline}Tägliche EP: Taktik, dazu die Taktik-EP, die der Lord erhält." />
+		<string id="FLT0000120" text="Kein Dienst: Du vertreibst dir die müßigen Stunden mit Trinken, Glücksspiel und Plaudereien mit den Männern." />
+		<string id="FLT0000121" text="Ich bin hier, um euch elenden Maden das Kämpfen beizubringen, also hört gut zu und tut alles, was ich sage!" />
+		<string id="FLT0000122" text="Befehlige die Rekruten und sammle durch Zweikämpfe genug EP, um sie aufzuwerten und die Mission abzuschließen." />
+		<string id="FLT0000123" text="Die Mission schlägt fehl, wenn alle Rekruten ausgeschaltet werden, bevor sie genug EP haben." />
+		<string id="FLT0000124" text="Verbleibende Rekruten" />
+		<string id="FLT0000125" text="Ausbildung abgeschlossen" />
+		<string id="FLT0000126" text="Ausbildungsfortschritt" />
+		<string id="FLT0000127" text="Du kannst nicht gehen, bevor die Ausbildung beendet ist!" />
+		<string id="FLT0000128" text="Die Männer brauchen Zeit, um sich auszuruhen und zu erholen. Es ist niemand mehr zum Kämpfen übrig" />
+		<string id="FLT0000129" text="Ich sollte aufhören, bevor ich mich ernsthaft verletze" />
+		<string id="FLT0000130" text="Du hast gewonnen, ich gebe auf!" />
+		<string id="FLT0000131" text="Autsch, das hat wirklich wehgetan, mir reicht's!" />
+		<string id="FLT0000132" text="Du hattest nur Glück, nächstes Mal schlage ich dich!" />
+		<string id="FLT0000133" text="Morgen früh werde ich Muskelkater haben!" />
+		<string id="FLT0000134" text="Gut gekämpft, Freund!" />
+		<string id="FLT0000135" text="Ich hätte mich nie darauf einlassen sollen!" />
+		<string id="FLT0000136" text="Ahhh! Ich glaube, das hat mir einen Knochen gebrochen!" />
+		<string id="FLT0000137" text="Ich hätte nicht gedacht, dass Übungswaffen so wehtun!" />
+		<string id="FLT0000138" text="Das ist unfair, du hast geschummelt!" />
+		<string id="FLT0000139" text="Ich ergebe mich!" />
+		<string id="FLT0000140" text="Infanterie" />
+		<string id="FLT0000141" text="Bogenschützen" />
+		<string id="FLT0000142" text="Kavallerie" />
+		<string id="FLT0000143" text="Berittene Bogenschützen" />
+		<string id="FLT0000144" text="Plänkler" />
+		<string id="FLT0000145" text="Schwere Infanterie" />
+		<string id="FLT0000146" text="Leichte Kavallerie" />
+		<string id="FLT0000147" text="Schwere Kavallerie" />
+		<string id="FLT0000148" text="{HERO}, du hast gute Arbeit geleistet, die Rekruten können sich jetzt tatsächlich behaupten. [rf:very_positive_hi, rb:very_positive]" />
+		<string id="FLT0000149" text="Ich tue nur meine Pflicht!" />
+		<string id="FLT0000150" text="{HERO}, ich hatte mehr von dir erwartet! [rf:very_positive_ag, rb:very_positive]" />
+		<string id="FLT0000151" text="Es tut mir leid, mein Lord." />
+		<string id="FLT0000152" text="{HERO}, ich habe eine Aufgabe für dich! Ich habe einen Haufen neuer Rekruten, die in einer Schlacht kaum von Nutzen wären. Du sollst sie ausbilden, damit sie mit dem Rest des Heeres mithalten können. Für die Ausbildung kannst du die Übungsausrüstung in der Arena nutzen. [rf:very_positive_ag, rb:very_positive]" />
+		<string id="FLT0000153" text="Natürlich, mein Lord!" />
+		<string id="FLT0000154" text="Ich kann aus einem Haufen Bauern nicht über Nacht Soldaten machen, das schaffen nur die Prüfungen vieler Schlachten." />
+		<string id="FLT0000155" text="Danke, {HERO}, du hast mein Geschäft gerettet! Nimm diese {NUMBER} {ITEM} und {GOLD} Dinare als Dank![rf:very_positive_hi, rb:very_positive]" />
+		<string id="FLT0000156" text="{HERO}, geht es dir gut?[rf:unsure_hi, rb:unsure]" />
+		<string id="FLT0000157" text="Mir geht es gut. Es tut mir leid, dass ich die Schläger entkommen ließ." />
+		<string id="FLT0000158" text="Mach dir nichts draus, die Schläger waren in der Überzahl. Gegen so viele hattest du keine Chance. Der Lärm des Kampfes hat jede Wache in der Stadt aufgeschreckt. Die Schläger mussten so schnell fliehen, dass sie nichts von meiner Ware mitnehmen konnten." />
+		<string id="FLT0000159" text="Freut mich, dass ich helfen konnte." />
+		<string id="FLT0000160" text="Wachen! Wachen! Die Schläger von {ROBBER} stehlen alle Waren aus meinem Laden! Kommt schnell, bevor sie entkommen![rf:very_negative_hi, rb:very_negative]" />
+		<string id="FLT0000161" text="Ich bin Soldat, keine Stadtwache! Das geht mich nichts an!" />
+		<string id="FLT0000162" text="Trupp von {RIVAL_GANG_LEADER}" />
+		<string id="FLT0000163" text="Ein paar Männer aus deinem Trupp haben dich bewusstlos gefunden und ins Lager zurückgebracht." />
+		<string id="FLT0000164" text="Gut gemacht, {HERO}, hier ist das versprochene Geld![rf:very_positive_hi, rb:very_positive]" />
+		<string id="FLT0000165" text="Willst du schnell etwas Gold verdienen? Ich habe ein Problem mit einem Emporkömmling namens {RIVAL}. {GENDER_PRONOUN} belästigt Ladenbesitzer, die unter unserem Schutz stehen, verlangt Geld und stößt Drohungen aus. Lass dir eines gesagt sein: Diese Ladenbesitzer sind meine Milchkühe, und niemand sonst darf sie melken. Meine Jungs und ich brennen darauf, ihnen eine Lektion zu erteilen, aber ein paar zusätzliche Muskeln könnten nicht schaden." />
+		<string id="FLT0000166" text="Schnelles Gold, sagst du? Ich bin dabei!" />
+		<string id="FLT0000167" text="Damit will ich nichts zu tun haben." />
+		<string id="FLT0000168" text="Männer! Macht eure Waffen bereit! Ich habe diesen Wilddieben gesagt, dass sie sich hier nie wieder blicken lassen sollen! [rf:very_negative_hi, rb:very_negative]" />
+		<string id="FLT0000169" text="Zeit, diesen Mistkerlen eine Lektion zu erteilen!" />
+		<string id="FLT0000170" text="Habt vielen Dank, dass Ihr unser Dorf beschützt habt! Bitte nehmt das. Mehr konnten wir nicht zusammentragen.[rf:very_positive_hi, rb:very_positive]" />
+		<string id="FLT0000171" text="Männer! Wir bleiben eine Weile in diesem Dorf. Die Bewohner haben mir erzählt, dass eine Bande Fahnenflüchtiger die Dorfbewohner erpresst. Wir verstecken uns in den Häusern und überfallen die Räuber, wenn sie wieder auftauchen." />
+		<string id="FLT0000172" text="Schlagt Alarm! Wir werden angegriffen! Zu den Waffen, Männer! [ib:aggressive][if:convo_furious][rf:very_negative_hi, rb:very_negative]" />
+		<string id="FLT0000173" text="Wo kommen die denn her?" />
+		<string id="FLT0000174" text="Banditen-Hinterhalt" />
+		<string id="FLT0000175" text="Als du durch das verwüstete Dorf gehst, fällt dir ein Haus auf, das über und über mit Blut bedeckt ist. Als du näher kommst, steigt dir der Gestank des Todes in die Nase. Dir wird klar, was hier geschehen ist. Die sture, aber törichte Familie dieses Hauses wollte bleiben und das Wenige verteidigen, das sie besaß. Die plündernden Soldaten deines Heeres hatten wenig Geduld mit denen, die sich wehrten, und haben die Familie an Ort und Stelle niedergemacht." />
+		<string id="FLT0000176" text="Plötzlich erregen Rufe und Schreie deine Aufmerksamkeit. Es ist noch jemand drinnen. Als du hineingehst, um nachzusehen, findest du schnell die Ursache des Lärms. Es ist ein Kind, kaum älter als ein Säugling. Die Soldaten, die vorhin hier waren, haben das Kind entweder übersehen oder brachten es nicht übers Herz, es zu töten. Dir wird klar, dass es Tage oder gar Wochen dauern kann, bis jemand zurückkehrt, nun da alle Dorfbewohner vertrieben sind, und du weißt nicht, was bis dahin aus dem Kind wird." />
+		<string id="FLT0000177" text="Nimm das Kind mit." />
+		<string id="FLT0000178" text="Gehen." />
+		<string id="FLT0000179" text="{HERO} hat ein Kind namens {CHILD} adoptiert." />
+		<string id="FLT0000180" text="Nahkampf" />
+		<string id="FLT0000181" text="Fernkampf" />
+		<string id="FLT0000182" text="Kavallerie" />
+		<string id="FLT0000183" text="Art der Ausbildung wählen" />
+		<string id="FLT0000184" text="Feindliche Dorfbewohner angreifen" />
+		<string id="FLT0000185" text="Führe {RIDERS} Reiter von {LORD} gegen die nächsten feindlichen Dorfbewohner ({TARGET}, {MEN} Mann). Ihr reitet gemeinsam aus, greift sie an und kehrt nach dem Kampf zum Trupp von {LORD} zurück.{newline}Kavalleriestärke: {STRENGTH} (Dorfbewohner erfordern {NEED})." />
+		<string id="FLT0000186" text="Die Dorfbewohner konnten entkommen" />
+		<string id="FLT0000187" text="Kavallerieabteilung" />
+		<string id="FLT0000188" text="Die feindliche Karawane angreifen" />
+		<string id="FLT0000189" text="Führe {RIDERS} Reiter von {LORD} gegen die nächste feindliche Karawane ({TARGET}, {MEN} Mann). Ihr reitet gemeinsam aus, greift sie an und kehrt nach dem Kampf zum Trupp von {LORD} zurück.{newline}Kavalleriestärke: {STRENGTH} (eine Karawane erfordert {NEED})." />
+		<string id="FLT0000190" text="Die Karawane konnte entkommen" />
+		<string id="FLT0000191" text="Serve As Soldier – Grundwert" />
+		<string id="FLT0000192" text="Medizin-Fertigkeit" />
+		<string id="FLT0000193" text="Du hast dich immer wieder bewährt, auf jedem Schlachtfeld und in jedem Lager. Von diesem Tag an bist du Offizier meiner Truppe." />
+		<string id="FLT0000194" text="Gefolge verwalten" />
+		<string id="FLT0000195" text="Einhändig: " />
+		<string id="FLT0000196" text="Zweihändig: " />
+		<string id="FLT0000197" text="Stangenwaffen: " />
+		<string id="FLT0000198" text="Bogen: " />
+		<string id="FLT0000199" text="Armbrust: " />
+		<string id="FLT0000200" text="Wurfwaffen: " />
+		<string id="FLT0000201" text="Reiten: " />
+		<string id="FLT0000202" text="Athletik: " />
+		<string id="FLT0000203" text="Gefährten wählen, die sich dir anschließen" />
+		<string id="FLT0000204" text="Wurfwaffen" />
+		<string id="FLT0000205" text="Serve As Soldier: Turniersiege während des Dienstes gewähren {PERCENT} % mehr EP für Beförderungen." />
+		<string id="FLT0000206" text="Serve As Soldier: Bei der Berechnung der Fertigkeits-EP während der Ausbildung wird der Schaden mit {FACTOR} multipliziert." />
+		<string id="FLT0000207" text="Serve As Soldier: Niederschläge mit Zweihandwaffen in der Schlacht gewähren {RENOWN} Ansehen." />
+		<string id="FLT0000208" text="Serve As Soldier: Nahkampftötungen in der Schlacht bei weniger als {PERCENT} % TP gewähren {RENOWN} Ansehen." />
+		<string id="FLT0000209" text="Serve As Soldier: Zurückstoßen mit Stangenwaffenstößen zu Fuß in der Schlacht gewährt {RENOWN} Ansehen." />
+		<string id="FLT0000210" text="Serve As Soldier: Verdienter Sold um {PERCENT} % erhöht." />
+		<string id="FLT0000211" text="Serve As Soldier: Tötungen mit dem Bogen in der Schlacht gewähren {RENOWN} Ansehen." />
+		<string id="FLT0000212" text="Serve As Soldier: Kopftreffer mit dem Bogen in der Schlacht gewähren doppelte Fertigkeits-EP." />
+		<string id="FLT0000213" text="Serve As Soldier: Armbrusttreffer in der Schlacht aus über {DISTANCE} Metern Entfernung gewähren doppelte Fertigkeits-EP." />
+		<string id="FLT0000214" text="Serve As Soldier: Armbrustschüsse in der Schlacht vom Pferd aus gewähren doppelte Fertigkeits-EP." />
+		<string id="FLT0000215" text="Serve As Soldier: Tötest du in der Schlacht einen feindlichen Helden mit einer Wurfwaffe, erhältst du vom Clan deines Lords ein Kopfgeld von {GOLD} Gold." />
+		<string id="FLT0000216" text="Serve As Soldier: Tötungen mit Wurfwaffen während der Ausbildung gewähren {RENOWN} Ansehen." />
+		<string id="FLT0000217" text="Ein Fokuspunkt in {SKILL} durch Ausbildung erhalten." />
+		<string id="FLT0000218" text="Ein Attributpunkt in {ATTRIBUTE} durch Ausbildung erhalten." />
+		<string id="FLT0000219" text="In Reserve warten" />
+		<string id="FLT0000220" text="Du wartest in der Reserve" />
+		<string id="FLT0000222" text="Wieder in die Schlacht eingreifen" />
+		<string id="FLT0000223" text="Ein Fokuspunkt in {SKILL} durch die tägliche Aufgabe erhalten" />
+		<string id="FLT0000224" text="Ein Attributpunkt in {ATTRIBUTE} durch die tägliche Aufgabe erhalten" />
+		<string id="FLT0000225" text="Drücke U, um die Figur zu wechseln" />
+		<string id="FLT0000226" text="Du spielst als {CHARACTER}" />
+		<string id="FLT0000227" text="Drücke H, um das automatische Training umzuschalten" />
+		<string id="FLT0000228" text="Besiegte Gegner: {KILLS}" />
+		<string id="FLT0000229" text="{LORD} hat {HERO} angeworben" />
+		<string id="FLT0000230" text="{HERO} steht nicht mehr im Dienst von {CLAN}" />
+		<string id="FLT0000231" text="Zur anderen Seite überlaufen" />
+		<string id="FLT0000232" text="Du kannst nur Lords dienen, die einem Königreich angehören" />
+		<string id="FLT0000233" text="Dienstausgabe: {ITEMNAME}" />
+		<string id="FLT0000234" text="Jemanden wie dich kann ich in meinem Gefolge gebrauchen." />
+		<string id="FLT0000235" text="Tut mir leid, aber ich diene gern Lord {LORD}." />
+		<string id="FLT0000236" text="Tut mir leid, aber wir beide kommen einfach nicht miteinander aus." />
+		<string id="FLT0000237" text="Gern, aber ich bin nicht billig. Ich brauche genug Gold, um meine laufende Dienstverpflichtung bei {LORD} abzulösen, und ein wenig mehr für mich selbst. Insgesamt brauche ich {GOLD}{COIN}." />
+		<string id="FLT0000238" text="Gern, aber ich bin nicht billig. Insgesamt brauche ich {GOLD}{COIN}." />
+		<string id="FLT0000239" text="Lass uns in der Taverne eine Runde trinken! Ich zahle!" />
+		<string id="FLT0000240" text="Was genau hast du vor? Willst du mir Gift in den Becher schütten oder meinen Geldbeutel stehlen, wenn ich bewusstlos bin? Ich sehe doch, dass du nichts Gutes im Schilde führst. Wenn du sonst nichts zu sagen hast, geh mir aus den Augen." />
+		<string id="FLT0000241" text="Danke für das Angebot, aber wenn ich noch mehr trinke, zieht mir der Befehlshaber das Fell über die Ohren." />
+		<string id="FLT0000242" text="Es ist ewig her, dass ich einen anständigen Tropfen hatte! Gehen wir!" />
+		<string id="FLT0000243" text="Danke, Hauptmann, aber wenn ich noch mehr trinke, kann ich meine Pflichten nicht erfüllen." />
+		<string id="FLT0000244" text="Du scheinst verletzt zu sein. Lass mich deine Wunden verbinden. Ich bin schließlich der Wundarzt des Lagers." />
+		<string id="FLT0000245" text="Du nichtsnutziger Faulpelz! Wo warst du, als – Ach, egal. Beeil dich und bring es endlich hinter dich!" />
+		<string id="FLT0000246" text="Kannst du dir mal mein {BODY_PART} ansehen? Das tut höllisch weh." />
+		<string id="FLT0000247" text="Kopf" />
+		<string id="FLT0000248" text="Arm" />
+		<string id="FLT0000249" text="Genick" />
+		<string id="FLT0000250" text="Brustkorb" />
+		<string id="FLT0000251" text="Bein" />
+		<string id="FLT0000252" text="Fuß" />
+		<string id="FLT0000253" text="Handgelenk" />
+		<string id="FLT0000254" text="Rücken" />
+		<string id="FLT0000255" text="Bei der Plünderung mitmachen" />
+		<string id="FLT0000256" text="Töten, Plündern, Schänden – für diese Option benötigst du die Mod Captivity Events{newline}Dies kann deinem Verhältnis zu Soldaten im Trupp schaden, die den Charakterzug Barmherzig haben." />
+		<string id="FLT0000257" text="Wir müssen unsere Heimat um jeden Preis verteidigen!" />
+		<string id="FLT0000258" text="Du hast dieses Dorf bereits geplündert." />
+		<string id="FLT0000259" text="Macht diese Bauernschweine nieder und nehmt alles mit, was etwas wert ist!" />
+		<string id="FLT0000260" text="Ich sollte mich beeilen, bevor die ganze gute Beute weg ist" />
+		<string id="FLT0000261" text="Bitte habt Gnade!" />
+		<string id="FLT0000262" text="Bitte verschont die Kinder!" />
+		<string id="FLT0000263" text="Ich gebe Euch alles, bitte tötet mich nicht!" />
+		<string id="FLT0000264" text="Hilfe! Hilfe!" />
+		<string id="FLT0000265" text="Ich ergebe mich!" />
+		<string id="FLT0000266" text="Verschwindet aus unserem Dorf, ihr Abschaum!" />
+		<string id="FLT0000267" text="Mit den Truppen üben" />
+		<string id="FLT0000268" text="Möchtest du deine Ausbildung beenden?" />
+		<string id="FLT0000269" text="Mission: Rekruten ausbilden" />
+		<string id="FLT0000270" text="Arena verlassen?" />
+		<string id="FLT0000271" text="Wenn du gehst, bevor die Ausbildung abgeschlossen ist, schlägt die Mission fehl.{newline}Arena verlassen?" />
+		<string id="FLT0000272" text="Der Befehlshaber hat beschlossen, dieser Stadt Gnade zu erweisen" />
+		<string id="FLT0000273" text="Töten ist verboten, aber du kannst dennoch mit dem Aneignen von Besitz gutes Gold verdienen.{newline}Die Teilnahme an der Plünderung wirkt sich auf deinen Ruf und deine Charakterzüge aus." />
+		<string id="FLT0000274" text="Kann ich mit jemand anderem aus Eurem Trupp sprechen?" />
+		<string id="FLT0000275" text="Wie wäre es, wenn du stattdessen für mich arbeitest? Vielleicht überzeugt dich dieser Beutel mit {GOLD}{COIN}?" />
+		<string id="FLT0000276" text="Wie könnte ich zu einem so großzügigen Angebot Nein sagen? Abgemacht!" />
+		<string id="FLT0000277" text="Meine Treue kannst du nicht mit Gold kaufen!" />
+		<string id="FLT0000278" text="" />
+		<string id="FLT0000279" text="Vollblut aus Dienstausgabe" />
+		<string id="FLT0000280" text="Gefangene übergeben" />
+		<string id="FLT0000281" text="{HERO}, du hast den Feind tapfer gefangen genommen! Das verdient gewiss eine Belohnung. Was wünschst du dir?" />
+		<string id="FLT0000282" text="Gold{COIN}, bitte." />
+		<string id="FLT0000283" text="Eine Beförderung wäre schön." />
+		<string id="FLT0000284" text="{AMOUNT} Dienst-EP erhalten" />
+		<string id="FLT0000285" text="Gefolgschaft" />
+		<string id="FLT0000286" text="Während im Land der Krieg tobte, kämpftest du für die Streitkräfte von" />
+		<string id="FLT0000287" text="Du hast im Dienst von {LEADER} und den Lords von {KINGDOM} gekämpft" />
+		<string id="FLT0000288" text="Erfahrung" />
+		<string id="FLT0000289" text="Im Kampf hast du dich ausgezeichnet und bist aufgestiegen bis zum Rang" />
+		<string id="FLT0000290" text="Deine Fertigkeiten werden wie folgt angehoben: Einhändig: {ONEHANDED}, Zweihändig: {TWOHANDED}, Stangenwaffen: {POLEARM}, Bogen: {BOW}, Armbrust: {CROSSBOW}, Wurfwaffen: {THROWING}, Reiten: {RIDING}, Athletik: {ATHLETICS}. Außerdem kannst du dich sofort bei deinem gewählten Königreich auf Rang {TIER} verpflichten." />
+		<string id="FLT0000291" text="[Ausbildung] Ich möchte mit den Schmieden arbeiten." />
+		<string id="FLT0000292" text="[Ausbildung] Ich möchte dafür sorgen, dass die Männer alles haben, was sie brauchen." />
+		<string id="FLT0000293" text="[Ausbildung] Ich möchte im Namen des Lords sprechen." />
+		<string id="FLT0000294" text="Warum sollte ein gemeiner Soldat für mich sprechen?" />
+		<string id="FLT0000295" text="Das kann ich dir nicht anvertrauen." />
+		<string id="FLT0000296" text="Das darfst du, deine Worte bergen Weisheit, die geteilt werden sollte." />
+		<string id="FLT0000297" text="[Ausbildung] Ich möchte mit den Soldaten Handel treiben." />
+		<string id="FLT0000298" text="Ich bleibe bei meiner jetzigen Aufgabe." />
+		<string id="FLT0000299" text="Dann verschwende nicht meine Zeit." />
+		<string id="FLT0000300" text="Handwerker: Du arbeitest mit den Schmieden, um die Soldaten zu bewaffnen und ihre Ausrüstung instand zu halten.{newline}Tägliche EP: Schmieden, etwas Handel." />
+		<string id="FLT0000301" text="Beschaffer: Du kennst für alles einen Käufer und jemanden, der hat, was die Männer brauchen.{newline}Tägliche EP: Gaunerei, etwas Charme." />
+		<string id="FLT0000302" text="Unterhändler: Du sprichst im Namen des Lords mit Dorfältesten, Händlern und Wachhauptleuten.{newline}Tägliche EP: etwas Charme, Führung, Verwaltung, Handel und Taktik." />
+		<string id="FLT0000303" text="Marketender: Mit ein paar Packtieren kaufst du den Soldaten ihren Überschuss ab und verkaufst ihnen, was ihnen fehlt.{newline}Tägliche EP: Handel, etwas Verwaltung." />
+		<string id="FLT0000304" text="" />
+		<string id="FLT0000305" text="Keine Banditen in der Nähe." />
+		<string id="FLT0000306" text="Keine Dorfbewohner in der Nähe, die man überfallen könnte." />
+		<string id="FLT0000307" text="Keine Karawanen in der Nähe, die man überfallen könnte." />
+		<string id="FLT0000308" text="Übungsbogen (120 Pfund)" />
+		<string id="FLT0000309" text="Übungsarmbrust (330 Pfund)" />
+		<string id="FLT0000310" text="Übungspfeile (20 Gramm)" />
+		<string id="FLT0000311" text="Übungsbolzen (10 Gramm)" />
+		<string id="FLT0000312" text="Soldatensold" />
+		<string id="FLT0000314" text="Beim Betreten der Stadt pausieren: " />
+		<string id="FLT0000315" text="Ich lasse nicht zu, dass ein paar Halunken einem ehrlichen Händler auf der Nase herumtanzen." />
+		<string id="FLT0000316" text="Solche Gewalt sollte niemandem widerfahren." />
+		<string id="FLT0000317" text="Es lohnt sich immer, einem gut vernetzten Händler zu helfen." />
+		<string id="FLT0000318" text="Eine Gelegenheit, mich im Angesicht der Widrigkeiten zu beweisen? Die lasse ich mir nicht entgehen." />
+		<string id="FLT0000319" text="Gegenseitige Hilfe bereichert uns alle." />
+		<string id="FLT0000320" text="Stets bereit, meine Gabe für den Frieden zu teilen." />
+		<string id="FLT0000321" text="Die Gesetzlosen sind ein würdiges Ziel für meine Klinge." />
+		<string id="FLT0000322" text="Die Chancen kennt man erst, wenn sich der Staub gelegt hat." />
+		<string id="FLT0000323" text="Ich hoffe, diese Waren haben bei der Schlägerei keinen Schaden genommen." />
+		<string id="FLT0000324" text="Das deckt das Wagnis, das ich eingegangen bin, angemessen ab." />
+		<string id="FLT0000325" text="Nicht genug Gold ..." />
+		<string id="FLT0000326" text="Genug Gold" />
+		<string id="FLT0000327" text="Geh voran!" />
+		<string id="FLT0000328" text="Die Kavallerie von {LORD} ist nicht stark genug: Stärke {STRENGTH}, benötigt {NEED}." />
+		<string id="FLT0000329" text="Der Adlige hat keinen Trupp, dem man sich anschließen könnte." />
+		<string id="FLT0000330" text="Der Adlige führt den Trupp nicht an." />
+		<string id="FLT0000331" text="Du kannst dich nicht bei einem Söldnerclan verpflichten." />
+		<string id="FLT0000332" text="Der Adlige gehört keinem Königreich an." />
+		<string id="FLT0000333" text="Du kannst dich aus dieser Schlacht nicht zurückziehen." />
+		<string id="FLT0000334" text="{ENEMY_KINGDOM} hat {SERVING_KINGDOM} den Krieg erklärt." />
+		<string id="FLT0000335" text="{SERVING_KINGDOM} hat Frieden mit {OTHER_KINGDOM} geschlossen." />
+		<string id="FLT0000336" text="Was brauchst du?" />
+		<string id="FLT0000337" text="Eine neue Waffe (Platz 1, verfügbar: {WEAPON_1_COUNT})" />
+		<string id="FLT0000338" text="Eine neue Waffe (Platz 2, verfügbar: {WEAPON_2_COUNT})" />
+		<string id="FLT0000339" text="Eine neue Waffe (Platz 3, verfügbar: {WEAPON_3_COUNT})" />
+		<string id="FLT0000340" text="Eine neue Waffe (Platz 4, verfügbar: {WEAPON_4_COUNT})" />
+		<string id="FLT0000341" text="Einen neuen Helm (verfügbar: {HELMET_COUNT})" />
+		<string id="FLT0000342" text="Einen neuen Umhang (verfügbar: {CAPE_COUNT})" />
+		<string id="FLT0000343" text="Eine neue Körperrüstung (verfügbar: {BODY_COUNT})" />
+		<string id="FLT0000344" text="Neue Handschuhe (verfügbar: {GLOVES_COUNT})" />
+		<string id="FLT0000345" text="Neue Stiefel (verfügbar: {BOOTS_COUNT})" />
+		<string id="FLT0000346" text="Ein neues Pferd (verfügbar: {HORSE_COUNT})" />
+		<string id="FLT0000347" text="Ein neues Pferdegeschirr (verfügbar: {HARNESS_COUNT})" />
+		<string id="FLT0000348" text="Schon gut" />
+		<string id="FLT0000349" text="Bitte sehr!" />
+		<string id="FLT0000350" text="Ich brauche noch etwas anderes." />
+		<string id="FLT0000351" text="Was brauchst du sonst noch?" />
+		<string id="FLT0000352" text="Das ist alles, danke." />
+		<string id="FLT0000353" text="Mein Lord, Euer Banner gehört aufs Schlachtfeld, nicht an eine Wand. Ruft Eure Männer erneut zusammen, und ich marschiere unter Euch." />
+		<string id="FLT0000354" text="Nun gut. Ich werde mein Banner erneut erheben, und du wirst unter ihm marschieren.[if:convo_calm_friendly]" />
+		<string id="FLT0000355" text="Bogen" />
+		<string id="FLT0000356" text="Armbrust" />
+		<string id="FLT0000357" text="Sie" />
+		<string id="FLT0000358" text="Er" />
+		<string id="FLT0000359" text="Truppführer: {PARTY_LEADER}{newline}{PARTY_TEXT}" />
+		<string id="FLT0000360" text="Zurück ins Lager" />
+		<string id="FLT0000361" text="" />
+		<string id="FLT0000362" text="Ausrüstung wählen" />
+		<string id="FLT0000363" text="Figur wechseln" />
+		<string id="FLT0000364" text="Ausrüstung kopieren" />
+		<string id="FLT0000365" text="Auswählen" />
+		<string id="FLT0000366" text="Vorschau" />
+		<string id="FLT0000367" text="Kultur: " />
+		<string id="FLT0000368" text="Keine Kultur" />
+		<string id="FLT0000369" text="Figuren wählen, die mit der Ausrüstung ausgestattet werden" />
+		<string id="FLT0000370" text="{NAME} die gleiche Ausrüstung geben wie " />
+		<string id="FLT0000371" text="Ausrüstung von {NAME}" />
+		<string id="FLT0000372" text="{ITEM} ist in der Rüstkammer nicht verfügbar" />
+		<string id="FLT0000373" text="Weiter" />
+		<string id="FLT0000374" text="Serve As Soldier: Im Dienst in der Schlacht verdientes Ansehen beim Lord wird mit {FACTOR} multipliziert." />
+		<string id="FLT0000375" text="Serve As Soldier: Kopftreffer mit der Armbrust in der Schlacht gewähren doppelte Fertigkeits-EP." />
+		<string id="FLT0000376" text="Serve As Soldier: Tötungen mit der Armbrust in der Schlacht gewähren {RENOWN} Ansehen." />
+		<string id="FLT0000377" text="Serve As Soldier: Ansehen durch Tötungen in der Schlacht während des Dienstes um {PERCENT} % erhöht." />
+		<string id="FLT0000378" text="Serve As Soldier: Gewährt während des Dienstes {XP} zusätzliche Dienst-EP pro Tag." />
+		<string id="FLT0000379" text="Serve As Soldier: Im Feldwebeldienst erhalten die Truppen des Lords {XP} EP mehr pro Tag." />
+		<string id="FLT0000380" text="Serve As Soldier: Die Truppen des Lords erhalten {XP} EP pro Tag, solange du im Dienst bist." />
+		<string id="FLT0000381" text="Serve As Soldier: Die Truppen des Lords bis Rang {TIER} erhalten {XP} EP pro Tag, solange du im Dienst bist." />
+		<string id="FLT0000382" text="Serve As Soldier: Solange der Trupp des Lords Teil eines Heeres ist, besteht täglich eine Chance von {PERCENT} % auf +1 Beziehung zu einem zufälligen Lord dieses Heeres." />
+		<string id="FLT0000383" text="Serve As Soldier: Im Dienst verdientes Ansehen bei einem Lord deines Geschlechts um {PERCENT} % erhöht." />
+		<string id="FLT0000384" text="Serve As Soldier: Im Dienst verdientes Ansehen bei einem Lord des anderen Geschlechts um {PERCENT} % erhöht." />
+		<string id="FLT0000385" text="Serve As Soldier: Gold für die Übergabe gefangener feindlicher Helden an deinen Lord um {PERCENT} % erhöht." />
+		<string id="FLT0000386" text="Serve As Soldier: Besiegst du bei einem Kavallerieausfall Dorfbewohner oder eine Karawane, erhältst du {PERCENT} % des Werts ihrer Ladung." />
+		<string id="FLT0000387" text="Schon wieder ein Neuer. Nimm, was passt, und verlier es nicht. Was brauchst du?" />
+		<string id="FLT0000388" text="Noch in einem Stück, wie ich sehe. Deine Ausrüstung hat schon einiges mitgemacht. Was brauchst du?" />
+		<string id="FLT0000389" text="Die Ausrüstung eines Veteranen für einen Veteranen. Was darf es sein?" />
+		<string id="FLT0000390" text="Befehlshaber. Die besseren Stücke sind für Euch und Euer Gefolge zurückgelegt. Was darf es sein?" />
+		<string id="FLT0000391" text="Für Euch das Beste, was die Schatztruhe des Lords hergibt. Sagt nur, was Ihr wünscht." />
+		<string id="FLT0000392" text="Du hast in der Schlachtreihe standgehalten und bist noch nicht davongelaufen. Das ist mehr, als die meisten Rekruten schaffen. Du bist kein grüner Rekrut mehr. Geh zu den Schmieden, um bessere Ausrüstung zu erhalten." />
+		<string id="FLT0000393" text="Du hast mehr als einmal für dieses Banner geblutet. Ab heute gehörst du zu meinen erfahrenen Soldaten. Die Schmiede werden dich ordentlich ausrüsten." />
+		<string id="FLT0000394" text="Die jüngeren Soldaten schauen auf dich, wenn die Reihe wankt. Ich mache dich zum Veteranen dieser Truppe. Geh zu den Schmieden; deine Ausrüstung soll deinem Stand entsprechen." />
+		<string id="FLT0000395" text="Es gibt niemanden in dieser Truppe, dem ich mehr vertraue. Du wirst als mein Vorkämpfer an meiner Seite stehen. Nimm die beste Ausrüstung, die die Schmiede haben; du hast sie dir vielfach verdient." />
+		<string id="FLT0000396" text="Ich werde Euch nicht enttäuschen." />
+		<string id="FLT0000397" text="Wie steht es um den Feldzug, mein Lord?" />
+		<string id="FLT0000398" text="Wie stehe ich bei Euch, mein Lord?" />
+		<string id="FLT0000399" text="Habt Ihr Befehle für mich, mein Lord?" />
+		<string id="FLT0000400" text="Soldat. Fass dich kurz." />
+		<string id="FLT0000401" text="{HERO}. Was gibt es?" />
+		<string id="FLT0000402" text="Ah, {HERO}. Geh ein Stück mit mir." />
+		<string id="FLT0000403" text="Wir befinden uns im Krieg mit {ENEMIES}. Halte deine Klinge scharf." />
+		<string id="FLT0000404" text="Wir marschieren mit dem Heer von {ARMY_LEADER}. Bleib nah am Banner." />
+		<string id="FLT0000405" text="Die Mauern werden fallen. Es ist nur eine Frage der Zeit und des Blutes." />
+		<string id="FLT0000406" text="Ruhig, fürs Erste. Nutze die Zeit zum Üben." />
+		<string id="FLT0000407" text="Du tust deine Pflicht. Bisher kaum mehr." />
+		<string id="FLT0000408" text="Du hast gut gedient. Das ist mir nicht entgangen." />
+		<string id="FLT0000409" text="Du bist einer meiner Besten, {HERO}. Glaub nicht, dass ich das vergessen habe." />
+		<string id="FLT0000410" text="Drill die neuen Männer; ich will sie vor dem nächsten Kampf bereit sehen." />
+		<string id="FLT0000411" text="Die Latrinen graben sich nicht von selbst, und die Palisade braucht Pfähle. Mach dich an die Arbeit." />
+		<string id="FLT0000412" text="Behalte heute Nacht die Straße im Auge. Ich will nicht mit feindlichen Reitern im Lager aufwachen." />
+		<string id="FLT0000413" text="Ein Heer marschiert mit dem Magen. Sorg dafür, dass die Männer heute Abend etwas Warmes bekommen." />
+		<string id="FLT0000415" text="In den Zelten liegen Verwundete. Kümmere dich um sie, bevor das Fieber es tut." />
+		<string id="FLT0000416" text="Sieh dir das Belagerungsgerät und die Karren an. Ich will alles zum Aufbruch bereit haben." />
+		<string id="FLT0000417" text="Zähl die Vorräte und die Soldtruhen. Ich will keine Überraschungen, wenn die Männer nach ihrem Geld fragen." />
+		<string id="FLT0000418" text="Reite mit deinen Reitern voraus und finde den Feind, bevor er uns findet." />
+		<string id="FLT0000419" text="Komm heute Abend in mein Zelt. Ich will deine Meinung zu unserem nächsten Zug hören." />
+		<string id="FLT0000420" text="Die Hälfte der Speere in diesem Lager ist gesprungen. Bring die Schmiede an die Arbeit." />
+		<string id="FLT0000421" text="Besorg mir, was uns fehlt, und sag mir nicht, woher es stammt." />
+		<string id="FLT0000422" text="Es gibt Dorfvorsteher, mit denen gesprochen werden muss. Erinnere sie daran, wessen Banner sie beschützt." />
+		<string id="FLT0000423" text="Halte deine Preise gerecht. Ich dulde nicht, dass meine Soldaten in meinem eigenen Lager geschröpft werden." />
+		<string id="FLT0000424" text="Such dir etwas Nützliches zu tun, oder ich suche dir etwas." />
+		<string id="FLT0000425" text="Lasst mich darüber nachdenken, mein Lord." />
+		<string id="FLT0000426" text="Lass dir nicht zu viel Zeit. In ein paar Tagen frage ich erneut." />
+		<string id="FLT0000427" text="{SAS_SETTLEMENT} besuchen" />
+		<string id="FLT0000428" text="Nur Soldaten ab Rang {TIER} dürfen das Lager verlassen." />
+		<string id="FLT0000429" text="Späher" />
+		<string id="FLT0000430" text="Quartiermeister" />
+		<string id="FLT0000431" text="Wundarzt" />
+		<string id="FLT0000432" text="Ingenieur" />
+		<string id="FLT0000433" text="Erster Maat" />
+		<string id="FLT0000434" text="Navigator" />
+		<string id="FLT0000435" text="{HOLDER} dient bereits als {ROLE} des Trupps." />
+		<string id="FLT0000436" text="Als {ROLE} ist {LORD} besser geeignet als du ({SKILL} {LORD_SKILL} gegen deine {PLAYER_SKILL} Punkte)." />
+		<string id="FLT0000437" text="Dieser Trupp braucht keinen {ROLE}." />
+		<string id="FLT0000438" text="{REASON} Du bist wieder bei der Schwerarbeit." />
+		<string id="FLT0000439" text="Erster Maat: Du hältst die Mannschaft in Ordnung und die Rümpfe geflickt.{newline}EP: Bootsmann, durch Schiffsschäden und Reparaturen." />
+		<string id="FLT0000440" text="Navigator: Du bestimmst den Kurs und liest die Winde.{newline}EP: Schiffsführung, während der Seefahrt." />
+		<string id="FLT0000441" text="Prüf die Takelage und die Rümpfe, bevor wir in See stechen. Ich will auf See kein Leck." />
+		<string id="FLT0000442" text="Setz uns einen Kurs. Ich will an Land gehen, bevor das Wetter umschlägt." />
+		<string id="FLT0000443" text="[Rolle] Ich möchte die Schiffe und ihre Mannschaften in Ordnung halten." />
+		<string id="FLT0000444" text="[Rolle] Ich möchte auf See den Kurs bestimmen." />
+		<string id="FLT0000445" text="Tatsächliche Wirkung: Der Trupp des Lords reist, entdeckt Feinde und liest Spuren mit deiner Fertigkeit Spähen und deinen Späher-Talenten." />
+		<string id="FLT0000446" text="Tatsächliche Wirkung: Der Trupp des Lords nutzt deine Verwaltung und deine Quartiermeister-Talente für Nahrungsverbrauch, Truppensold und Kampfmoral." />
+		<string id="FLT0000447" text="Tatsächliche Wirkung: Der Trupp des Lords nutzt deine Medizin und deine Wundarzt-Talente, sodass mehr seiner Truppen verwundet statt getötet werden." />
+		<string id="FLT0000448" text="Tatsächliche Wirkung: Der Trupp des Lords nutzt dein Ingenieurwesen und deine Ingenieur-Talente, um Belagerungsmaschinen zu bauen und Belagerungen zu führen." />
+		<string id="FLT0000449" text="Tatsächliche Wirkung: Die Schiffe des Lords nutzen deine Fertigkeit Bootsmann und deine Erster-Maat-Talente. Bootsmann-EP durch Schiffsschäden und Reparaturen." />
+		<string id="FLT0000450" text="Tatsächliche Wirkung: Der Trupp des Lords nutzt auf See deine Schiffsführung und deine Navigator-Talente. Schiffsführungs-EP während der Seefahrt." />
+		<string id="FLT0000451" text="Tatsächliche Wirkung: Die Truppen des Lords erhalten täglich EP durch deinen Drill. Tägliche Führungs-EP für dich." />
+		<string id="FLT0000452" text="Nur Ausbildung, keine Wirkung auf den Trupp: tägliche {SKILL}-EP." />
+		<string id="FLT0000453" text="Deine Fertigkeit {SKILL}: {PLAYER_SKILL}. {LORD}: {LORD_SKILL}." />
+		<string id="FLT0000454" text="Erfordert Rang {TIER}." />
+		<string id="FLT0000455" text="Erfordert {SKILL} {VALUE}." />
+		<string id="FLT0000456" text="Erfordert eine Beziehung von {VALUE} zu deinem Lord." />
+		<string id="FLT0000457" text="Erfordert eine bessere Beziehung zu deinem Lord oder mehr Charme." />
+		<string id="FLT0000458" text="Sold angeworbener Soldaten" />
+		<string id="FLT0000459" text="Der Clan von {LORD} kann deinen Sold nicht bezahlen." />
+		<string id="FLT0000460" text="{PAYER} kann dir die geschuldeten {AMOUNT} Dinare nicht zahlen." />
+		<string id="FLT0000461" text="Tage im Dienst" />
+		<string id="FLT0000462" text="+{GOLD} Dinare für diese Tötung. Tötungen: {KILLS}, fällig nach einem Sieg: {TOTAL} Dinare." />
+		<string id="FLT0000463" text="Die Schlacht ist verloren. Niemand bezahlt für die {KILLS} Feinde, die du niedergestreckt hast." />
+		<string id="FLT0000464" text="{HERO}, ich habe gesehen, wie du dich durch ihre Reihen geschlagen hast: {KILLS} von ihnen sind durch deine Hand gefallen. Ich bin stolz, dich unter meinem Banner zu haben. Nimm diese {GOLD}{COIN}; du hast dir jede Münze verdient." />
+		<string id="FLT0000465" text="{HERO}! {KILLS} Feinde sind heute durch deine Hand gefallen. {LORD} hat es selbst gesehen und ist stolz auf dich. Ich soll dir deinen Anteil bringen: {GOLD}{COIN}. Du hast dir jede Münze verdient." />
+		<string id="FLT0000466" text="Ich habe nur meine Pflicht getan." />
+		<string id="FLT0000467" text="Heute Abend geht die erste Runde auf mich." />
+		<string id="FLT0000468" text="+{GOLD} Dinare für diesen Kampf. Gewonnene Kämpfe: {KILLS}, ausgezahlt am Ende der Ausbildung: {TOTAL} Dinare." />
+		<string id="FLT0000469" text="Die Männer haben heute schon geübt. Komm morgen wieder." />
+		<string id="FLT0000470" text="Du bist zu schwer verletzt, um zu üben." />
+		<string id="FLT0000471" text="{LORD} legt dir für diesen Kampf {GOLD} Dinare auf den Sold drauf." />
+		<string id="FLT0000472" text="Rekrut" />
+		<string id="FLT0000473" text="Soldat" />
+		<string id="FLT0000474" text="Gefreiter" />
+		<string id="FLT0000475" text="Feldwebel" />
+		<string id="FLT0000476" text="Veteran" />
+		<string id="FLT0000477" text="Hauptmann" />
+		<string id="FLT0000478" text="Vorkämpfer" />
+		<string id="FLT0000479" text="Dienstgrad" />
+		<string id="FLT0000480" text="{ICON}[Rang {TIER}] {RANK}" />
+		<string id="FLT0000481" text="" />
+		<string id="FLT0000482" text="Erlaubt in deinem Dienstgrad" />
+		<string id="FLT0000483" text="Freigeschaltet durch spätere Dienstgrade" />
+		<string id="FLT0000484" text="{RANK}: {TEXT}" />
+		<string id="FLT0000485" text="Sold und Ausrüstung: ein täglicher Sold, der mit jedem Dienstgrad steigt, und die Ausrüstung des Waffenschmieds für Truppen bis zu deinem Rang." />
+		<string id="FLT0000486" text="Siedlungsbesuche: Verlasse das Lager, um die Stadt, die Burg oder das Dorf des Lords zu besuchen." />
+		<string id="FLT0000487" text="Gefährten: Bis zu {COUNT} Gefährten im Trupp des Lords halten, bezahlt aus deiner eigenen Tasche." />
+		<string id="FLT0000488" text="Feldwebeldienst: Drille die Truppen des Lords (ihre täglichen EP, deine Führungs-EP). Erfordert Führung und das Vertrauen des Lords." />
+		<string id="FLT0000489" text="Strategendienst: tägliche Taktik-EP. Erfordert Taktik und das Vertrauen des Lords." />
+		<string id="FLT0000490" text="Offizier: Befehlige eine Formation und wähle sie vor der Schlacht, übernimm das Ruder eines Schiffes, wirb in Städten und Dörfern Truppen an, bitte um den Unterhändlerdienst und halte die volle Zahl an Gefährten deines Clans." />
+		<string id="FLT0000491" text="Vorkämpfer: die Ausrüstung des Waffenschmieds für jede Truppe und für die Adligen des Lords." />
+		<string id="FLT0000492" text="" />
+		<string id="FLT0000493" text="Aus dem Zelt des Lords kam Nachricht. Du hast die Reihe gehalten und bist nicht davongelaufen, und das ist mehr, als die meisten Rekruten schaffen. Ab heute bist du kein grüner Rekrut mehr. Geh zu den Schmieden; du hast dir mehr als Lumpen verdient." />
+		<string id="FLT0000494" text="Sieh mal einer an. Die Männer sprechen gut von dir, und ich ebenso. Der Befehl ist ergangen: Du steigst in den Reihen auf. Geh zum Klingenschmied und zum Rüstmeister für deine neue Ausrüstung, und lass es dir nicht zu Kopf steigen." />
+		<string id="FLT0000495" text="Ich weiß noch, wie du keinen Schild gerade halten konntest. Jetzt hast du mehr als einmal für dieses Banner geblutet, und ab heute stehst du bei den erfahrenen Soldaten. Die Schmiede werden dich ordentlich ausrüsten. Mach mich stolz." />
+		<string id="FLT0000496" text="Die Jüngeren schauen schon auf dich, wenn die Reihe wankt. Ich habe es gesehen, und der Lord auch. Du bist jetzt ein Veteran dieser Truppe. Geh zu den Schmieden; deine Ausrüstung soll deinem Stand entsprechen. Eines Tages stehst du vielleicht noch über mir." />
+		<string id="FLT0000497" text="Danke. Ich werde Euch nicht enttäuschen." />
+		<string id="FLT0000498" text="Solche Nachrichten überbringt meist ein Soldat höheren Ranges, doch derzeit steht in meinem Trupp niemand über dir. Also mache ich eine Ausnahme und sage es dir selbst." />
+		<string id="FLT0000499" text="Hör mir gut zu, denn das ist wichtiger als jede Klinge. Ein Offizier folgt dem Banner nicht nur, ein Offizier führt unter ihm. In der Schlacht befehligst du eine eigene Formation und wählst vor dem Kampf deinen Platz, und auf See darfst du das Ruder eines Schiffes übernehmen. Das Leben der Männer unter dir liegt nun in deinen Händen. Setze es nicht leichtfertig aufs Spiel." />
+		<string id="FLT0000500" text="Du darfst außerdem in Städten und Dörfern Männer anwerben, mich um einen Unterhändlerdienst bitten und ein volles Gefolge aus Gefährten und Verwandten um dich scharen. Ihr Sold kommt aus deiner eigenen Tasche." />
+		<string id="FLT0000501" text="Und noch etwas: Du hast dir das Recht verdient, das Lager zu verlassen. Wenn der Trupp des Lords bei einer Stadt, einer Burg oder einem Dorf haltmacht, darfst du allein hineingehen. Sei nur vor dem Abmarsch zurück." />
+		<string id="FLT0000502" text="Du hast dir auch mein Vertrauen verdient, das Lager zu verlassen. Wenn wir bei einer Stadt, einer Burg oder einem Dorf haltmachen, darfst du den Ort allein besuchen. Sei vor dem Abmarsch zurück." />
+		<string id="FLT0000503" text="Der Lord sagt auch, dass du eine eigene vertrauenswürdige Klinge in die Reihen holen darfst. Einen Gefährten, wohlgemerkt, bezahlt aus deiner eigenen Tasche, nicht aus der des Lords." />
+		<string id="FLT0000504" text="Wenn es eine Klinge gibt, der du vertraust, darfst du einen eigenen Gefährten in meine Reihen holen. Sein Sold kommt aus deiner eigenen Tasche." />
+		<string id="FLT0000505" text="Und du darfst einen weiteren Gefährten an deiner Seite halten, wie bisher auf deine eigenen Kosten." />
+		<string id="FLT0000506" text="Du darfst auch einen weiteren Gefährten an deiner Seite halten, wie bisher aus deiner eigenen Tasche bezahlt." />
+		<string id="FLT0000507" text="Du kannst den Lord jetzt um den Feldwebeldienst bitten: die neuen Männer drillen. Dafür brauchst du eine feste Stimme und das Vertrauen des Lords, aber die Rekruten könnten jemanden wie dich gut gebrauchen." />
+		<string id="FLT0000508" text="Du darfst mich jetzt um den Feldwebeldienst bitten und die neuen Männer drillen. Zeig mir, dass du sie führen kannst, und ich vertraue ihn dir an." />
+		<string id="FLT0000509" text="Vielleicht will der Lord dich jetzt sogar als Strategen am Kriegstisch haben, wenn dein Kopf für Taktik gut genug ist." />
+		<string id="FLT0000510" text="Wenn du einen Kopf für Taktik hast, darfst du jetzt darum bitten, als einer meiner Strategen zu dienen." />
+		<string id="FLT0000511" text="Noch ein Maul zu stopfen. Du marschierst ganz hinten, gräbst die Latrinen und tust, was man dir sagt. Wenn du lange genug lebst, lernst du vielleicht sogar etwas." />
+		<string id="FLT0000512" text="Ich habe von dir gehört. Ein Soldat, der die Reihe halten kann, ist sein Brot wert. Ich kann dich gebrauchen." />
+		<string id="FLT0000513" text="Jemand von deinem Stand in meinen Reihen? Ich wäre ein Narr, das abzulehnen. Meine Männer könnten viel von dir lernen." />
+		<string id="FLT0000514" text="Halte stand, wenn die Pfeile fliegen, und es wird dir unter meinem Banner gut ergehen." />
+		<string id="FLT0000515" text="Ich brauche keine Helden. Ich brauche Soldaten, die lange genug leben, um ihren Sold abzuholen." />
+		<string id="FLT0000516" text="Ich sorge für meine Männer. Diene mir gut, und du wirst nie hungern." />
+		<string id="FLT0000517" text="Jeder Dinar, den ich dir zahle, ist ein Dinar, den ich nicht für Schwerter ausgebe. Verdiene ihn dir." />
+		<string id="FLT0000518" text="Schwöre, dass du mich niemals im Stich lässt, und ich nehme dich beim Wort." />
+		<string id="FLT0000519" text="Mir ist egal, was du früher getan hast. Bestiehl mich nur nicht." />
+		<string id="FLT0000520" text="Wir lassen unsere Verwundeten nicht zurück. Merk dir das, und deine Kameraden werden sich an dich erinnern." />
+		<string id="FLT0000521" text="Deserteure werden gehängt. Merk dir das, und wir kommen gut miteinander aus." />
+		<string id="FLT0000522" text="Ich führe genau Buch. Du bekommst genau das, was wir vereinbaren, keinen Dinar mehr." />
+		<string id="FLT0000523" text="Genug geredet. Der Marsch wartet nicht auf uns." />
+		<string id="FLT0000524" text="Der übliche Sold für deinen Dienstgrad beträgt {WAGE}{COIN} pro Tag, für eine Dienstzeit von {TERM} Tagen." />
+		<string id="FLT0000525" text="Einverstanden. Ich bin bereit zu dienen." />
+		<string id="FLT0000526" text="Der übliche Sold? Ich bin mehr wert." />
+		<string id="FLT0000527" text="Dann willkommen in meiner Kriegerschar. Reih dich bei den anderen ein." />
+		<string id="FLT0000528" text="Ha! Kühne Worte für einen Rekruten. Also gut, {RAISE}{COIN} mehr pro Tag, bis deine Dienstzeit endet. Sorg dafür, dass du es wert bist." />
+		<string id="FLT0000529" text="Gute Soldaten sind schwer zu finden. {RAISE}{COIN} mehr pro Tag, bis deine Dienstzeit endet." />
+		<string id="FLT0000530" text="Für jemanden von deinem Stand finde ich {RAISE}{COIN} mehr pro Tag, bis deine Dienstzeit endet." />
+		<string id="FLT0000531" text="Fordere dein Glück nicht heraus, Rekrut. Üblicher Sold, nimm ihn oder lass es bleiben." />
+		<string id="FLT0000532" text="Nein. Den üblichen Sold bekommt jeder Soldat deines Dienstgrads. Nimm ihn oder lass es bleiben." />
+		<string id="FLT0000533" text="Ich schätze dich, aber meine Schatztruhe hat Grenzen. Üblicher Sold, nimm ihn oder lass es bleiben." />
+		<string id="FLT0000534" text="Dann eben der übliche Sold." />
+		<string id="FLT0000535" text="Dann suche ich mir einen anderen Lord." />
+		<string id="FLT0000536" text="Ich verpflichte mich erneut, wenn mein Sold steigt." />
+		<string id="FLT0000537" text="Erfolgschance: {CHANCE} %" />
+		<string id="FLT0000538" text="Ausgehandelter Sold" />
+		<string id="FLT0000539" text="Du wolltest mich sprechen, {HERO}?" />
+		<string id="FLT0000540" text="Mein Lord, ich bitte darum, aus Eurem Dienst entlassen zu werden." />
+		<string id="FLT0000541" text="Du hast gerade erst mein Geld genommen und willst schon gehen? Du hast dich für {TERM} Tage verpflichtet. Zurück auf deinen Posten, Soldat." />
+		<string id="FLT0000542" text="Du hast geschworen, bis zum Ende deiner Dienstzeit zu dienen, noch {DAYS} Tage. Willst du früher gehen, so zahle zurück, was mich dein Unterhalt und deine Ausbildung gekostet haben: {AMOUNT}{COIN}." />
+		<string id="FLT0000543" text="Ich kann schwerlich auf einen Offizier verzichten, der noch {DAYS} Tage seiner Dienstzeit vor sich hat. Du hast dir das Recht verdient, darum zu bitten, also geh, wenn du musst, aber ich werde es nicht vergessen." />
+		<string id="FLT0000544" text="Hier ist das Geld. Entlasst mich." />
+		<string id="FLT0000545" text="Dann diene ich meine Zeit ab." />
+		<string id="FLT0000546" text="Habt Dank, mein Lord. Ich werde gehen." />
+		<string id="FLT0000547" text="Ich habe es mir anders überlegt, ich bleibe." />
+		<string id="FLT0000548" text="Du hast keine {AMOUNT}{COIN}." />
+		<string id="FLT0000549" text="Dienstakte" />
+		<string id="FLT0000550" text="Nächster Dienstgrad: {RANK}, noch {XP} EP" />
+		<string id="FLT0000551" text="Höchster erreichter Dienstgrad" />
+		<string id="FLT0000552" text="Dienstzeit: noch {DAYS} Tage" />
+		<string id="FLT0000553" text="Dienstzeit: abgeleistet" />
+		<string id="FLT0000554" text="Ansehen" />
+		<string id="FLT0000555" text="Andere Königreiche" />
+		<string id="FLT0000556" text="Verpflichtest du dich erneut bei diesem Lord, beginnst du mit dem Dienstgrad, den du zuletzt bei ihm hattest, oder höher, wenn dein Ansehen beim Königreich es rechtfertigt. Wer als Deserteur geht, verliert einen Dienstgrad." />
+		<string id="FLT0000557" text="Auf dem höchsten Dienstgrad, mit dem Stand {VALUED} bei {KINGDOM} und {FAVOURED} bei {LORD}, bietet dir der Herrscher des Königreichs die Vasallenschaft an." />
+		<string id="FLT0000558" text="Auf See gibt es kein Entkommen." />
+		<string id="FLT0000559" text="Schleich dich aus dem Lager von {LORD}. Chance, unbemerkt zu entkommen: {CHANCE} %. Ob erwischt oder nicht, {FACTION} wird dich als Deserteur brandmarken." />
+		<string id="FLT0000560" text="Du willst dich unbemerkt aus dem Lager schleichen. Erwischen dich die Wachen von {LORD}, musst du dich vor ihm dafür verantworten. Willst du es wagen?" />
+		<string id="FLT0000561" text="Du bist unbemerkt aus dem Lager geschlüpft. {FACTION} wird dich als Deserteur in Erinnerung behalten." />
+		<string id="FLT0000562" text="{HERO}. Meine Wachen haben dich zurückgeschleift, bevor du außer Sichtweite des Lagers warst. Was hast du zu deiner Verteidigung zu sagen?" />
+		<string id="FLT0000563" text="Ich habe keine Entschuldigung, mein Lord." />
+		<string id="FLT0000564" text="Jeder strauchelt einmal. Du bekommst die Peitsche, zahlst für deine Torheit und verlierst deinen Dienstgrad, und dann wirst du dienen. Lass mich das nicht bereuen." />
+		<string id="FLT0000565" text="Bessere Heere als meines hängen ihre Deserteure. Sei froh, dass du nur in Ketten verrottest. Schafft ihn fort!" />
+		<string id="FLT0000566" text="Ich habe dir einmal vergeben. Ein zweites Mal vergebe ich dir nicht. Schafft ihn fort!" />
+		<string id="FLT0000567" text="Du hast die Peitsche bekommen und {HP} Trefferpunkte verloren." />
+		<string id="FLT0000568" text="Du hast eine Strafe von {AMOUNT}{COIN} gezahlt." />
+		<string id="FLT0000569" text="Du wurdest zum {RANK} degradiert." />
+		<string id="FLT0000570" text="Auf See nicht möglich." />
+		<string id="FLT0000571" text="Du reitest allein auf {BANDITS} zu, um sie dazu zu verleiten, dich zu verfolgen." />
+		<string id="FLT0000572" text="{BANDITS} haben den Köder geschluckt! Du reitest mit ihnen auf den Fersen zurück zum Trupp von {LORD}." />
+		<string id="FLT0000573" text="{BANDITS} haben den Köder geschluckt und verfolgen dich." />
+		<string id="FLT0000574" text="Du hast {BANDITS} direkt in den Trupp von {LORD} geführt." />
+		<string id="FLT0000575" text="{BANDITS} haben dich eingeholt. Du hast dich losgerissen und es zurück zum Trupp von {LORD} geschafft, aber {HP} Trefferpunkte verloren." />
+		<string id="FLT0000576" text="Aufgeben und zurückreiten" />
+		<string id="FLT0000577" text="Du hast aufgegeben und bist zum Trupp von {LORD} zurückgeritten." />
+		<string id="FLT0000578" text="{BANDITS} haben die Verfolgung aufgegeben. Du bist zum Trupp von {LORD} zurückgeritten." />
+		<string id="FLT0000579" text="Nur Soldaten ab Rang {TIER} wird zugetraut, als Köder auszureiten." />
+		<string id="FLT0000580" text="Köderritte: Reite allein aus, um Banditen aus der Nähe zum Heer des Lords zu locken." />
+		<string id="FLT0000581" text="Und wenn du ein schnelles Pferd und gute Nerven hast, kannst du jetzt als Köder ausreiten. Zeig dich den Banditen in der Nähe, lass dich von ihnen zurückjagen, und die Männer des Lords erledigen den Rest." />
+		<string id="FLT0000582" text="Du darfst auch als Köder ausreiten. Lauern Banditen in der Nähe, zeig dich ihnen, lass dich zu uns zurückjagen, und meine Männer machen ihnen den Garaus." />
+		<string id="FLT0000583" text="Du reitest mit {RIDERS} Reitern von {LORD} aus, um {TARGET} anzugreifen." />
+		<string id="FLT0000584" text="Du reitest mit den Reitern zurück zum Trupp von {LORD}." />
+		<string id="FLT0000585" text="Ausfall abbrechen" />
+		<string id="FLT0000586" text="Du hast den Ausfall abgebrochen. Die Reiter kehren mit dir zum Trupp von {LORD} zurück." />
+		<string id="FLT0000587" text="Der Trupp von {LORD} ist in einer Schlacht. Du brichst den Ausfall ab und reitest mit den Reitern zurück." />
+		<string id="FLT0000588" text="Die Reiter haben sich wieder dem Trupp von {LORD} angeschlossen." />
+		<string id="FLT0000589" text="Nicht möglich, solange sich der Trupp von {LORD} in einer Siedlung befindet." />
+		<string id="FLT0000590" text="Nur Soldaten ab Rang {TIER} wird zugetraut, die Kavallerie bei einem solchen Überfall anzuführen." />
+		<string id="FLT0000591" text="Überfälle auf Dorfbewohner: Führe die Reiter des Lords gegen feindliche Dorfbewohner auf der Straße." />
+		<string id="FLT0000592" text="Überfälle auf Karawanen: Führe die Reiter des Lords gegen feindliche Karawanen." />
+		<string id="FLT0000593" text="Und der Lord vertraut dir jetzt die Reiter an. Sind feindliche Dorfbewohner in der Nähe unterwegs, kannst du ein paar Reiter hinausführen, um sie abzufangen." />
+		<string id="FLT0000594" text="Ich vertraue dir jetzt auch meine Reiter an. Kommen feindliche Dorfbewohner in der Nähe vorbei, nimm ein paar Reiter und fall über sie her." />
+		<string id="FLT0000595" text="Jetzt auch feindliche Karawanen. Zieht eine in der Nähe vorbei, kannst du die Reiter des Lords gegen sie führen." />
+		<string id="FLT0000596" text="Du darfst meine Reiter jetzt auch gegen feindliche Karawanen führen, wenn eine in der Nähe vorbeizieht." />
+		<string id="FLT0000597" text="Ich habe nichts mehr zu sagen, mein Lord." />
+		<string id="FLT0000598" text="Ha! Das ist ein Argument, das ich nicht so leicht abtun kann.[if:convo_calm_friendly]" />
+		<string id="FLT0000599" text="Hm. Da ist etwas dran.[if:convo_thinking]" />
+		<string id="FLT0000600" text="Schweig! Hältst du mich für einen Narren?[if:convo_stern]" />
+		<string id="FLT0000601" text="Genug! Ich habe alles gehört, was ich hören will.[if:convo_stern]" />
+		<string id="FLT0000602" text="Du stellst meine Geduld auf die Probe. Genug mit diesem Gefeilsche![if:convo_stern]" />
+		<string id="FLT0000603" text="Nein. {FAIL_LINE}[if:convo_grave]" />
+		<string id="FLT0000604" text="Genug! Du feilschst wie ein Fischweib auf dem Markt. Üblicher Sold, und sei froh, dass ich ihn dir noch anbiete.[if:convo_stern]" />
+		<string id="FLT0000605" text="Drei Runden des Wortgefechts. Je besser sie laufen, desto höher die Solderhöhung ({MIN}–{MAX} %). Nicht überzeugt: {FAIL} Beziehung; ein grober Fehler: {BLUNDER}." />
+		<string id="FLT0000606" text="Meine Offiziere werden schon besser bezahlt als die meisten Rittersöhne. Was willst du denn noch?[if:convo_thinking]" />
+		<string id="FLT0000607" text="Jeder Veteran in meinen Reihen schwört, er sei das Doppelte seines Soldes wert. Was macht dich anders?[if:convo_thinking]" />
+		<string id="FLT0000608" text="Du hast noch nicht für mich geblutet. Warum sollte ich dir mehr zahlen als dem nächsten Bauernjungen, der ins Lager gestolpert kommt?[if:convo_thinking]" />
+		<string id="FLT0000609" text="Worte. Die habe ich alle schon gehört." />
+		<string id="FLT0000610" text="Fragt Eure Feldwebel, wer die Reihe hielt, als sie wankte. Ich kämpfe dort, wo das Gefecht am dichtesten ist." />
+		<string id="FLT0000611" text="Die Männer hören auf mich. Bezahlt mich gut, und sie werden sehen, dass guter Dienst belohnt wird." />
+		<string id="FLT0000612" text="Einem Lord, der seine besten Soldaten belohnt, fehlt es nie an ihnen. Die Männer reden an den Lagerfeuern, mein Lord." />
+		<string id="FLT0000613" text="Meine Schatztruhe ist leerer, als du denkst. Jeder Dinar, den ich für dich ausgebe, fehlt mir für das Brot der Männer.[if:convo_grave]" />
+		<string id="FLT0000614" text="Ich führe genau Buch. Zeig mir, wie sich diese Solderhöhung von selbst bezahlt.[if:convo_thinking]" />
+		<string id="FLT0000615" text="Der Krieg frisst Gold schneller als Männer. Warum sollte ich noch mehr davon für dich ausgeben?[if:convo_thinking]" />
+		<string id="FLT0000616" text="Das füllt meine Schatztruhe nicht." />
+		<string id="FLT0000617" text="Ein paar Dinare mehr für mich kosten weit weniger, als einen Mann auszubilden, der meinen Platz einnimmt." />
+		<string id="FLT0000618" text="Zahlt mir, was ich wert bin, und ich verdiene es doppelt zurück, mit Beute und Lösegeldern." />
+		<string id="FLT0000619" text="Andere Lords haben mir Angebote gemacht, mein Lord. Ich bliebe lieber unter Eurem Banner, wenn es sich für mich lohnt." />
+		<string id="FLT0000620" text="Was immer ich dir zahle, muss ich jedem Mann deines Dienstgrads zahlen. Ich bevorzuge niemanden.[if:convo_thinking]" />
+		<string id="FLT0000621" text="Erhöhe ich deinen Sold, steht bis zum Morgen das halbe Lager mit ausgestreckter Hand vor meinem Zelt.[if:convo_thinking]" />
+		<string id="FLT0000622" text="Nein. Ein solches Beispiel werde ich nicht geben." />
+		<string id="FLT0000623" text="Dann sollen sie es sich verdienen wie ich. Eine Solderhöhung für die Besten lässt die Übrigen härter kämpfen." />
+		<string id="FLT0000624" text="Nennt es Sold für meinen Dienstgrad, nicht eine Gunst. Eure Bücher bleiben sauber, und die Männer sehen eine Regel, kein Geschenk." />
+		<string id="FLT0000625" text="Dann bleibt es unter uns. Ihr habt mein Wort, dass ich nicht damit prahle." />
+		<string id="FLT0000626" text="Nun gut, du hast deinen Standpunkt klargemacht. {RAISE}{COIN} mehr pro Tag, bis deine Dienstzeit endet. Stellt dich das zufrieden?[if:convo_thinking]" />
+		<string id="FLT0000627" text="Einverstanden, mein Lord." />
+		<string id="FLT0000628" text="Ich bin mehr wert, und das wisst Ihr." />
+		<string id="FLT0000629" text="Dann ist es beschlossen. Eine weitere Dienstzeit unter meinem Banner, zu deinem neuen Sold.[if:convo_calm_friendly]" />
+		<string id="FLT0000630" text="Weiter argumentieren: noch eine Runde. Eine gute Antwort erhöht das Angebot; ein grober Fehler verspielt es und kostet {BLUNDER} Beziehung." />
+		<string id="FLT0000631" text="Hört mich an, mein Lord. Es gibt einen besseren Weg, sich zu trennen." />
+		<string id="FLT0000632" text="Meine Antwort steht. Die Bedingungen sind, wie ich sie dir genannt habe.[if:convo_grave]" />
+		<string id="FLT0000633" text="Genug! Zurück auf deinen Posten, und behellige mich {DAYS} Tage lang nicht mehr damit.[if:convo_stern]" />
+		<string id="FLT0000634" text="Drei Runden des Wortgefechts. Gewinnst du, gehst du mit seinem Wohlwollen statt mit {RELATION} Beziehung. Einmal pro Dienstzeit; ein grober Fehler kostet {BLUNDER} Beziehung und verwehrt dir {DAYS} Tage lang die Bitte." />
+		<string id="FLT0000635" text="Drei Runden des Wortgefechts. Gewinnst du, gehst du, ohne zu zahlen. Einmal pro Dienstzeit; ein grober Fehler kostet {BLUNDER} Beziehung und verwehrt dir {DAYS} Tage lang die Bitte." />
+		<string id="FLT0000636" text="Nun gut. Geh mit meinem Segen, und gedenke dieses Hauses wohlwollend, wenn du eigene Männer hast.[if:convo_calm_friendly]" />
+		<string id="FLT0000637" text="Nun gut. Du hast mir ehrlich gedient. Geh, und behalte dein Geld.[if:convo_calm_friendly]" />
+		<string id="FLT0000638" text="Ein Offizier, der mitten im Feldzug geht, beunruhigt das ganze Lager. Die Männer werden nach dem Grund fragen.[if:convo_thinking]" />
+		<string id="FLT0000639" text="Du hast dich für noch {DAYS} Tage verpflichtet. Ein Soldat hält sein Wort, sonst ist er gar kein Soldat.[if:convo_thinking]" />
+		<string id="FLT0000640" text="Ein Eid ist ein Eid." />
+		<string id="FLT0000641" text="Ich habe an jedem Tag meines Dienstes mein Wort gehalten. Ich bitte Euch, mich davon zu entbinden, nicht, es brechen zu dürfen." />
+		<string id="FLT0000642" text="Nachricht kam von daheim, mein Lord. Meine Familie braucht mich. Sonst würde ich nicht fragen." />
+		<string id="FLT0000643" text="Mein Platz ist vor Einbruch der Nacht besetzt. Ich habe die Männer ausgebildet, die ihn einnehmen werden." />
+		<string id="FLT0000644" text="Ich habe Jahre damit verbracht, einen Offizier aus dir zu machen. Wer vergilt mir das?[if:convo_grave]" />
+		<string id="FLT0000645" text="Dein Unterhalt und deine Ausbildung haben mich {AMOUNT}{COIN} gekostet. Wer zahlt mir das zurück, wenn du gehst?[if:convo_grave]" />
+		<string id="FLT0000646" text="Prahlerei begleicht keine Schulden." />
+		<string id="FLT0000647" text="Zählt die Beute, die ich eingebracht, und die Lösegelder, die ich Euch gewonnen habe. Diese Schuld ist beglichen, und mehr als das." />
+		<string id="FLT0000648" text="An einen großzügigen Lord erinnert sich jeder Mann, den er in Frieden ziehen lässt. Unter ein solches Banner strömen die Männer." />
+		<string id="FLT0000649" text="Jede Schlacht, die ich für Euch geschlagen habe, hat diese Schuld mit Blut bezahlt." />
+		<string id="FLT0000650" text="Und wenn ich dein Schwert wieder brauche?[if:convo_thinking]" />
+		<string id="FLT0000651" text="Versprechen sind billig." />
+		<string id="FLT0000652" text="Dann schickt Nachricht, und ich komme. Darauf habt Ihr meinen Eid." />
+		<string id="FLT0000653" text="Dann findet Ihr mich bereit, mit eigenen Männern hinter mir." />
+		<string id="FLT0000654" text="Ich werde in jeder Taverne von hier bis zur Küste gut von Euch sprechen. Gute Soldaten werden Euer Banner suchen." />
+		<string id="FLT0000655" text="Hört mich an, mein Lord. Ich flehe Euch an." />
+		<string id="FLT0000656" text="Du sprichst gut, und ich stelle fest, dass ich dir glaube. Du verlierst deinen Dienstgrad, aber du behältst deine Haut und deinen Geldbeutel. Lass mich das nicht bereuen.[if:convo_calm_friendly]" />
+		<string id="FLT0000657" text="Lügen und Ausreden, zusätzlich zur Fahnenflucht? Ich habe genug gehört. Schafft ihn fort![if:convo_stern]" />
+		<string id="FLT0000658" text="Drei Runden des Wortgefechts; seine Gnade und dein Ansehen bei ihm fallen ins Gewicht. Gewinnst du, begnadigt er dich mit der Peitsche, einer Geldstrafe und einem Dienstgrad weniger; argumentierst du glänzend, kostet es nur den Dienstgrad. Scheiterst du, geht es in den Kerker." />
+		<string id="FLT0000659" text="In meinem Lager hängen Deserteure am nächsten Baum. Nenn mir einen Grund, warum der Strick warten sollte.[if:convo_stern]" />
+		<string id="FLT0000660" text="Es bereitet mir keine Freude, meine eigenen Männer zu bestrafen. Aber du hast unter meinem Banner einen Eid geschworen und ihn in der Nacht gebrochen. Warum?[if:convo_grave]" />
+		<string id="FLT0000661" text="Du hast unter meinem Banner einen Eid geschworen und ihn in der Nacht gebrochen. Warum?[if:convo_grave]" />
+		<string id="FLT0000662" text="Das ändert nichts." />
+		<string id="FLT0000663" text="Ich habe keine Entschuldigung, mein Lord. Für eine Nacht hat mich die Angst übermannt, und ich schäme mich dafür." />
+		<string id="FLT0000664" text="Ich bin nicht geflohen, mein Lord. Ich bin ausgeritten, um die Straße auszukundschaften, und habe mich im Dunkeln verirrt." />
+		<string id="FLT0000665" text="Fragt die Männer, wie ich an Eurer Seite gekämpft habe. Eine schlechte Nacht macht all das nicht ungeschehen." />
+		<string id="FLT0000666" text="Lasse ich das durchgehen, ist bis zum nächsten Neumond das halbe Lager verschwunden. Was soll ich ihnen sagen?[if:convo_thinking]" />
+		<string id="FLT0000667" text="Die Männer würden nur Schwäche sehen." />
+		<string id="FLT0000668" text="Sagt ihnen, dass Ihr mich bestraft und verschont habt. Sie werden Gerechtigkeit und Gnade zugleich sehen und Euch umso treuer folgen." />
+		<string id="FLT0000669" text="Euch fehlen ausgebildete Männer. Der Strick kostet Euch einen Soldaten; die Peitsche kostet Euch nichts." />
+		<string id="FLT0000670" text="Ein Gehängter kämpft für niemanden, mein Lord. Lasst mich meine Schuld mit meinem Schwert begleichen." />
+		<string id="FLT0000671" text="Und warum sollte ich dir je wieder vertrauen?[if:convo_thinking]" />
+		<string id="FLT0000672" text="Vertrauen muss man sich verdienen, nicht erbetteln." />
+		<string id="FLT0000673" text="Weil ich Euch hier, vor Euren Männern, mein Wort gebe. Brecht mich eigenhändig, sollte ich es je wieder brechen." />
+		<string id="FLT0000674" text="Stellt mich in der nächsten Schlacht in die vorderste Reihe. Wenn ich zurückweiche, dürft Ihr mich mit eigenen Händen aufknüpfen." />
+		<string id="FLT0000675" text="Weil ich weiß, wer in diesem Lager sonst noch fliehen will. Verschont mich, und Ihr bekommt ihre Namen." />
+		<string id="FLT0000676" text="{LORD} wird noch {DAYS} Tage lang keine weitere Bitte um Entlassung anhören." />
+		<string id="FLT0000677" text="Rekruten: {RECRUIT}" />
+		<string id="FLT0000678" text="Ausbildungsfortschritt: {PROGRESS} / {GOAL}" />
+		<string id="FLT0000679" text="Verbleibende Rekruten: {LEFT}" />
+		<string id="FLT0000680" text="Besiegte Gegner: {KILLS}" />
+		<string id="FLT0000681" text="Gewinne Kämpfe mit deinen Rekruten, um die Ausbildung voranzubringen. Die Mission schlägt fehl, wenn zuvor alle Rekruten ausgeschaltet werden." />
+		<string id="FLT0000682" text="Ausbildung abgeschlossen. Drücke Tab, um deinem Lord Bericht zu erstatten." />
+		<string id="FLT0000683" text="Alle Rekruten sind am Boden. Drücke Tab, um die Arena zu verlassen." />
+		<string id="FLT0000684" text="Drücke Tab, um die Arena zu verlassen (wer jetzt geht, lässt die Mission scheitern)" />
+		<string id="FLT0000685" text="Deine Habseligkeiten werden zur Verwahrung in den Tross gebracht. Du erhältst sie zurück, wenn dein Lord dich gehen lässt; endet dein Dienst auf andere Weise, sind sie verloren." />
+		<string id="FLT0000686" text="Deine Truppen ausbilden ({SAS_TRAINING_FEE}{SAS_COIN})" />
+		<string id="FLT0000687" text="Du brauchst mindestens {COUNT} gesunde Truppen für die Ausbildung." />
+		<string id="FLT0000688" text="Du kannst die Gebühr des Arenameisters nicht bezahlen." />
+		<string id="FLT0000689" text="Der Arenameister vermietet dir für {FEE}{COIN} den Sand und ein Gestell stumpfer Übungswaffen. Deine Männer treten gegen dich und deine Gefährten an, die Unerfahrensten zuerst. Jeder Mann, der ausgeschaltet wird, ist verwundet." />
+		<string id="FLT0000690" text="Der feindliche Lord hasst dich" />
+		<string id="FLT0000691" text="Dies schadet deinen Beziehungen zu deinem jetzigen Lord und deiner Fraktion" />
+		<string id="FLT0000692" text="Dienst beendet, weil der Clan des Lords das Königreich verlassen hat" />
+		<string id="FLT0000693" text="Automatisches Training ist an. Drücke H, um die Kontrolle zu übernehmen." />
+		<string id="FLT0000694" text="Drücke Tab, um die Ausbildung zu beenden" />
+		<string id="FLT0000695" text="Besiegte Gegner: {KILLS} (durch deine Hand: {OWN})" />
+		<string id="FLT0000696" text="Verbleibende Gegner: {LEFT}" />
+		<string id="FLT0000697" text="Verdientes Gold: {GOLD} Dinare (ausgezahlt am Ende der Ausbildung)" />
+		<string id="FLT0000698" text="Dienst-EP: {XP} / {MAX}" />
+		<string id="FLT0000699" text="Zusätzliches Ansehen beim Lord: +{REPUTATION} / +{MAX}" />
+		<string id="FLT0000700" text="{PLAYER} hat sich im Rang {RANK} in der Gruppe von {LORD} verpflichtet." />
+		<string id="FLT0000701" text="{PLAYER} wurde in der Gruppe von {LORD} in den Rang {RANK} befördert." />
+		<string id="FLT0000702" text="{PLAYER} wurde in der Gruppe von {LORD} in den Rang {RANK} zurückgestuft." />
+		<string id="FLT0000703" text="{PLAYER} hat in der Gruppe von {LORD} eine neue Aufgabe übernommen." />
+		<string id="FLT0000704" text="{PLAYER} hat {OLD_LORD} in der Schlacht im Stich gelassen und ist zu {LORD} übergelaufen." />
+		<string id="FLT0000705" text="{PLAYER} ist nach {DAYS} Tagen im Rang {RANK} ehrenvoll aus dem Dienst von {LORD} ausgeschieden." />
+		<string id="FLT0000706" text="{PLAYER} ist nach {DAYS} Tagen Dienst aus der Gruppe von {LORD} desertiert." />
+		<string id="FLT0000707" text="{PLAYER} hat versucht, aus der Gruppe von {LORD} zu desertieren, und ist im Kerker gelandet." />
+		<string id="FLT0000708" text="{LORD} hat {PLAYER} vor Ablauf der Dienstzeit aus dem Dienst entlassen." />
+		<string id="FLT0000709" text="{PLAYER} hat die Reihen der Gruppe von {LORD} verlassen, um Vasall von {FACTION} zu werden." />
+		<string id="FLT0000710" text="{PLAYER} hat die Gruppe von {LORD} verlassen, um dem Vasallenangebot des Herrschers von {FACTION} zu folgen." />
+		<string id="FLT0000711" text="Der Dienst von {PLAYER} endete mit dem Tod von {LORD}." />
+		<string id="FLT0000712" text="Der Dienst von {PLAYER} endete mit der Gefangennahme von {LORD}." />
+		<string id="FLT0000713" text="{PLAYER} wurde gefangen genommen, was den Dienst in der Gruppe von {LORD} beendete." />
+		<string id="FLT0000714" text="Der Dienst von {PLAYER} endete, als der Clan von {LORD} sein Königreich verließ." />
+		<string id="FLT0000715" text="Der Dienst von {PLAYER} in der Gruppe von {LORD} endete nach {DAYS} Tagen." />
+		<string id="FLT0000716" text="{PLAYER} half der Gruppe von {LORD}, einen Hinterhalt von Banditen abzuwehren." />
+		<string id="FLT0000717" text="{PLAYER} kämpfte bei einem Banditenüberfall auf die Gruppe von {LORD}, und die Banditen siegten." />
+		<string id="FLT0000718" text="{PLAYER} half {LORD}, die Wilderer aus {SETTLEMENT} zu vertreiben." />
+		<string id="FLT0000719" text="Die Wilderer in {SETTLEMENT} schlugen die Männer von {LORD} und {PLAYER}." />
+		<string id="FLT0000720" text="{PLAYER} half der Gruppe von {LORD}, die Deserteure zu vernichten, die {SETTLEMENT} erpressten." />
+		<string id="FLT0000721" text="Die Deserteure, die {SETTLEMENT} erpressten, besiegten die Gruppe von {LORD} und {PLAYER}." />
+		<string id="FLT0000722" text="{PLAYER} gewann in {SETTLEMENT} für {HERO} einen Gassenkampf gegen die Bande von {RIVAL}." />
+		<string id="FLT0000723" text="{PLAYER} verlor in {SETTLEMENT} für {HERO} einen Gassenkampf gegen die Bande von {RIVAL}." />
+		<string id="FLT0000724" text="{PLAYER} lehnte das Angebot von {HERO} ab, in {SETTLEMENT} gegen die Bande von {RIVAL} zu kämpfen." />
+		<string id="FLT0000725" text="{PLAYER} vertrieb die Schläger von {RIVAL} aus dem Laden von {HERO} in {SETTLEMENT}." />
+		<string id="FLT0000726" text="Die Schläger von {RIVAL} verprügelten {PLAYER} und plünderten den Laden von {HERO} in {SETTLEMENT}." />
+		<string id="FLT0000727" text="{PLAYER} weigerte sich, {HERO} in {SETTLEMENT} gegen die Schläger von {RIVAL} zu helfen." />
+		<string id="FLT0000728" text="{PLAYER} bildete die Rekruten von {LORD} in der Arena von {SETTLEMENT} aus." />
+		<string id="FLT0000729" text="{PLAYER} scheiterte daran, die Rekruten von {LORD} in der Arena von {SETTLEMENT} auszubilden." />
+		<string id="FLT0000730" text="{PLAYER} verweigerte den Befehl von {LORD}, die Rekruten in {SETTLEMENT} auszubilden." />
+		<string id="FLT0000731" text="{PLAYER} nahm {CHILD} auf, ein Waisenkind aus dem geplünderten Dorf {SETTLEMENT}." />
+		<string id="FLT0000732" text="{PLAYER} ließ ein Waisenkind im geplünderten Dorf {SETTLEMENT} zurück." />
+		<string id="FLT0000733" text="Die Habseligkeiten, die du im Tross gelassen hast, sind verloren." />
+		<string id="FLT0000734" text="Reihenfolge der Gegner wählen" />
+		<string id="FLT0000735" text="Je stärker der besiegte Gegner, desto mehr Dienst-EP erhältst du." />
+		<string id="FLT0000736" text="Schwächste zuerst" />
+		<string id="FLT0000737" text="Ab meinem Rang" />
+		<string id="FLT0000738" text="Stärkste zuerst" />
+		<string id="FLT0000739" text="Leiter" />
+		<string id="FLT0000740" text="Gemischt" />
+		<string id="FLT0000741" text="Nur unerfahrene Truppen" />
+		<string id="FLT0000742" text="Zuerst die niedrigste Stufe, dann Stufe für Stufe aufwärts." />
+		<string id="FLT0000743" text="Zuerst Truppen der Stufe deines Rangs, dann die höheren Stufen, danach die niedrigeren, vom Stärksten abwärts." />
+		<string id="FLT0000744" text="Zuerst die höchste Stufe, dann Stufe für Stufe abwärts." />
+		<string id="FLT0000745" text="Ein Mann jeder Stufe von der niedrigsten aufwärts, dann wieder von unten." />
+		<string id="FLT0000746" text="Truppen aller Stufen in zufälliger Reihenfolge." />
+		<string id="FLT0000747" text="Nur Truppen bis Stufe {TIER}, keine Helden." />
+		<string id="FLT0000748" text="Keine gesunden Truppen bis Stufe {TIER}." />
+		<string id="FLT0000749" text="Danach folgen die anderen Helden des Trupps, der Lord kommt zuletzt." />
+		<string id="FLT0000750" text="Der Lord und die anderen Helden des Trupps kommen vor ihnen." />
+		<string id="FLT0000751" text="Du hast deine Dienstzeit ehrenvoll abgeleistet. Ich nehme dich gern wieder auf." />
+		<string id="FLT0000752" text="Ich habe dich einmal gehen lassen. Das Leben außerhalb der Reihen war wohl nichts für dich?" />
+		<string id="FLT0000753" text="Du bist nachts aus meinem Lager geflohen. Ich gebe dir noch eine Chance, aber nur eine." />
+		<string id="FLT0000754" text="Du bist nachts aus meinem Lager geflohen. Ich sollte dich hängen, aber mir fehlen Speere. Ein falscher Schritt, und du wirst dir wünschen, ich hätte es getan." />
+		<string id="FLT0000755" text="Als du das letzte Mal meinen Dienst verlassen wolltest, haben meine Männer dich in Ketten zurückgeschleift. Lass mich das nicht bereuen." />
+		<string id="FLT0000756" text="Du bist mitten in einer Schlacht zu meinen Feinden übergelaufen. Dafür sollte ich dich hängen. Ein Schritt aus der Reihe, und ich tue es." />
+		<string id="FLT0000757" text="Als ich gefangen genommen wurde, zerstreuten sich meine Männer, und du mit ihnen. Es tut gut, ein bekanntes Gesicht zu sehen." />
+		<string id="FLT0000758" text="Wir hielten dich für tot oder an Sklavenhändler verkauft. Schön, dich lebend zu sehen." />
+		<string id="FLT0000759" text="Beim letzten Mal haben sich unsere Wege getrennt. Schön, dich wiederzusehen." />
+		<string id="FLT0000760" text="Du warst nicht lange fort." />
+		<string id="FLT0000761" text="Es ist lange her." />
+		<string id="FLT0000762" text="Du behältst deinen alten Dienstgrad: {RANK}." />
+		<string id="FLT0000763" text="Dein alter Dienstgrad ({OLD_RANK}) ist dahin. Du fängst wieder als {RANK} an." />
+		<string id="FLT0000764" text="Ich habe dich einmal gegen mein besseres Wissen wieder aufgenommen. Eine zweite Chance gibt es nicht. Schafft ihn fort!" />
+		<string id="FLT0000765" text="Wirst du erwischt, hört {LORD} dich nicht an: Du kommst direkt in den Kerker." />
+		<string id="FLT0000766" text="{PERK} ({HERO})" />
+		<string id="FLT0000767" text="{PERK} ×{COUNT}" />
+		<string id="FLT0000768" text="{PERK}: +{AMOUNT} Ansehen" />
+		<string id="FLT0000769" text="{PERK}: +{AMOUNT} Gold" />
+		<string id="FLT0000770" text="{PERK}: +{AMOUNT} Dienst-EP" />
+		<string id="FLT0000771" text="{PERK}: +{AMOUNT} Ansehen bei {LORD}" />
+		<string id="FLT0000772" text="{PERK}: +{AMOUNT} Beziehung zu {LORD}" />
+		<string id="FLT0000773" text="{PERK}: +{AMOUNT} EP für die Truppen von {LORD}" />
+		<string id="FLT0000774" text="{PERK}: zusätzliche Fertigkeits-EP (Treffer: {COUNT})" />
+		<string id="FLT0000775" text="Serve As Soldier: Nahkampftreffer und -tötungen zu Fuß in der Schlacht gewähren {PERCENT} % mehr Dienst-EP." />
+		<string id="FLT0000776" text="Serve As Soldier: Armbrusttreffer in der Schlacht auf einen Feind, der sich schneller als {SPEED} Meter pro Sekunde bewegt, gewähren doppelte Fertigkeits-EP." />
+		<string id="FLT0000777" text="Serve As Soldier: Im Rekrutenausbildungs-Ereignis bringen Treffer und Tötungen deiner Seite {PERCENT} % mehr Ausbildungsfortschritt." />
+		<string id="FLT0000778" text="Serve As Soldier: Treffer mit Wurfwaffen in der Schlacht aus über {DISTANCE} Metern Entfernung gewähren doppelte Fertigkeits-EP." />
+		<string id="FLT0000779" text="Serve As Soldier: Deine Argumente beim Soldfeilschen, bei der Bitte um Gnade nach Desertion und bei der Bitte um Entlassung sind leichter." />
+		<string id="FLT0000780" text="Serve As Soldier: Im Feldwebeldienst erhalten die Truppen des Lords ab Rang {TIER} {XP} EP mehr pro Tag." />
+		<string id="FLT0000781" text="Serve As Soldier: Wer die Deserteure oder die Wilderer in einem Dorf besiegt, erhält +{RELATION} Beziehung zu einem Honoratioren dort." />
+		<string id="FLT0000782" text="Serve As Soldier: Gold aus den Ereignissen Stadträuber und rivalisierende Bande sowie Gaunerei-EP aus dem Ereignis rivalisierende Bande um {PERCENT} % erhöht." />
+		<string id="FLT0000783" text="{PERK}: +{AMOUNT} {SKILL}-EP" />
+		<string id="FLT0000784" text="{PERK}: +{AMOUNT} Ausbildungsfortschritt" />
+		<string id="FLT0000785" text="{PERK}: deine Argumente sind leichter" />
+		<string id="FLT0000786" text="Ich kann dir keine Burg geben. Mein Clan besitzt zu wenige, und ich werde meiner eigenen Sippe nicht die Mauern nehmen, die sie schützen." />
+		<string id="FLT0000787" text="Ich kann dir heute keine Burg geben. Die Burgen, die mein Clan entbehren könnte, sind mein Sitz, werden belagert, sind bereits versprochen oder warten auf das Urteil des Rates." />
+		<string id="FLT0000788" text="Ansehen aus deinem Dienst: +{AMOUNT}" />
+		<string id="FLT0000789" text="Tötungen durch dich und deine Gefährten" />
+		<string id="FLT0000791" text="Dienst-EP: +{XP}" />
+		<string id="FLT0000792" text="Treffer und Tötungen" />
+		<string id="FLT0000795" text="Ansehen bei {NAME}: +{AMOUNT}" />
+		<string id="FLT0000796" text="Kopfgeld: {GOLD} Dinare für {KILLS} Tötungen, ausgezahlt nach der Schlacht" />
+		<string id="FLT0000797" text="Kopfgeld verfallen: {GOLD} Dinare für {KILLS} Tötungen, die Schlacht ist verloren" />
+		<string id="FLT0000798" text="Kopfgeld: {GOLD} Dinare für {KILLS} Tötungen, nur ausgezahlt, wenn die Seite von {LORD} siegt" />
+		<string id="FLT0000799" text="Mit Wurfwaffen getötete Helden" />
+		<string id="FLT0000800" text="Gezahlt von" />
+		<string id="FLT0000801" text="{PERK}: +{GOLD} Dinare aus der Beute, ausgezahlt nach der Schlacht" />
+		<string id="FLT0000802" text="Wert ihrer Habe" />
+		<string id="FLT0000803" text="Dein Anteil" />
+		<string id="FLT0000804" text="Die Beute geht an {LORD}." />
+		<string id="FLT0000805" text="Das erbeutete Gold, die Waren, die Gefangenen und die befreiten Truppen gehen alle an die Gruppe von {LORD}." />
+		<string id="FLT0000806" text="Deine Männer" />
+		<string id="FLT0000807" text="Ich hätte gern meine Habseligkeiten aus dem Tross zurück." />
+		<string id="FLT0000808" text="Ein Vorrecht der Offiziere. Hier ist alles, was dir auf den Wagen gehört." />
+		<string id="FLT0000809" text="Ein Vorrecht der Offiziere. Hier ist alles, was dir auf den Wagen gehört. Die Ausrüstung des Heeres bleibt beim Tross, bis dein Dienst endet." />
+		<string id="FLT0000810" text="Gepäck: Hol dir beim Waffenschmied deine eigenen Habseligkeiten aus dem Tross zurück." />
+		<string id="FLT0000811" text="Unbekannt" />
+		<string id="FLT0000812" text="Bekannt" />
+		<string id="FLT0000813" text="Vertraut" />
+		<string id="FLT0000814" text="Geschätzt" />
+		<string id="FLT0000815" text="Begünstigt" />
+		<string id="FLT0000816" text="{NAME}: {AMOUNT} / {MAX} ({BAND})" />
+		<string id="FLT0000817" text="Deine Tötungen" />
+		<string id="FLT0000818" text="Feindliche Lords, die du niedergestreckt hast" />
+		<string id="FLT0000819" text="Tötungen durch deine Gefährten und Truppen" />
+		<string id="FLT0000820" text="Schlacht gewonnen" />
+		<string id="FLT0000821" text="Gegen einen stärkeren Feind" />
+		<string id="FLT0000822" text="Belagerungssturm gewonnen" />
+		<string id="FLT0000823" text="Dein Dienst ({PERCENT}%-Anteil)" />
+		<string id="FLT0000824" text="Nächster Dienstgrad: {RANK}, noch {XP} EP und der Stand {BAND} bei {LORD}" />
+		<string id="FLT0000825" text="{HERO}, {KILLS} Feinde sind durch deine Hand gefallen, und dafür schulde ich dir {GOLD}{COIN}. Meine Schatztruhe ist leer; ich kann dich nicht bezahlen. Ich werde es nicht vergessen: Du hast meinen Dank und mein Wort, dass dein Name bei mir hoch angesehen ist." />
+		<string id="FLT0000826" text="{HERO}! {KILLS} Feinde sind heute durch deine Hand gefallen. {LORD} hat es selbst gesehen. Dein Anteil wären {GOLD}{COIN}, aber seine Schatztruhe ist leer. Stattdessen lässt er dir seinen Dank ausrichten, und er wird es nicht vergessen." />
+		<string id="FLT0000827" text="Ich verstehe. Die Zeiten sind hart." />
+		<string id="FLT0000828" text="Deine Männer reihen sich bei meinen ein. Unterhalb eines Offiziersrangs führst du keine eigenen Truppen." />
+		<string id="FLT0000829" text="Unterhalb eines Offiziersrangs führst du keine eigenen Truppen: Deine Männer dienen jetzt im Trupp von {LORD}." />
+		<string id="FLT0000830" text="{HERO} wurde auf Rang {TIER} angeworben, dem zuletzt im Dienst von {LORD} gehaltenen Dienstgrad." />
+		<string id="FLT0000831" text="{HERO} wurde auf Rang {TIER} angeworben, einen Dienstgrad unter dem zuletzt im Dienst von {LORD} gehaltenen: Wie es damals endete, ist nicht vergessen." />
+		<string id="FLT0000832" text="Drei Runden des Wortgefechts. Gewinnst du, stellt er einen neuen Trupp auf und du trittst in seinen Dienst. Verlierst du, will er {DAYS} Tage lang nichts mehr davon hören; ein grober Fehler kostet zudem {BLUNDER} Beziehung." />
+		<string id="FLT0000833" text="Er hat nicht vergessen, wie dein letzter Dienst bei ihm endete." />
+		<string id="FLT0000834" text="Einen neuen Trupp würde er nur für jemanden wagen, dem er vertraut: Stand {BAND} ({NEEDED} Ansehen) bei ihm. Deins: {AMOUNT}." />
+		<string id="FLT0000835" text="Er hat dich erst vor Kurzem abgewiesen. Frag in {DAYS} Tagen erneut." />
+		<string id="FLT0000836" text="{CLAN} führt bereits so viele Trupps, wie es kann ({LIMIT})." />
+		<string id="FLT0000837" text="Er kann derzeit keinen Trupp anführen." />
+		<string id="FLT0000838" text="Nein. Auf bloße Worte hin stelle ich keinen Trupp auf.[if:convo_grave]" />
+		<string id="FLT0000839" text="Genug! Du vergisst deinen Platz. Lass mich allein.[if:convo_stern]" />
+		<string id="FLT0000840" text="Du wagst es, mich über mein eigenes Banner zu belehren?[if:convo_stern]" />
+		<string id="FLT0000841" text="Mein letzter Feldzug endete schlecht, und die Männer, die mir folgten, haben dafür bezahlt. Warum sollte ich wieder führen?" />
+		<string id="FLT0000842" text="Worte bringen die Toten nicht zurück." />
+		<string id="FLT0000843" text="Ein neuer Trupp kostet Gold: Männer, Pferde, Proviant und Sold. Gold, das ich vielleicht nicht habe." />
+		<string id="FLT0000844" text="Schöne Worte füllen keine Kriegskasse." />
+		<string id="FLT0000845" text="Und warum sollte ich darauf vertrauen, dass du diesmal zu mir stehst?" />
+		<string id="FLT0000846" text="Solche Versprechen habe ich schon früher gehört." />
+		<string id="FLT0000847" text="Ein Lord, der sich hinter Mauern versteckt, gerät in Vergessenheit. Erhebt Euch erneut, und die Männer werden folgen." />
+		<string id="FLT0000848" text="Ihr habt geschworen, dieses Reich zu verteidigen. Dieser Eid endete nicht mit einer einzigen verlorenen Schlacht." />
+		<string id="FLT0000849" text="Jetzt wissen wir, wie sie kämpfen. Nächstes Mal wählen wir das Gelände." />
+		<string id="FLT0000850" text="Ein Trupp im Feld bezahlt sich selbst: Beute, Lösegelder und die Gunst des Herrschers." />
+		<string id="FLT0000851" text="Die Männer erinnern sich an einen Lord, der sie gut bezahlt hat. Sie werden zu Eurem Banner zurückkehren." />
+		<string id="FLT0000852" text="Während Ihr hier sitzt, nehmen Eure Rivalen die Lehen und den Ruhm, die Euch zustehen." />
+		<string id="FLT0000853" text="Ich habe Euch schon einmal treu gedient. Ich werde es wieder tun." />
+		<string id="FLT0000854" text="Ich werde der Erste in der Schlachtreihe sein und der Letzte, der das Feld verlässt." />
+		<string id="FLT0000855" text="Ich kenne Eure Art und Eure Männer. Ihr fangt nicht bei null an." />
+		<string id="FLT0000856" text="Flieh aus der Schlacht und desertiere von {LORD}. Im Chaos hält dich niemand auf. Du behältst deine Ausrüstung, dein Gepäck ist verloren, und {FACTION} wird dich als Deserteur brandmarken." />
+		<string id="FLT0000857" text="Du willst aus der Schlacht fliehen und den Dienst bei {LORD} verlassen. Niemand wird dich aufhalten, aber {LORD} und {FACTION} werden dich als Deserteur in Erinnerung behalten. Willst du es wagen?" />
+		<string id="FLT0000858" text="Du bist aus der Schlacht geflohen. {FACTION} wird dich als Deserteur in Erinnerung behalten." />
+		<string id="FLT0000859" text="Hinter dem Ausfall sind die Tore geschlossen. Der einzige Weg hinaus führt durch den Feind." />
+		<string id="FLT0000860" text="{?SAS_PATRON.GENDER}Herrin{?}Herr{\?} {SAS_PATRON.NAME} bezahlt für dein Schwert. Was würde es kosten, deinen Vertrag auszulösen?" />
+		<string id="FLT0000861" text="Turnierkämpfe finden nur bei Tag statt." />
+		<string id="FLT0000862" text="{HERO} wurde auf Rang {TIER} angeworben, dank des Dienstes unter {OLD_LORD}." />
+		<string id="FLT0000863" text="Deine Dienstzeit geht weiter, wo sie aufgehört hat: Es bleiben noch {DAYS} Tage, für {WAGE}{COIN} pro Tag." />
+		<string id="FLT0000864" text="Deine Dienstzeit war schon abgeleistet, bevor wir getrennt wurden, also reden wir darüber, wie es weitergeht. Bis dahin {WAGE}{COIN} pro Tag." />
+		<string id="FLT0000865" text="{HERO} ist wieder im Dienst von {LORD}. Die Dienstzeit geht weiter, wo sie aufgehört hat; die Tage der Abwesenheit zählen nicht." />
+		<string id="FLT0000866" text="Nicht, solange die Stadt belagert wird." />
+	</strings>
+</base>

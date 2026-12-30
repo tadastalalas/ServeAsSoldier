@@ -1,0 +1,868 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="한국어" />
+	</tags>
+	<strings>
+		<string id="FLT0000000" text="{HERO}의 등급이 {TIER}등급으로 올랐습니다" />
+		<string id="FLT0000001" text="{HERO}, 자네의 {TERM}일 복무 기간이 끝났네. 명예롭게 전역하고 장비를 가져가도 좋네만, 나에겐 훌륭한 병사가 필요하다네. 한 번 더 복무하겠다면 {AMOUNT} {COIN}을 주겠네." />
+		<string id="FLT0000002" text="다시 입대하겠습니다." />
+		<string id="FLT0000003" text="전역하겠습니다." />
+		<string id="FLT0000004" text="{HERO}, 자네는 견줄 자가 없는 전사임을 스스로 증명했네. 수백의 적이 자네 손에 쓰러졌지. 내 왕국에는 자네 같은 사람이 필요하네. 자네를 우리 왕국의 가신으로 삼고 싶네. 받아들인다면 넉넉한 상여금을 주겠네." />
+		<string id="FLT0000005" text="자네의 공을 치하하여 {FIEF}을(를) 자네의 봉토로 하사하겠네." />
+		<string id="FLT0000006" text="제 자리는 전장의 병사입니다." />
+		<string id="FLT0000007" text="마음이 바뀌면 다시 말하게." />
+		<string id="FLT0000008" text="주군을 섬기게 되어 영광입니다." />
+		<string id="FLT0000009" text="자네의 공을 치하하여 {AMOUNT} {COIN}을 하사하겠네." />
+		<string id="FLT0000010" text="{HERO}, 우리 왕국의 지도자이신 {KING}께서 전갈을 보내셨네. {KING_GENDER_PRONOUN}는 자네에게 왕국의 영주 자리를 제안하고자 직접 만나길 원하시네. 내 전투단을 떠나도 좋네." />
+		<string id="FLT0000011" text="저는 여기 남겠습니다." />
+		<string id="FLT0000012" text="그럼 물러가겠습니다." />
+		<string id="FLT0000013" text="병사들도, 부사관들도 자네를 칭찬하더군. 자네는 더 높은 자리를 얻을 자격이 있네. 내 무기장인과 갑옷장인을 찾아가 새 장비를 받게." />
+		<string id="FLT0000014" text="영광입니다, 영주님." />
+		<string id="FLT0000015" text="영주님의 전투단에서 병사로 복무하고 싶습니다." />
+		<string id="FLT0000016" text="자네 같은 수배자를 내 병사로 받아들일 순 없네." />
+		<string id="FLT0000017" text="자네를 내 전투단에 들이고 싶지 않네. 우린 서로 맞지 않아." />
+		<string id="FLT0000018" text="제게 제안하셨던 영주 자리 말입니다만..." />
+		<string id="FLT0000019" text="{HERO}, 자네는 견줄 자가 없는 전사임을 스스로 증명했네. 수백의 적이 자네 손에 쓰러졌지. 내 왕국에는 자네 같은 사람이 필요하네." />
+		<string id="FLT0000020" text="주군을 섬기게 되어 영광입니다." />
+		<string id="FLT0000021" text="생각이 바뀌었습니다." />
+		<string id="FLT0000022" text="자네의 공을 치하하여 정착지 " />
+		<string id="FLT0000023" text=" 일대를 자네의 봉토로 하사하겠네." />
+		<string id="FLT0000024" text="자네의 공을 치하하여 {AMOUNT} {COIN}을 하사하겠네." />
+		<string id="FLT0000025" text="" />
+		<string id="FLT0000026" text="{FACTION}에서의 높은 평판 덕분에 {HERO}의 입대 등급이 {TIER}등급이 되었습니다" />
+		<string id="FLT0000027" text="무기장인 방문" />
+		<string id="FLT0000028" text="병사들과 훈련" />
+		<string id="FLT0000029" text="영주의 부대에 병력이 부족하거나 부상당하지 않은 병사가 부족합니다" />
+		<string id="FLT0000030" text="전투 명령: 전체" />
+		<string id="FLT0000031" text="전투 중 모든 대형에 대한 명령이 외쳐집니다{newline}클릭하여 전환" />
+		<string id="FLT0000032" text="전투 명령: 플레이어 대형만" />
+		<string id="FLT0000033" text="전투 중 플레이어 대형에 대한 명령만 외쳐집니다{newline}클릭하여 전환" />
+		<string id="FLT0000034" text="마상 대회 참가" />
+		<string id="FLT0000035" text="" />
+		<string id="FLT0000036" text="지휘관에게 휴가 요청" />
+		<string id="FLT0000037" text="다른 임무 요청" />
+		<string id="FLT0000038" text="도적 유인조로 출격" />
+		<string id="FLT0000039" text="가장 가까운 도적({BANDITS})에게 홀로 달려가 {LORD}의 부대까지 쫓아오게 만들면, 군대가 그들과 싸웁니다.{newline}부상 확률: {CHANCE}% (전술 기술이 높고 도적이 가까울수록 낮아짐).{newline}돌아오는 길에 붙잡히면 더 심하게 다칩니다.{newline}획득: 전술 경험치." />
+		<string id="FLT0000040" text="이 행동을 하려면 말에 타고 있어야 합니다" />
+		<string id="FLT0000041" text="부상을 입은 상태입니다" />
+		<string id="FLT0000042" text="도적들이 함정에 걸려들지 않았습니다." />
+		<string id="FLT0000043" text="도적들에게 쫓기는 동안 가벼운 부상을 입었습니다." />
+		<string id="FLT0000044" text="부대 탈영" />
+		<string id="FLT0000045" text="" />
+		<string id="FLT0000046" text="" />
+		<string id="FLT0000047" text="예" />
+		<string id="FLT0000048" text="아니요" />
+		<string id="FLT0000049" text="뒤로" />
+		<string id="FLT0000050" text="{HERO}, 지금 맡은 임무가 마음에 들지 않는다고 들었네. 대신 무엇을 하고 싶은가?" />
+		<string id="FLT0000051" text="이 {GOLD}{COIN} 금화 주머니면 생각이 바뀌시겠습니까?" />
+		<string id="FLT0000052" text="좋아, 그렇게 하게." />
+		<string id="FLT0000053" text="[훈련] 잡역을 하고 싶습니다." />
+		<string id="FLT0000054" text="[훈련] 보초를 서고 싶습니다." />
+		<string id="FLT0000055" text="[훈련] 식사를 준비하고 싶습니다." />
+		<string id="FLT0000057" text="[직책] 병사들을 훈련시키고 싶습니다." />
+		<string id="FLT0000058" text="물론이지, 친구." />
+		<string id="FLT0000059" text="물론이지, 자네야말로 그 일에 적임자일세." />
+		<string id="FLT0000060" text="미안하지만 자네에겐 그 일을 할 기술이 없는 것 같군." />
+		<string id="FLT0000061" text="알겠습니다, 감사합니다. 그럼 이만." />
+		<string id="FLT0000062" text="아주 설득력 있는 주장이군. 좋네, 자네를 내 부사관으로 삼겠네." />
+		<string id="FLT0000063" text="[직책] 정찰대를 이끌고 싶습니다." />
+		<string id="FLT0000064" text="아주 설득력 있는 주장이군. 좋네, 내 정찰대를 이끌게." />
+		<string id="FLT0000065" text="[직책] 병참을 관리하고 싶습니다." />
+		<string id="FLT0000066" text="아주 설득력 있는 주장이군. 좋네, 자네를 내 병참장교로 삼겠네." />
+		<string id="FLT0000067" text="[직책] 공성 병기를 만들고 싶습니다." />
+		<string id="FLT0000068" text="아주 설득력 있는 주장이군. 좋네, 자네를 공병으로 삼겠네." />
+		<string id="FLT0000069" text="[직책] 부상자를 돌보고 싶습니다." />
+		<string id="FLT0000070" text="아주 설득력 있는 주장이군. 좋네, 자네를 군의관으로 삼겠네." />
+		<string id="FLT0000071" text="[훈련] 전쟁 전략을 논의하고 싶습니다." />
+		<string id="FLT0000072" text="아주 설득력 있는 주장이군. 좋네, 자네를 내 전략가로 삼겠네." />
+		<string id="FLT0000073" text="{HERO}, 자네의 입대 계약은 아직 끝나지 않았네. 병사들이 내키는 대로 떠나게 둘 순 없지." />
+		<string id="FLT0000074" text="옳으신 말씀입니다, 영주님. 제 임무로 돌아가겠습니다." />
+		<string id="FLT0000075" text="돈이 필요하긴 하지... 좋네, 가도 좋네." />
+		<string id="FLT0000076" text="사용할 장비 선택" />
+		<string id="FLT0000077" text="계속" />
+		<string id="FLT0000078" text="야영 중" />
+		<string id="FLT0000079" text="대기 중" />
+		<string id="FLT0000080" text="{TARGET_PARTY}와(과) 교전 중" />
+		<string id="FLT0000081" text="{TARGET_PARTY} 추격 중" />
+		<string id="FLT0000082" text="{TARGET_PARTY}에게서 도주 중" />
+		<string id="FLT0000083" text="{TARGET_PARTY}에게서 정착지로 도주 중" />
+		<string id="FLT0000084" text="{TARGET_SETTLEMENT} 방어 중" />
+		<string id="FLT0000085" text="{TARGET_SETTLEMENT} 약탈 중" />
+		<string id="FLT0000086" text="{TARGET_SETTLEMENT} 공성 중" />
+		<string id="FLT0000087" text="{TARGET_SETTLEMENT} 주변 순찰 중" />
+		<string id="FLT0000088" text="순찰 중" />
+		<string id="FLT0000089" text="이동 중" />
+		<string id="FLT0000090" text="군대 소집 중" />
+		<string id="FLT0000091" text="{TARGET_PARTY}에게 달려가는 중" />
+		<string id="FLT0000092" text="{TARGET_PARTY}에게 이동 중" />
+		<string id="FLT0000093" text="정착지로 이동 중" />
+		<string id="FLT0000094" text="{TARGET_SETTLEMENT} 공격 중" />
+		<string id="FLT0000095" text="{TARGET_PARTY} 따라가는 중" />
+		<string id="FLT0000096" text="알 수 없는 행동" />
+		<string id="FLT0000097" text="궁기병" />
+		<string id="FLT0000098" text="기병" />
+		<string id="FLT0000099" text="원거리" />
+		<string id="FLT0000100" text="보병" />
+		<string id="FLT0000101" text="부대 목표" />
+		<string id="FLT0000102" text="군대 목표" />
+		<string id="FLT0000103" text="복무 기간" />
+		<string id="FLT0000104" text="복무 등급" />
+		<string id="FLT0000105" text="대형" />
+		<string id="FLT0000106" text="급료" />
+		<string id="FLT0000107" text="경험치" />
+		<string id="FLT0000108" text="" />
+		<string id="FLT0000109" text="임무" />
+		<string id="FLT0000110" text="잡역: 짐 나르기, 땅 파기 등 아무도 하기 싫어하는 모든 일.{newline}일일 경험치: 운동, 약간의 공학." />
+		<string id="FLT0000111" text="보초: 경계를 서고 정찰병의 보고를 장교들에게 전달합니다.{newline}일일 경험치: 정찰, 약간의 전술." />
+		<string id="FLT0000112" text="취사병: 수레에 실린 것으로 진영의 끼니를 해결합니다.{newline}일일 경험치: 관리, 약간의 의술." />
+		<string id="FLT0000114" text="군의관: 부대의 부상자를 치료합니다.{newline}일일 경험치: 의술, 그리고 영주가 얻는 의술 경험치." />
+		<string id="FLT0000113" text="" />
+		<string id="FLT0000115" text="공병: 부대의 공성 병기는 당신의 공성술에 달려 있습니다.{newline}일일 경험치: 공학, 그리고 영주가 얻는 공학 경험치." />
+		<string id="FLT0000116" text="병참장교: 부대의 보급을 유지하고 병사들의 급료를 제때 지급합니다.{newline}일일 경험치: 관리, 그리고 영주가 얻는 관리 경험치." />
+		<string id="FLT0000117" text="정찰대장: 정찰대를 이끌고 적과 안전한 통로를 찾습니다.{newline}경험치: 영주가 얻는 정찰 경험치." />
+		<string id="FLT0000118" text="부사관: 병사들을 훈련시키고 기강을 잡습니다.{newline}일일 경험치: 통솔; 영주의 병력이 매일 경험치를 얻습니다." />
+		<string id="FLT0000119" text="전략가: 지휘관의 막사에서 전쟁 계획을 세우며 하루를 보냅니다.{newline}일일 경험치: 전술, 그리고 영주가 얻는 전술 경험치." />
+		<string id="FLT0000120" text="임무 없음: 병사들과 술 마시고, 도박하고, 잡담하며 한가한 시간을 보냅니다." />
+		<string id="FLT0000121" text="이 한심한 구더기들아, 내가 싸우는 법을 가르치러 왔다. 잘 듣고 내 말대로 해!" />
+		<string id="FLT0000122" text="신병들을 지휘해 대련으로 충분한 경험치를 쌓아 승급시키고 임무를 완수하십시오." />
+		<string id="FLT0000123" text="충분한 경험치를 얻기 전에 신병이 모두 쓰러지면 임무에 실패합니다." />
+		<string id="FLT0000124" text="남은 신병" />
+		<string id="FLT0000125" text="훈련 완료" />
+		<string id="FLT0000126" text="훈련 진행도" />
+		<string id="FLT0000127" text="훈련이 끝나기 전에는 떠날 수 없습니다!" />
+		<string id="FLT0000128" text="병사들은 쉬면서 회복할 시간이 필요합니다. 싸울 사람이 남아 있지 않습니다" />
+		<string id="FLT0000129" text="크게 다치기 전에 그만둬야겠어" />
+		<string id="FLT0000130" text="네가 이겼다, 항복이야!" />
+		<string id="FLT0000131" text="아야, 정말 아프군. 난 그만할래!" />
+		<string id="FLT0000132" text="운이 좋았을 뿐이야. 다음엔 이길 거다!" />
+		<string id="FLT0000133" text="내일 아침엔 온몸이 쑤시겠군!" />
+		<string id="FLT0000134" text="잘 싸웠네, 친구!" />
+		<string id="FLT0000135" text="이런 걸 하겠다고 하는 게 아니었는데!" />
+		<string id="FLT0000136" text="아악! 뼈가 부러진 것 같아!" />
+		<string id="FLT0000137" text="훈련용 무기가 이렇게 아플 줄은 몰랐어!" />
+		<string id="FLT0000138" text="불공평해, 속임수를 썼잖아!" />
+		<string id="FLT0000139" text="항복한다!" />
+		<string id="FLT0000140" text="보병" />
+		<string id="FLT0000141" text="궁병" />
+		<string id="FLT0000142" text="기병" />
+		<string id="FLT0000143" text="궁기병" />
+		<string id="FLT0000144" text="척후병" />
+		<string id="FLT0000145" text="중보병" />
+		<string id="FLT0000146" text="경기병" />
+		<string id="FLT0000147" text="중기병" />
+		<string id="FLT0000148" text="{HERO}, 잘했네. 이제 신병들이 제법 제 몫을 하는군. [rf:very_positive_hi, rb:very_positive]" />
+		<string id="FLT0000149" text="제 할 일을 했을 뿐입니다!" />
+		<string id="FLT0000150" text="{HERO}, 자네에게 더 많은 걸 기대했네! [rf:very_positive_ag, rb:very_positive]" />
+		<string id="FLT0000151" text="송구합니다, 영주님." />
+		<string id="FLT0000152" text="{HERO}, 자네에게 맡길 일이 있네! 전투에선 별 쓸모가 없는 신병들이 잔뜩 들어왔네. 그들을 훈련시켜 나머지 군대를 따라잡게 해 주게. 투기장의 대련 장비를 훈련에 써도 좋네. [rf:very_positive_ag, rb:very_positive]" />
+		<string id="FLT0000153" text="물론입니다, 영주님!" />
+		<string id="FLT0000154" text="농민들을 하룻밤 사이에 병사로 만들 순 없습니다. 오직 수많은 전투의 시련만이 그걸 해낼 수 있죠." />
+		<string id="FLT0000155" text="고마워요 {HERO}, 덕분에 장사를 지켰어요! 감사의 뜻으로 {ITEM} {NUMBER}개와 {GOLD} 데나르를 받으세요![rf:very_positive_hi, rb:very_positive]" />
+		<string id="FLT0000156" text="{HERO}, 괜찮으세요?[rf:unsure_hi, rb:unsure]" />
+		<string id="FLT0000157" text="괜찮습니다. 깡패들을 놓쳐서 죄송합니다." />
+		<string id="FLT0000158" text="너무 자책하지 마세요. 깡패들 수가 훨씬 많았잖아요. 그 많은 놈들을 상대로는 승산이 없었죠. 그 싸움 소동 때문에 도시의 경비병이 모두 몰려왔어요. 깡패들은 허겁지겁 달아나느라 제 물건을 하나도 가져가지 못했답니다." />
+		<string id="FLT0000159" text="도움이 되어 다행입니다." />
+		<string id="FLT0000160" text="경비병! 경비병! {ROBBER}의 깡패들이 제 가게 물건을 몽땅 훔치고 있어요! 놈들이 달아나기 전에 어서 와 주세요![rf:very_negative_hi, rb:very_negative]" />
+		<string id="FLT0000161" text="난 병사지 경비병이 아니오! 내가 상관할 일이 아니오!" />
+		<string id="FLT0000162" text="{RIVAL_GANG_LEADER}의 무리" />
+		<string id="FLT0000163" text="부대의 병사 몇 명이 쓰러진 당신을 발견해 진영으로 데려왔습니다." />
+		<string id="FLT0000164" text="잘했어 {HERO}, 약속한 돈이다![rf:very_positive_hi, rb:very_positive]" />
+		<string id="FLT0000165" text="한몫 쉽게 벌어 볼 텐가? {RIVAL}(이)라는 건방진 놈 때문에 골치가 아프거든. {GENDER_PRONOUN}는 우리가 보호하는 가게 주인들을 괴롭히면서 돈을 뜯고 협박을 일삼고 있지. 하나 말해 두자면, 그 가게 주인들은 내 젖소들이고, 그 젖은 나 말고 아무도 못 짜. 우리 애들이 놈들에게 본때를 보여 주고 싶어 안달이 났는데, 힘 좀 쓰는 사람이 하나 더 있으면 좋겠다 싶었지." />
+		<string id="FLT0000166" text="쉽게 번다고? 끼워 주게!" />
+		<string id="FLT0000167" text="난 이 일에 끼고 싶지 않소." />
+		<string id="FLT0000168" text="제군들! 무기를 들어라! 이 밀렵꾼 쓰레기들에게 다시는 여기 오지 말라고 경고했거늘! [rf:very_negative_hi, rb:very_negative]" />
+		<string id="FLT0000169" text="저 개자식들에게 본때를 보여 줄 시간이다!" />
+		<string id="FLT0000170" text="우리 마을을 지켜 주셔서 정말 감사합니다! 부디 이걸 받아 주세요. 저희가 모을 수 있는 전부입니다.[rf:very_positive_hi, rb:very_positive]" />
+		<string id="FLT0000171" text="제군들! 우린 당분간 이 마을에 머문다. 마을 사람들 말로는 탈영병 무리가 주민들을 갈취해 왔다더군. 집 안에 숨어 있다가 놈들이 다시 나타나면 기습한다." />
+		<string id="FLT0000172" text="경보를 울려라! 적의 습격이다! 무기를 들어라, 제군들! [ib:aggressive][if:convo_furious][rf:very_negative_hi, rb:very_negative]" />
+		<string id="FLT0000173" text="놈들이 대체 어디서 나타난 거지?" />
+		<string id="FLT0000174" text="도적 매복대" />
+		<string id="FLT0000175" text="약탈당한 마을을 지나던 당신은 유독 피로 뒤덮인 집 한 채를 발견합니다. 가까이 다가가자 죽음의 악취가 코를 찌릅니다. 이곳에서 무슨 일이 있었는지 분명해집니다. 이 집의 고집 세고 어리석은 가족은 얼마 안 되는 재산을 지키겠다며 남았던 것입니다. 약탈하던 당신 군대의 병사들은 저항하는 자들에게 인내심이 없었고, 가족은 그 자리에서 베여 쓰러졌습니다." />
+		<string id="FLT0000176" text="그때 갑자기 울음소리와 비명이 당신의 주의를 끕니다. 안에 아직 누군가 있습니다. 확인하러 들어간 당신은 곧 소리의 근원을 찾아냅니다. 갓난아기를 겨우 벗어난 어린아이입니다. 앞서 들렀던 병사들은 아이를 보지 못했거나, 차마 죽이지 못했던 모양입니다. 마을 사람들이 모두 쫓겨났으니 누군가 돌아오기까지 며칠, 어쩌면 몇 주가 걸릴지도 모르고, 그때까지 아이가 어떻게 될지 알 수 없다는 생각이 듭니다." />
+		<string id="FLT0000177" text="아이를 데려간다." />
+		<string id="FLT0000178" text="떠난다." />
+		<string id="FLT0000179" text="{HERO}(이)가 {CHILD}(이)라는 아이를 입양했습니다." />
+		<string id="FLT0000180" text="근접" />
+		<string id="FLT0000181" text="원거리" />
+		<string id="FLT0000182" text="기병" />
+		<string id="FLT0000183" text="훈련 유형 선택" />
+		<string id="FLT0000184" text="적 마을 주민 공격" />
+		<string id="FLT0000185" text="{LORD}의 기병 {RIDERS}명을 이끌고 가장 가까운 적 마을 주민({TARGET}, {MEN}명)을 공격합니다. 함께 출격해 그들을 공격하고, 전투가 끝나면 {LORD}의 부대로 돌아옵니다.{newline}기병 전력: {STRENGTH} (마을 주민 상대 필요 전력: {NEED})." />
+		<string id="FLT0000186" text="마을 주민들이 달아났습니다" />
+		<string id="FLT0000187" text="기병 분견대" />
+		<string id="FLT0000188" text="적 대상단 공격" />
+		<string id="FLT0000189" text="{LORD}의 기병 {RIDERS}명을 이끌고 가장 가까운 적 대상단({TARGET}, {MEN}명)을 공격합니다. 함께 출격해 대상단을 공격하고, 전투가 끝나면 {LORD}의 부대로 돌아옵니다.{newline}기병 전력: {STRENGTH} (대상단 상대 필요 전력: {NEED})." />
+		<string id="FLT0000190" text="대상단이 달아났습니다" />
+		<string id="FLT0000191" text="병사 복무 기본" />
+		<string id="FLT0000192" text="의술 기술" />
+		<string id="FLT0000193" text="자네는 모든 전장과 모든 진영에서 거듭 자신을 증명했네. 오늘부로 자네는 내 부대의 장교일세." />
+		<string id="FLT0000194" text="수행원 관리" />
+		<string id="FLT0000195" text="한손 무기 : " />
+		<string id="FLT0000196" text="양손 무기 : " />
+		<string id="FLT0000197" text="장병기 : " />
+		<string id="FLT0000198" text="활 : " />
+		<string id="FLT0000199" text="쇠뇌 : " />
+		<string id="FLT0000200" text="투척 : " />
+		<string id="FLT0000201" text="승마 : " />
+		<string id="FLT0000202" text="운동 : " />
+		<string id="FLT0000203" text="함께할 동료 선택" />
+		<string id="FLT0000204" text="투척" />
+		<string id="FLT0000205" text="병사로 복무: 복무 중 마상 대회에서 우승하면 진급 경험치를 {PERCENT}% 더 얻습니다." />
+		<string id="FLT0000206" text="병사로 복무: 훈련 중 기술 경험치를 계산할 때 피해량에 {FACTOR}배가 곱해집니다." />
+		<string id="FLT0000207" text="병사로 복무: 전투에서 양손 무기로 적을 쓰러뜨리면 명성을 {RENOWN} 얻습니다." />
+		<string id="FLT0000208" text="병사로 복무: 체력이 {PERCENT}% 미만일 때 전투에서 근접 공격으로 처치하면 명성을 {RENOWN} 얻습니다." />
+		<string id="FLT0000209" text="병사로 복무: 전투에서 도보 상태로 장병기 찌르기로 적을 밀쳐 내면 명성을 {RENOWN} 얻습니다." />
+		<string id="FLT0000210" text="병사로 복무: 받는 급료가 {PERCENT}% 증가합니다." />
+		<string id="FLT0000211" text="병사로 복무: 전투에서 활로 처치하면 명성을 {RENOWN} 얻습니다." />
+		<string id="FLT0000212" text="병사로 복무: 전투에서 활로 머리를 맞히면 기술 경험치를 두 배로 얻습니다." />
+		<string id="FLT0000213" text="병사로 복무: 전투에서 {DISTANCE}미터 넘는 거리에서 쇠뇌로 명중시키면 기술 경험치를 두 배로 얻습니다." />
+		<string id="FLT0000214" text="병사로 복무: 전투에서 말을 탄 채 쇠뇌로 명중시키면 기술 경험치를 두 배로 얻습니다." />
+		<string id="FLT0000215" text="병사로 복무: 전투에서 투척 무기로 적 영웅을 처치하면 영주의 가문에게서 현상금 {GOLD} 금화를 받습니다." />
+		<string id="FLT0000216" text="병사로 복무: 훈련 중 투척 무기로 처치하면 명성을 {RENOWN} 얻습니다." />
+		<string id="FLT0000217" text="훈련으로 {SKILL}에 집중 포인트 1을 얻었습니다." />
+		<string id="FLT0000218" text="훈련으로 {ATTRIBUTE}에 속성 포인트 1을 얻었습니다." />
+		<string id="FLT0000219" text="예비대로 대기" />
+		<string id="FLT0000220" text="예비대로 대기 중입니다" />
+		<string id="FLT0000222" text="전투에 다시 합류" />
+		<string id="FLT0000223" text="일일 임무로 {SKILL}에 집중 포인트 1을 얻었습니다" />
+		<string id="FLT0000224" text="일일 임무로 {ATTRIBUTE}에 속성 포인트 1을 얻었습니다" />
+		<string id="FLT0000225" text="U 키를 눌러 캐릭터 전환" />
+		<string id="FLT0000226" text="{CHARACTER}(으)로 플레이 중" />
+		<string id="FLT0000227" text="H 키를 눌러 자동 훈련 전환" />
+		<string id="FLT0000228" text="쓰러뜨린 상대: {KILLS}" />
+		<string id="FLT0000229" text="{LORD}(이)가 {HERO}을(를) 영입했습니다" />
+		<string id="FLT0000230" text="{HERO}(은)는 더 이상 {CLAN}에 고용되어 있지 않습니다" />
+		<string id="FLT0000231" text="반대편으로 전향" />
+		<string id="FLT0000232" text="왕국에 속한 영주에게만 복무할 수 있습니다" />
+		<string id="FLT0000233" text="지급품 {ITEMNAME}" />
+		<string id="FLT0000234" text="자네 같은 사람이라면 내 수행원으로 쓸 수 있겠군." />
+		<string id="FLT0000235" text="미안하지만 저는 {LORD} 영주님을 섬기는 것에 만족합니다." />
+		<string id="FLT0000236" text="미안하지만 당신과 나는 도무지 맞지 않소." />
+		<string id="FLT0000237" text="좋소, 하지만 난 싸지 않소. {LORD}와(과)의 현재 입대 계약을 청산할 돈에, 내 몫으로 조금 더 남아야겠소. 모두 합쳐 {GOLD}{COIN}이 필요하오." />
+		<string id="FLT0000238" text="좋소, 하지만 난 싸지 않소. 모두 합쳐 {GOLD}{COIN}이 필요하오." />
+		<string id="FLT0000239" text="선술집에 가서 한잔하자고! 내가 사지!" />
+		<string id="FLT0000240" text="대체 무슨 꿍꿍이요? 내 술에 독을 타거나, 내가 곯아떨어지면 돈주머니를 훔치려는 거요? 수작을 부리는 게 다 보이오. 더 할 말이 없으면 내 눈앞에서 꺼지시오." />
+		<string id="FLT0000241" text="제안은 고맙지만, 더 마셨다간 지휘관께서 내 가죽을 벗기실 거요." />
+		<string id="FLT0000242" text="제대로 된 술을 마셔 본 지가 언제인지! 갑시다!" />
+		<string id="FLT0000243" text="고맙습니다, 대장님. 하지만 더 마시면 제 임무를 다하지 못할 겁니다." />
+		<string id="FLT0000244" text="다친 것 같군요. 상처를 붕대로 감아 드리지요. 어쨌든 제가 진영의 군의관이니까요." />
+		<string id="FLT0000245" text="이 쓸모없는 게으름뱅이야! 그동안 어디 있었- 됐다. 얼른 해치우기나 해!" />
+		<string id="FLT0000246" text="제 {BODY_PART} 좀 봐 주시겠습니까? 너무 아픕니다." />
+		<string id="FLT0000247" text="머리" />
+		<string id="FLT0000248" text="팔" />
+		<string id="FLT0000249" text="목" />
+		<string id="FLT0000250" text="가슴" />
+		<string id="FLT0000251" text="다리" />
+		<string id="FLT0000252" text="발" />
+		<string id="FLT0000253" text="손" />
+		<string id="FLT0000254" text="등" />
+		<string id="FLT0000255" text="약탈에 가담" />
+		<string id="FLT0000256" text="살해, 약탈, 강간 - 이 선택지를 쓰려면 Captivity Events 모드를 받아야 합니다{newline}자비로운 성향을 지닌 부대의 다른 병사들과의 관계가 나빠질 수 있습니다." />
+		<string id="FLT0000257" text="무슨 일이 있어도 우리 집을 지켜야 한다!" />
+		<string id="FLT0000258" text="이미 이 마을을 약탈했습니다." />
+		<string id="FLT0000259" text="이 농민 돼지들을 베어 버리고 값나가는 건 모조리 챙겨라!" />
+		<string id="FLT0000260" text="쓸 만한 전리품이 다 털리기 전에 서둘러야겠군" />
+		<string id="FLT0000261" text="제발 자비를!" />
+		<string id="FLT0000262" text="제발 아이들만은 살려 주세요!" />
+		<string id="FLT0000263" text="뭐든 드릴 테니 제발 죽이지 마세요!" />
+		<string id="FLT0000264" text="살려 줘! 살려 줘!" />
+		<string id="FLT0000265" text="항복하겠소!" />
+		<string id="FLT0000266" text="우리 마을에서 꺼져라, 이 쓰레기들아!" />
+		<string id="FLT0000267" text="병사들과 훈련" />
+		<string id="FLT0000268" text="훈련을 끝내시겠습니까?" />
+		<string id="FLT0000269" text="신병 훈련 임무" />
+		<string id="FLT0000270" text="투기장을 떠나시겠습니까?" />
+		<string id="FLT0000271" text="훈련이 끝나기 전에 떠나면 임무에 실패합니다.{newline}투기장을 떠나시겠습니까?" />
+		<string id="FLT0000272" text="지휘관이 이 도시에 자비를 베풀기로 했습니다" />
+		<string id="FLT0000273" text="살해는 허용되지 않지만, 재물을 챙겨 꽤 많은 금화를 벌 수 있습니다.{newline}약탈에 가담하면 평판과 성향에 영향을 줍니다." />
+		<string id="FLT0000274" text="부대의 다른 사람과 이야기해도 되겠습니까?" />
+		<string id="FLT0000275" text="대신 나를 위해 일해 보는 건 어떤가? 이 {GOLD}{COIN} 주머니면 마음이 움직이려나?" />
+		<string id="FLT0000276" text="이렇게 후한 제안을 어찌 거절하겠소. 거래 성립이오!" />
+		<string id="FLT0000277" text="금화로 내 충성을 살 순 없소!" />
+		<string id="FLT0000278" text="" />
+		<string id="FLT0000279" text="지급품 순종마" />
+		<string id="FLT0000280" text="포로 인계" />
+		<string id="FLT0000281" text="{HERO}, 적을 사로잡느라 수고했네! 이건 분명 보상할 만한 일이지. 무엇을 원하나?" />
+		<string id="FLT0000282" text="금화{COIN}로 부탁드립니다." />
+		<string id="FLT0000283" text="진급이면 좋겠습니다." />
+		<string id="FLT0000284" text="입대 경험치 {AMOUNT} 획득" />
+		<string id="FLT0000285" text="충성" />
+		<string id="FLT0000286" text="이 땅에 전쟁이 휘몰아치던 시절, 당신이 몸담아 싸운 세력:" />
+		<string id="FLT0000287" text="당신은 {LEADER}와(과) {KINGDOM}의 영주들을 섬기며 싸웠습니다" />
+		<string id="FLT0000288" text="경험" />
+		<string id="FLT0000289" text="전투에서 두각을 나타낸 당신이 진급한 계급:" />
+		<string id="FLT0000290" text="기술이 다음과 같이 상승합니다: 한손 무기: {ONEHANDED}, 양손 무기: {TWOHANDED}, 장병기: {POLEARM}, 활: {BOW}, 쇠뇌: {CROSSBOW}, 투척: {THROWING}, 승마: {RIDING}, 운동: {ATHLETICS}. 또한 선택한 왕국에 즉시 {TIER}등급으로 입대할 수 있습니다" />
+		<string id="FLT0000291" text="[훈련] 대장장이들과 함께 일하고 싶습니다." />
+		<string id="FLT0000292" text="[훈련] 병사들에게 필요한 것이 모두 갖춰지도록 챙기고 싶습니다." />
+		<string id="FLT0000293" text="[훈련] 영주님을 대신해 말씀을 전하고 싶습니다." />
+		<string id="FLT0000294" text="일개 병사가 왜 나를 대신해 말한단 말인가?" />
+		<string id="FLT0000295" text="자네에게 그 일을 맡길 순 없네." />
+		<string id="FLT0000296" text="그래도 좋네. 자네의 말에는 나눌 만한 지혜가 담겨 있군." />
+		<string id="FLT0000297" text="[훈련] 병사들과 거래하고 싶습니다." />
+		<string id="FLT0000298" text="지금 맡은 일을 계속하겠습니다." />
+		<string id="FLT0000299" text="그럼 내 시간을 낭비할 필요 없겠군." />
+		<string id="FLT0000300" text="장인: 대장장이들과 함께 병사들을 무장시키고 장비를 수리합니다.{newline}일일 경험치: 대장기술, 약간의 교역." />
+		<string id="FLT0000301" text="조달꾼: 무엇이든 사 줄 사람과, 병사들에게 필요한 것을 가진 사람을 알고 있습니다.{newline}일일 경험치: 악행, 약간의 매력." />
+		<string id="FLT0000302" text="외교관: 촌장, 상인, 경비대장을 상대로 영주를 대변합니다.{newline}일일 경험치: 약간의 매력, 통솔, 관리, 교역, 전술." />
+		<string id="FLT0000303" text="종군 상인: 짐 나르는 동물 몇 마리로 병사들의 남는 물건을 사들이고 부족한 물건을 팝니다.{newline}일일 경험치: 교역, 약간의 관리." />
+		<string id="FLT0000304" text="" />
+		<string id="FLT0000305" text="근처에 도적이 없습니다." />
+		<string id="FLT0000306" text="근처에 습격할 마을 주민이 없습니다." />
+		<string id="FLT0000307" text="근처에 습격할 대상단이 없습니다." />
+		<string id="FLT0000308" text="120파운드 훈련용 활" />
+		<string id="FLT0000309" text="330파운드 훈련용 쇠뇌" />
+		<string id="FLT0000310" text="20그램 훈련용 화살" />
+		<string id="FLT0000311" text="10그램 훈련용 볼트" />
+		<string id="FLT0000312" text="병사 급료" />
+		<string id="FLT0000314" text="도시 진입 시 일시정지 : " />
+		<string id="FLT0000315" text="몇몇 악당들이 정직한 상인을 마음대로 휘두르게 둘 순 없지." />
+		<string id="FLT0000316" text="그런 폭력은 누구에게도 닥쳐선 안 되오." />
+		<string id="FLT0000317" text="연줄 좋은 상인을 돕는 건 언제나 할 만한 일이지." />
+		<string id="FLT0000318" text="역경 앞에서 내 기개를 시험할 기회라? 놓칠 수 없지." />
+		<string id="FLT0000319" text="서로 돕는 것이 모두를 이롭게 하는 법이오." />
+		<string id="FLT0000320" text="평화를 위한 내 재능은 언제든 나눌 준비가 되어 있소." />
+		<string id="FLT0000321" text="무법자들이라면 내 칼날이 상대할 만하지." />
+		<string id="FLT0000322" text="승산이란 건 먼지가 가라앉은 뒤에나 알 가치가 있는 법." />
+		<string id="FLT0000323" text="싸움통에 이 물건들이 상하지 않았길 바라오." />
+		<string id="FLT0000324" text="이 정도면 내가 감수한 위험의 값으론 충분하군." />
+		<string id="FLT0000325" text="금화가 부족합니다..." />
+		<string id="FLT0000326" text="금화 충분" />
+		<string id="FLT0000327" text="앞장서시오!" />
+		<string id="FLT0000328" text="{LORD}의 기병대 전력이 부족합니다: 전력 {STRENGTH}, 필요 {NEED}." />
+		<string id="FLT0000329" text="이 귀족에게는 합류할 부대가 없습니다." />
+		<string id="FLT0000330" text="이 귀족은 부대를 이끌고 있지 않습니다." />
+		<string id="FLT0000331" text="용병 가문에는 입대할 수 없습니다." />
+		<string id="FLT0000332" text="이 귀족은 왕국에 속해 있지 않습니다." />
+		<string id="FLT0000333" text="이 전투에서는 후퇴할 수 없습니다." />
+		<string id="FLT0000334" text="{ENEMY_KINGDOM}(이)가 {SERVING_KINGDOM}에 전쟁을 선포했습니다." />
+		<string id="FLT0000335" text="{SERVING_KINGDOM}(이)가 {OTHER_KINGDOM}와(과) 강화했습니다." />
+		<string id="FLT0000336" text="무엇이 필요한가?" />
+		<string id="FLT0000337" text="새 무기 (슬롯 1, 가능: {WEAPON_1_COUNT})" />
+		<string id="FLT0000338" text="새 무기 (슬롯 2, 가능: {WEAPON_2_COUNT})" />
+		<string id="FLT0000339" text="새 무기 (슬롯 3, 가능: {WEAPON_3_COUNT})" />
+		<string id="FLT0000340" text="새 무기 (슬롯 4, 가능: {WEAPON_4_COUNT})" />
+		<string id="FLT0000341" text="새 투구 (가능: {HELMET_COUNT})" />
+		<string id="FLT0000342" text="새 망토 (가능: {CAPE_COUNT})" />
+		<string id="FLT0000343" text="새 몸통 갑옷 (가능: {BODY_COUNT})" />
+		<string id="FLT0000344" text="새 장갑 (가능: {GLOVES_COUNT})" />
+		<string id="FLT0000345" text="새 장화 (가능: {BOOTS_COUNT})" />
+		<string id="FLT0000346" text="새 말 (가능: {HORSE_COUNT})" />
+		<string id="FLT0000347" text="새 마구 (가능: {HARNESS_COUNT})" />
+		<string id="FLT0000348" text="아닐세" />
+		<string id="FLT0000349" text="여기 있네!" />
+		<string id="FLT0000350" text="다른 게 필요합니다." />
+		<string id="FLT0000351" text="또 무엇이 필요한가?" />
+		<string id="FLT0000352" text="그게 전부입니다, 감사합니다." />
+		<string id="FLT0000353" text="영주님, 영주님의 깃발은 벽이 아니라 전장에 있어야 합니다. 다시 병사들을 모으십시오. 제가 영주님 휘하에서 진군하겠습니다." />
+		<string id="FLT0000354" text="좋네. 내 다시 깃발을 올리겠네. 자네는 그 아래에서 진군하게 될 걸세.[if:convo_calm_friendly]" />
+		<string id="FLT0000355" text="활" />
+		<string id="FLT0000356" text="쇠뇌" />
+		<string id="FLT0000357" text="그녀" />
+		<string id="FLT0000358" text="그" />
+		<string id="FLT0000359" text="부대 지휘관: {PARTY_LEADER}{newline}{PARTY_TEXT}" />
+		<string id="FLT0000360" text="진영으로 복귀" />
+		<string id="FLT0000361" text="" />
+		<string id="FLT0000362" text="장비 선택" />
+		<string id="FLT0000363" text="캐릭터 전환" />
+		<string id="FLT0000364" text="장비 복사" />
+		<string id="FLT0000365" text="선택" />
+		<string id="FLT0000366" text="미리보기" />
+		<string id="FLT0000367" text="문화: " />
+		<string id="FLT0000368" text="문화 없음" />
+		<string id="FLT0000369" text="이 장비를 지급할 캐릭터 선택" />
+		<string id="FLT0000370" text="{NAME}에게 다음 인물과 같은 장비 지급: " />
+		<string id="FLT0000371" text="{NAME}의 장비" />
+		<string id="FLT0000372" text="무기고에 {ITEM}이(가) 없습니다" />
+		<string id="FLT0000373" text="계속" />
+		<string id="FLT0000374" text="병사로 복무: 복무 중 전투에서 얻는 영주 평판에 {FACTOR}배가 곱해집니다." />
+		<string id="FLT0000375" text="병사로 복무: 전투에서 쇠뇌로 머리를 맞히면 기술 경험치를 두 배로 얻습니다." />
+		<string id="FLT0000376" text="병사로 복무: 전투에서 쇠뇌로 처치하면 명성을 {RENOWN} 얻습니다." />
+		<string id="FLT0000377" text="병사로 복무: 복무 중 전투에서 처치로 얻는 명성이 {PERCENT}% 증가합니다." />
+		<string id="FLT0000378" text="병사로 복무: 복무 중 매일 복무 경험치를 {XP} 추가로 얻습니다." />
+		<string id="FLT0000379" text="병사로 복무: 부사관 임무 중 영주의 병력이 매일 경험치를 {XP} 더 얻습니다." />
+		<string id="FLT0000380" text="병사로 복무: 당신이 복무하는 동안 영주의 병력이 매일 경험치를 {XP} 얻습니다." />
+		<string id="FLT0000381" text="병사로 복무: 당신이 복무하는 동안 {TIER}등급 이하인 영주의 병력이 매일 경험치를 {XP} 얻습니다." />
+		<string id="FLT0000382" text="병사로 복무: 영주의 부대가 군대에 속해 있는 동안, 매일 {PERCENT}% 확률로 그 군대의 무작위 영주와의 관계가 +1 됩니다." />
+		<string id="FLT0000383" text="병사로 복무: 복무 중 당신과 같은 성별인 영주에게서 얻는 평판이 {PERCENT}% 증가합니다." />
+		<string id="FLT0000384" text="병사로 복무: 복무 중 당신과 다른 성별인 영주에게서 얻는 평판이 {PERCENT}% 증가합니다." />
+		<string id="FLT0000385" text="병사로 복무: 사로잡은 적 영웅을 영주에게 넘길 때 받는 금화가 {PERCENT}% 증가합니다." />
+		<string id="FLT0000386" text="병사로 복무: 기병 출격에서 마을 주민이나 대상단을 격파하면 그들이 지닌 재화 가치의 {PERCENT}%를 얻습니다." />
+		<string id="FLT0000387" text="또 신참이군. 맞는 걸 가져가고 잃어버리지 마. 뭐가 필요하지?" />
+		<string id="FLT0000388" text="아직 멀쩡하군. 장비를 꽤 쓴 모양이야. 뭐가 필요하지?" />
+		<string id="FLT0000389" text="고참에겐 고참의 장비를. 뭘 줄까?" />
+		<string id="FLT0000390" text="지휘관님. 좋은 물건은 지휘관님과 수행원들 몫으로 따로 챙겨 두었습니다. 무엇으로 하시겠습니까?" />
+		<string id="FLT0000391" text="당신께는 영주님의 금고로 살 수 있는 최고의 물건을. 말씀만 하십시오." />
+		<string id="FLT0000392" text="자네는 대열을 지켰고 아직 도망치지도 않았지. 대부분의 신병은 그것도 못 하네. 자넨 더 이상 풋내기 징집병이 아닐세. 대장장이를 찾아가 더 나은 장비를 받게." />
+		<string id="FLT0000393" text="자네는 이 깃발을 위해 여러 번 피를 흘렸네. 오늘부로 자네는 내 노련한 병사 중 하나일세. 대장장이들이 제대로 무장시켜 줄 걸세." />
+		<string id="FLT0000394" text="대열이 흔들릴 때면 젊은 병사들이 자네를 바라보더군. 자네를 이 부대의 고참병으로 삼겠네. 대장장이를 찾아가게. 자네의 장비도 자네 위상에 걸맞아야지." />
+		<string id="FLT0000395" text="이 부대에서 자네보다 더 믿는 자는 없네. 자네는 내 곁에서 내 용사로 서게 될 걸세. 대장장이에게서 최고의 장비를 받게. 자네는 그럴 자격을 몇 번이고 얻었네." />
+		<string id="FLT0000396" text="실망시켜 드리지 않겠습니다." />
+		<string id="FLT0000397" text="원정은 어떻게 되어 갑니까, 영주님?" />
+		<string id="FLT0000398" text="저를 어떻게 보십니까, 영주님?" />
+		<string id="FLT0000399" text="제게 내리실 명령이 있습니까, 영주님?" />
+		<string id="FLT0000400" text="병사. 용건만 말하게." />
+		<string id="FLT0000401" text="{HERO}. 무슨 일인가?" />
+		<string id="FLT0000402" text="아, {HERO}. 같이 걷세." />
+		<string id="FLT0000403" text="우리는 {ENEMIES}와(과) 전쟁 중이네. 칼날을 날카롭게 유지하게." />
+		<string id="FLT0000404" text="우리는 {ARMY_LEADER}의 군대와 함께 진군하네. 깃발 가까이 있게." />
+		<string id="FLT0000405" text="성벽은 무너질 걸세. 시간과 피의 문제일 뿐이지." />
+		<string id="FLT0000406" text="지금은 조용하네. 이 틈에 훈련하게." />
+		<string id="FLT0000407" text="자네는 맡은 일을 하고 있지. 아직은 그 이상은 아니네." />
+		<string id="FLT0000408" text="자네는 잘 복무했네. 나도 알고 있지." />
+		<string id="FLT0000409" text="자네는 내 최고의 병사 중 하나일세, {HERO}. 내가 그걸 잊었다고 생각하지 말게." />
+		<string id="FLT0000410" text="신병들을 훈련시키게. 다음 싸움 전까지 준비시켜 두고 싶네." />
+		<string id="FLT0000411" text="변소가 저절로 파이진 않을 테고, 방책엔 말뚝이 필요하네. 어서 시작하게." />
+		<string id="FLT0000412" text="오늘 밤엔 길을 잘 지켜보게. 일어나 보니 진영에 적 기병이 들이닥쳐 있는 꼴은 보고 싶지 않네." />
+		<string id="FLT0000413" text="병사들은 배가 불러야 싸우는 법. 오늘 밤엔 따뜻한 걸 먹이도록 하게." />
+		<string id="FLT0000415" text="막사에 부상자들이 있네. 열병이 덮치기 전에 돌봐 주게." />
+		<string id="FLT0000416" text="공성 장비와 수레를 점검하게. 언제든 움직일 수 있게 준비해 두고 싶네." />
+		<string id="FLT0000417" text="보급품과 급료 상자를 세어 두게. 병사들이 돈을 달라 할 때 뜻밖의 일은 없었으면 하네." />
+		<string id="FLT0000418" text="기병들을 이끌고 앞서 나가 적이 우릴 찾기 전에 적을 찾아내게." />
+		<string id="FLT0000419" text="오늘 밤 막사로 오게. 다음 수에 대한 자네 생각을 듣고 싶네." />
+		<string id="FLT0000420" text="진영의 창 절반에 금이 갔네. 대장장이들을 일하게 하게." />
+		<string id="FLT0000421" text="부족한 걸 구해 오게. 어디서 났는지는 말하지 말고." />
+		<string id="FLT0000422" text="만나 봐야 할 촌장들이 있네. 누구의 깃발이 그들을 지켜 주는지 상기시켜 주게." />
+		<string id="FLT0000423" text="물건값은 공정하게 받게. 내 진영에서 내 병사들이 바가지를 쓰는 꼴은 못 보네." />
+		<string id="FLT0000424" text="쓸모 있는 일을 찾아서 하게. 아니면 내가 찾아 주지." />
+		<string id="FLT0000425" text="생각해 보겠습니다, 영주님." />
+		<string id="FLT0000426" text="너무 오래 끌지 말게. 며칠 뒤에 다시 묻겠네." />
+		<string id="FLT0000427" text="{SAS_SETTLEMENT} 방문" />
+		<string id="FLT0000428" text="{TIER}등급 이상의 병사만 진영을 떠날 수 있습니다." />
+		<string id="FLT0000429" text="정찰대장" />
+		<string id="FLT0000430" text="병참장교" />
+		<string id="FLT0000431" text="군의관" />
+		<string id="FLT0000432" text="공병" />
+		<string id="FLT0000433" text="일등항해사" />
+		<string id="FLT0000434" text="항해사" />
+		<string id="FLT0000435" text="{HOLDER}(이)가 이미 부대의 {ROLE} 역할을 맡고 있습니다." />
+		<string id="FLT0000436" text="{LORD}(이)가 당신보다 더 나은 {ROLE}입니다 ({SKILL} {LORD_SKILL} 대 당신의 {PLAYER_SKILL})." />
+		<string id="FLT0000437" text="이 부대에는 {ROLE}이(가) 필요 없습니다." />
+		<string id="FLT0000438" text="{REASON} 다시 잡역으로 돌아갑니다." />
+		<string id="FLT0000439" text="일등항해사: 선원들의 기강을 잡고 선체를 수리합니다.{newline}경험치: 갑판장, 선박 피해와 수리에서 얻음." />
+		<string id="FLT0000440" text="항해사: 항로를 정하고 바람을 읽습니다.{newline}경험치: 선장, 항해 중에 얻음." />
+		<string id="FLT0000441" text="출항 전에 삭구와 선체를 점검하게. 바다에서 물이 새는 일은 없어야 하네." />
+		<string id="FLT0000442" text="항로를 짜 주게. 날씨가 바뀌기 전에 뭍에 닿고 싶네." />
+		<string id="FLT0000443" text="[직책] 배와 선원들을 관리하고 싶습니다." />
+		<string id="FLT0000444" text="[직책] 바다에서 항로를 정하고 싶습니다." />
+		<string id="FLT0000445" text="실제 효과: 영주의 부대가 당신의 정찰 기술과 정찰대장 특성으로 이동하고, 적을 발견하고, 흔적을 읽습니다." />
+		<string id="FLT0000446" text="실제 효과: 영주의 부대가 식량 소비, 병력 급료, 전투 사기에 당신의 관리 기술과 병참장교 특성을 사용합니다." />
+		<string id="FLT0000447" text="실제 효과: 영주의 부대가 당신의 의술 기술과 군의관 특성을 사용해, 더 많은 병력이 전사 대신 부상으로 그칩니다." />
+		<string id="FLT0000448" text="실제 효과: 영주의 부대가 공성 병기 제작과 공성전에 당신의 공학 기술과 공병 특성을 사용합니다." />
+		<string id="FLT0000449" text="실제 효과: 영주의 배가 당신의 갑판장 기술과 일등항해사 특성을 사용합니다. 선박 피해와 수리에서 갑판장 경험치를 얻습니다." />
+		<string id="FLT0000450" text="실제 효과: 영주의 부대가 바다에서 당신의 선장 기술과 항해사 특성을 사용합니다. 항해 중 선장 경험치를 얻습니다." />
+		<string id="FLT0000451" text="실제 효과: 영주의 병력이 당신의 훈련으로 매일 경험치를 얻습니다. 당신은 매일 통솔 경험치를 얻습니다." />
+		<string id="FLT0000452" text="훈련 전용, 부대에는 효과 없음: 매일 {SKILL} 경험치." />
+		<string id="FLT0000453" text="당신의 {SKILL}: {PLAYER_SKILL}. {LORD}: {LORD_SKILL}." />
+		<string id="FLT0000454" text="{TIER}등급 필요." />
+		<string id="FLT0000455" text="{SKILL} {VALUE} 필요." />
+		<string id="FLT0000456" text="영주와의 관계 {VALUE} 필요." />
+		<string id="FLT0000457" text="영주와의 관계나 매력이 더 필요합니다." />
+		<string id="FLT0000458" text="입대 병사 급료" />
+		<string id="FLT0000459" text="{LORD}의 가문이 당신의 급료를 지급할 수 없습니다." />
+		<string id="FLT0000460" text="{PAYER}(이)가 당신에게 줘야 할 {AMOUNT} 데나르를 지급할 수 없습니다." />
+		<string id="FLT0000461" text="복무 일수" />
+		<string id="FLT0000462" text="이번 처치로 +{GOLD} 데나르. 처치: {KILLS}, 승리 후 받을 금액: {TOTAL} 데나르." />
+		<string id="FLT0000463" text="전투에서 패배했습니다. 당신이 쓰러뜨린 적 {KILLS}명에 대한 보수를 줄 사람은 아무도 없습니다." />
+		<string id="FLT0000464" text="{HERO}, 자네가 적진을 베어 가르는 걸 봤네. 자네 손에 {KILLS}명이 쓰러졌지. 자네를 내 깃발 아래 둔 것이 자랑스럽네. 이 {GOLD}{COIN}을 받게. 한 푼 한 푼 자네가 번 것일세." />
+		<string id="FLT0000465" text="{HERO}! 오늘 자네 손에 적 {KILLS}명이 쓰러졌다. {LORD} 영주님께서 직접 보시고 자네를 자랑스러워하셔. 자네 몫으로 {GOLD}{COIN}을 전하라고 날 보내셨지. 한 푼 한 푼 자네가 번 거다." />
+		<string id="FLT0000466" text="저는 제 의무를 다했을 뿐입니다." />
+		<string id="FLT0000467" text="오늘 밤 첫 잔은 내가 사지." />
+		<string id="FLT0000468" text="이번 대련으로 +{GOLD} 데나르. 승리한 대련: {KILLS}, 훈련 종료 시 지급: {TOTAL} 데나르." />
+		<string id="FLT0000469" text="병사들은 오늘 이미 훈련했습니다. 내일 다시 오십시오." />
+		<string id="FLT0000470" text="부상이 너무 심해 훈련할 수 없습니다." />
+		<string id="FLT0000471" text="{LORD}(이)가 이번 전투의 보수로 {GOLD} 데나르를 더해 줍니다." />
+		<string id="FLT0000472" text="졸병" />
+		<string id="FLT0000473" text="병사" />
+		<string id="FLT0000474" text="오장" />
+		<string id="FLT0000475" text="부사관" />
+		<string id="FLT0000476" text="고참병" />
+		<string id="FLT0000477" text="대장" />
+		<string id="FLT0000478" text="용사" />
+		<string id="FLT0000479" text="계급" />
+		<string id="FLT0000480" text="{ICON}[{TIER}등급] {RANK}" />
+		<string id="FLT0000481" text="" />
+		<string id="FLT0000482" text="현재 계급에서 허용됨" />
+		<string id="FLT0000483" text="이후 계급에서 해금" />
+		<string id="FLT0000484" text="{RANK}: {TEXT}" />
+		<string id="FLT0000485" text="급료와 장비: 계급마다 오르는 일일 급료, 그리고 당신 등급까지의 병종이 쓰는 무기장인의 장비." />
+		<string id="FLT0000486" text="정착지 방문: 진영을 떠나 영주의 도시, 성 또는 마을을 방문할 수 있습니다." />
+		<string id="FLT0000487" text="동료: 영주의 부대에 동료를 최대 {COUNT}명까지 둘 수 있으며, 급료는 당신의 주머니에서 나갑니다." />
+		<string id="FLT0000488" text="부사관 임무: 영주의 병력을 훈련시킵니다(병력은 매일 경험치, 당신은 통솔 경험치). 통솔 기술과 영주의 신뢰가 필요합니다." />
+		<string id="FLT0000489" text="전략가 임무: 매일 전술 경험치. 전술 기술과 영주의 신뢰가 필요합니다." />
+		<string id="FLT0000490" text="장교: 대형을 지휘하고 전투 전에 대형을 선택하며, 배의 키를 잡고, 도시와 마을에서 병력을 모집하고, 외교관 임무를 요청하고, 가문의 동료 수 한도를 모두 채울 수 있습니다." />
+		<string id="FLT0000491" text="용사: 모든 병종과 영주 휘하 귀족들이 쓰는 무기장인의 장비." />
+		<string id="FLT0000492" text="" />
+		<string id="FLT0000493" text="영주님 막사에서 명이 내려왔다. 자네는 대열을 지켰고 도망치지 않았지. 대부분의 신병은 그것도 못 해. 오늘부로 자넨 더 이상 풋내기 징집병이 아니다. 대장장이를 찾아가. 넝마보단 나은 걸 받을 자격이 있으니." />
+		<string id="FLT0000494" text="이것 좀 보게. 병사들도 자넬 칭찬하고, 나도 그래. 명이 내려왔다. 자네는 한 계급 올라간다. 무기장인과 갑옷장인에게 가서 새 장비를 받아. 그리고 우쭐대진 말고." />
+		<string id="FLT0000495" text="자네가 방패 하나 똑바로 못 들던 때가 기억나는군. 이제 자넨 이 깃발을 위해 여러 번 피를 흘렸고, 오늘부로 노련한 병사들과 어깨를 나란히 한다. 대장장이들이 제대로 무장시켜 줄 거다. 날 실망시키지 마." />
+		<string id="FLT0000496" text="대열이 흔들릴 때면 젊은 놈들이 벌써 자넬 바라보더군. 나도 봤고, 영주님도 보셨지. 자넨 이제 이 부대의 고참병이다. 대장장이에게 가. 자네 장비도 위상에 걸맞아야지. 언젠가 자네가 내 윗자리에 오를지도 모르겠군." />
+		<string id="FLT0000497" text="감사합니다. 실망시켜 드리지 않겠습니다." />
+		<string id="FLT0000498" text="이런 소식은 보통 더 높은 계급의 병사가 전하지만, 지금 내 부대엔 자네보다 높은 자가 없네. 그래서 예외로 내가 직접 말해 주는 걸세." />
+		<string id="FLT0000499" text="잘 듣게, 이건 어떤 칼날보다도 중요하니. 장교는 깃발을 따르기만 하는 게 아니라, 그 깃발 아래서 이끄는 자일세. 전투에서 자네는 자네만의 대형을 지휘하고 싸움 전에 위치를 정하게 될 것이며, 바다에선 배의 키를 잡을 수도 있네. 이제 자네 휘하 병사들의 목숨이 자네 손에 달렸네. 그 목숨을 헐값에 쓰지 말게." />
+		<string id="FLT0000500" text="또한 도시와 마을에서 병력을 모집하고, 내게 외교관 임무를 요청하고, 동료와 친족으로 수행원을 가득 채울 수도 있네. 그들의 급료는 자네 주머니에서 나가네." />
+		<string id="FLT0000501" text="그리고 하나 더. 자넨 진영을 떠날 권리를 얻었다. 영주님 부대가 도시나 성, 마을에 멈추면 혼자 들어가 봐도 된다. 다만 행군 전엔 돌아와." />
+		<string id="FLT0000502" text="자네는 진영을 떠나도 될 만큼 내 신뢰도 얻었네. 우리가 도시나 성, 마을에 멈추면 혼자 둘러봐도 좋네. 행군 전엔 돌아오게." />
+		<string id="FLT0000503" text="영주님께서 자네가 믿는 칼잡이를 하나 대열에 데려와도 된다고 하셨다. 동료 말이야. 급료는 영주님이 아니라 자네 주머니에서 나간다." />
+		<string id="FLT0000504" text="믿을 만한 칼잡이가 있다면 자네 동료를 내 대열에 데려와도 좋네. 급료는 자네 주머니에서 나가네." />
+		<string id="FLT0000505" text="그리고 동료를 하나 더 곁에 둬도 된다. 전처럼 자네 돈으로." />
+		<string id="FLT0000506" text="동료를 하나 더 곁에 둬도 좋네. 전처럼 급료는 자네 주머니에서 나가네." />
+		<string id="FLT0000507" text="이제 영주님께 부사관 임무를 청할 수 있다. 신병 훈련 말이야. 단호한 목소리와 영주님의 신뢰가 필요하겠지만, 신병들에겐 자네 같은 사람이 필요해." />
+		<string id="FLT0000508" text="이제 내게 부사관 임무를 청해 신병들을 훈련시켜도 좋네. 그들을 이끌 수 있음을 보여 주면 그 일을 맡기겠네." />
+		<string id="FLT0000509" text="전술 감각만 충분하다면, 영주님께서 이제 자넬 전략가로 작전 탁자 곁에 두고 싶어 하실지도 모른다." />
+		<string id="FLT0000510" text="전술에 재능이 있다면, 이제 내 전략가로 복무하겠다고 청해도 좋네." />
+		<string id="FLT0000511" text="입이 하나 더 늘었군. 자네는 맨 뒤에서 행군하고, 변소를 파고, 시키는 대로 하게. 오래 살아남으면 뭔가 배우게 될지도 모르지." />
+		<string id="FLT0000512" text="자네 얘기는 들었네. 대열을 지킬 줄 아는 병사는 밥값을 하는 법이지. 자네를 쓸 수 있겠군." />
+		<string id="FLT0000513" text="자네 같은 위상의 사람이 내 병사로? 거절하면 바보겠지. 내 병사들이 자네에게서 많은 걸 배울 수 있을 걸세." />
+		<string id="FLT0000514" text="화살이 날아들 때 버티기만 하면 내 깃발 아래서 잘 해낼 걸세." />
+		<string id="FLT0000515" text="난 영웅은 필요 없네. 급료를 받을 때까지 살아남는 병사가 필요할 뿐이지." />
+		<string id="FLT0000516" text="난 내 사람들을 챙기네. 잘 섬기면 굶을 일은 없을 걸세." />
+		<string id="FLT0000517" text="자네에게 주는 데나르 한 닢은 칼에 쓰지 못한 한 닢일세. 값을 하게." />
+		<string id="FLT0000518" text="절대 나를 버리고 탈영하지 않겠다고 맹세하게. 그럼 자네 말을 믿겠네." />
+		<string id="FLT0000519" text="자네가 전에 무슨 짓을 했든 상관없네. 내 것만 훔치지 말게." />
+		<string id="FLT0000520" text="우린 부상자를 버리고 가지 않네. 그걸 기억하면 전우들도 자네를 기억할 걸세." />
+		<string id="FLT0000521" text="탈영병은 교수형이네. 그것만 기억하면 우린 잘 지낼 걸세." />
+		<string id="FLT0000522" text="난 장부를 꼼꼼히 쓰네. 합의한 만큼만 정확히 받게 될 걸세. 한 푼도 더는 없네." />
+		<string id="FLT0000523" text="말은 그만하지. 행군은 우릴 기다려 주지 않네." />
+		<string id="FLT0000524" text="자네 계급의 기본 급료는 하루 {WAGE}{COIN}이고, 복무 기간은 {TERM}일일세." />
+		<string id="FLT0000525" text="좋습니다. 복무할 준비가 되었습니다." />
+		<string id="FLT0000526" text="기본 급료라고요? 저는 그보다 값어치가 있습니다." />
+		<string id="FLT0000527" text="그럼 내 전투단에 온 걸 환영하네. 다른 병사들과 대열에 서게." />
+		<string id="FLT0000528" text="하! 신병치고는 대담한 말이군. 좋네, 복무 기간이 끝날 때까지 하루 {RAISE}{COIN}을 더 주지. 그만한 값어치를 하도록 하게." />
+		<string id="FLT0000529" text="좋은 병사는 구하기 어렵지. 복무 기간이 끝날 때까지 하루 {RAISE}{COIN}을 더 주겠네." />
+		<string id="FLT0000530" text="자네 같은 위상의 사람이라면 복무 기간이 끝날 때까지 하루 {RAISE}{COIN}은 더 마련할 수 있네." />
+		<string id="FLT0000531" text="운을 시험하지 말게, 신병. 기본 급료일세. 받든지 말든지 하게." />
+		<string id="FLT0000532" text="안 되네. 기본 급료는 자네 계급의 모든 병사가 받는 금액일세. 받든지 말든지 하게." />
+		<string id="FLT0000533" text="자네를 높이 사지만 내 금고에도 한계가 있네. 기본 급료일세. 받든지 말든지 하게." />
+		<string id="FLT0000534" text="그럼 기본 급료로 하겠습니다." />
+		<string id="FLT0000535" text="그럼 다른 영주를 찾겠습니다." />
+		<string id="FLT0000536" text="급료를 올려 주신다면 다시 복무하겠습니다." />
+		<string id="FLT0000537" text="성공 확률: {CHANCE}%" />
+		<string id="FLT0000538" text="협상된 급료" />
+		<string id="FLT0000539" text="나와 이야기하고 싶었다고, {HERO}?" />
+		<string id="FLT0000540" text="영주님, 복무에서 풀어 주시길 청합니다." />
+		<string id="FLT0000541" text="내 돈을 받은 지 얼마나 됐다고 벌써 떠나겠다는 건가? 자네는 {TERM}일 복무하기로 서명했네. 자리로 돌아가게, 병사." />
+		<string id="FLT0000542" text="자네는 복무 기간이 끝날 때까지 섬기겠다고 맹세했네. 아직 {DAYS}일 남았지. 일찍 나가고 싶다면 그동안 자네 숙식과 훈련에 든 비용을 갚게: {AMOUNT}{COIN}." />
+		<string id="FLT0000543" text="복무 기간이 {DAYS}일이나 남은 장교를 내보내긴 아깝네. 자네는 청할 자격을 얻었으니 꼭 가야 한다면 가게. 하지만 이 일은 잊지 않겠네." />
+		<string id="FLT0000544" text="여기 돈입니다. 풀어 주십시오." />
+		<string id="FLT0000545" text="그럼 복무 기간을 채우겠습니다." />
+		<string id="FLT0000546" text="감사합니다, 영주님. 가 보겠습니다." />
+		<string id="FLT0000547" text="다시 생각해 보니 남겠습니다." />
+		<string id="FLT0000548" text="{AMOUNT}{COIN}이 없습니다." />
+		<string id="FLT0000549" text="복무 기록" />
+		<string id="FLT0000550" text="다음 계급: {RANK}, 경험치 {XP} 남음" />
+		<string id="FLT0000551" text="도달한 최고 계급" />
+		<string id="FLT0000552" text="복무 기간: {DAYS}일 남음" />
+		<string id="FLT0000553" text="복무 기간: 완료" />
+		<string id="FLT0000554" text="평판" />
+		<string id="FLT0000555" text="다른 왕국" />
+		<string id="FLT0000556" text="이 영주에게 다시 입대하면 그에게서 마지막으로 달았던 계급부터 시작하며, 왕국에서의 평판이 충분하면 더 높은 계급에서 시작합니다. 탈영병으로 떠나면 계급이 하나 내려갑니다." />
+		<string id="FLT0000557" text="최고 계급에서 {KINGDOM}에서의 평판이 '{VALUED}', {LORD}에게서의 평판이 '{FAVOURED}'에 이르면 그 왕국의 통치자가 가신 자리를 제안합니다." />
+		<string id="FLT0000558" text="바다에서는 도망칠 곳이 없습니다." />
+		<string id="FLT0000559" text="{LORD}의 진영에서 몰래 빠져나갑니다. 들키지 않고 달아날 확률: {CHANCE}%. 붙잡히든 아니든 {FACTION}은(는) 당신을 탈영병으로 낙인찍습니다." />
+		<string id="FLT0000560" text="진영을 몰래 빠져나가려 합니다. {LORD}의 보초에게 붙잡히면 그 앞에서 책임을 져야 합니다. 그래도 감행하시겠습니까?" />
+		<string id="FLT0000561" text="들키지 않고 진영을 빠져나왔습니다. {FACTION}은(는) 당신을 탈영병으로 기억할 것입니다." />
+		<string id="FLT0000562" text="{HERO}. 자네가 진영에서 채 벗어나기도 전에 내 보초들이 자네를 끌고 왔네. 무슨 할 말이 있나?" />
+		<string id="FLT0000563" text="변명의 여지가 없습니다, 영주님." />
+		<string id="FLT0000564" text="누구나 한 번은 넘어지는 법이지. 채찍을 맞고, 어리석음의 대가를 치르고, 계급을 잃은 뒤에 복무하게. 내가 이 일을 후회하게 만들지 말게." />
+		<string id="FLT0000565" text="나보다 나은 군대들은 탈영병을 목매달지. 쇠사슬에 묶여 썩는 걸로 끝나니 운이 좋은 줄 알게. 이자를 끌고 가라!" />
+		<string id="FLT0000566" text="한 번은 용서했네. 두 번은 없네. 이자를 끌고 가라!" />
+		<string id="FLT0000567" text="채찍을 맞아 체력이 {HP} 줄었습니다." />
+		<string id="FLT0000568" text="벌금 {AMOUNT}{COIN}을 냈습니다." />
+		<string id="FLT0000569" text="{RANK}(으)로 강등되었습니다." />
+		<string id="FLT0000570" text="바다에서는 불가능합니다." />
+		<string id="FLT0000571" text="{BANDITS}을(를) 유인하기 위해 홀로 그들을 향해 말을 몹니다." />
+		<string id="FLT0000572" text="{BANDITS}이(가) 미끼를 물었습니다! 놈들을 뒤에 달고 {LORD}의 부대로 돌아갑니다." />
+		<string id="FLT0000573" text="{BANDITS}이(가) 미끼를 물고 당신을 쫓고 있습니다." />
+		<string id="FLT0000574" text="{BANDITS}을(를) 곧장 {LORD}의 부대로 끌어들였습니다." />
+		<string id="FLT0000575" text="{BANDITS}에게 따라잡혔습니다. 간신히 벗어나 {LORD}의 부대로 돌아왔지만 체력이 {HP} 줄었습니다." />
+		<string id="FLT0000576" text="포기하고 돌아가기" />
+		<string id="FLT0000577" text="포기하고 {LORD}의 부대로 돌아왔습니다." />
+		<string id="FLT0000578" text="{BANDITS}이(가) 추격을 포기했습니다. {LORD}의 부대로 돌아왔습니다." />
+		<string id="FLT0000579" text="{TIER}등급 이상의 병사만 유인조로 출격할 수 있습니다." />
+		<string id="FLT0000580" text="유인 출격: 홀로 나가 근처 도적들을 영주의 군대로 끌어들입니다." />
+		<string id="FLT0000581" text="그리고 빠른 말과 강한 담력이 있다면 이제 유인조로 나갈 수 있다. 근처 도적들 앞에 모습을 드러내고 쫓아오게 하면, 나머진 영주님 병사들이 처리하지." />
+		<string id="FLT0000582" text="이제 유인조로 출격해도 좋네. 근처에 도적이 숨어 있으면 모습을 드러내 우리 쪽으로 쫓아오게 하게. 내 병사들이 끝장낼 걸세." />
+		<string id="FLT0000583" text="{LORD}의 기병 {RIDERS}명과 함께 {TARGET}을(를) 공격하러 출격합니다." />
+		<string id="FLT0000584" text="기병들과 함께 {LORD}의 부대로 돌아갑니다." />
+		<string id="FLT0000585" text="출격 중단" />
+		<string id="FLT0000586" text="출격을 중단했습니다. 기병들이 당신과 함께 {LORD}의 부대로 돌아갑니다." />
+		<string id="FLT0000587" text="{LORD}의 부대가 전투 중입니다. 출격을 중단하고 기병들과 함께 돌아갑니다." />
+		<string id="FLT0000588" text="기병들이 {LORD}의 부대에 다시 합류했습니다." />
+		<string id="FLT0000589" text="{LORD}의 부대가 정착지에 있는 동안에는 불가능합니다." />
+		<string id="FLT0000590" text="{TIER}등급 이상의 병사만 이런 습격에서 기병을 이끌 수 있습니다." />
+		<string id="FLT0000591" text="마을 주민 습격: 영주의 기병을 이끌고 길 위의 적 마을 주민을 공격합니다." />
+		<string id="FLT0000592" text="대상단 습격: 영주의 기병을 이끌고 적 대상단을 공격합니다." />
+		<string id="FLT0000593" text="그리고 영주님께서 이제 자네에게 기병을 맡기신다. 근처 길에 적 마을 주민이 있으면 기병 몇을 이끌고 나가 잡아 와." />
+		<string id="FLT0000594" text="이제 자네에게 내 기병도 맡기겠네. 적 마을 주민이 근처를 지나가면 기병 몇을 데리고 덮치게." />
+		<string id="FLT0000595" text="이제 적 대상단도다. 근처를 지나가면 영주님의 기병을 이끌고 덮칠 수 있다." />
+		<string id="FLT0000596" text="이제 적 대상단이 근처를 지나가면 내 기병을 이끌고 공격해도 좋네." />
+		<string id="FLT0000597" text="더 드릴 말씀이 없습니다, 영주님." />
+		<string id="FLT0000598" text="하! 그건 쉽게 무시할 수 없는 주장이군.[if:convo_calm_friendly]" />
+		<string id="FLT0000599" text="흠. 일리가 있군.[if:convo_thinking]" />
+		<string id="FLT0000600" text="닥치게! 날 바보로 아나?[if:convo_stern]" />
+		<string id="FLT0000601" text="그만! 들을 만큼 들었네.[if:convo_stern]" />
+		<string id="FLT0000602" text="내 인내심을 시험하는군. 흥정은 그만하게![if:convo_stern]" />
+		<string id="FLT0000603" text="아니. {FAIL_LINE}[if:convo_grave]" />
+		<string id="FLT0000604" text="그만! 시장 생선 장수처럼 흥정하는군. 기본 급료일세. 그거라도 아직 주겠다니 다행으로 여기게.[if:convo_stern]" />
+		<string id="FLT0000605" text="세 차례 논쟁합니다. 잘 풀릴수록 인상 폭이 커집니다({MIN}–{MAX}%). 설득 실패: 관계 {FAIL}, 큰 실수: {BLUNDER}." />
+		<string id="FLT0000606" text="내 장교들은 이미 웬만한 기사 아들들보다 많이 받네. 더 뭘 원하나?[if:convo_thinking]" />
+		<string id="FLT0000607" text="내 휘하 고참병들은 저마다 자기 급료의 두 배는 받아야 한다고 우기지. 자네는 뭐가 다른가?[if:convo_thinking]" />
+		<string id="FLT0000608" text="자네는 아직 날 위해 피를 흘린 적이 없네. 진영에 흘러들어 온 다른 농사꾼 소년보다 왜 더 줘야 하나?[if:convo_thinking]" />
+		<string id="FLT0000609" text="말뿐이군. 다 들어 본 소리일세." />
+		<string id="FLT0000610" text="대열이 흔들렸을 때 누가 버텼는지 부사관들에게 물어보십시오. 저는 싸움이 가장 치열한 곳에서 싸웁니다." />
+		<string id="FLT0000611" text="병사들은 제 말을 듣습니다. 제게 후하게 주시면, 그들은 훌륭한 복무가 보상받는다는 걸 알게 될 겁니다." />
+		<string id="FLT0000612" text="최고의 병사를 보상하는 영주에게는 병사가 모자라는 법이 없습니다. 모닥불 가에서 다들 이야기하거든요, 영주님." />
+		<string id="FLT0000613" text="내 금고는 자네 생각보다 얇네. 자네에게 쓰는 한 푼은 병사들 빵값으로 쓸 수 없는 한 푼일세.[if:convo_grave]" />
+		<string id="FLT0000614" text="난 장부를 꼼꼼히 쓰네. 이 인상이 어떻게 제값을 하는지 보여 주게.[if:convo_thinking]" />
+		<string id="FLT0000615" text="전쟁은 사람보다 금을 더 빨리 먹어 치우지. 왜 그 금을 자네에게 더 써야 하나?[if:convo_thinking]" />
+		<string id="FLT0000616" text="그걸로는 내 금고가 채워지지 않네." />
+		<string id="FLT0000617" text="제게 몇 데나르 더 주시는 게 제 자리를 대신할 사람을 훈련시키는 것보다 훨씬 쌉니다." />
+		<string id="FLT0000618" text="제 값어치만큼 주시면 약탈품과 몸값으로 두 배는 갚아 드리겠습니다." />
+		<string id="FLT0000619" text="다른 영주들도 제게 제안을 해 왔습니다, 영주님. 그만한 대우를 해 주신다면 저는 영주님의 깃발 아래 남고 싶습니다." />
+		<string id="FLT0000620" text="자네에게 주는 만큼 자네 계급의 모든 병사에게 줘야 하네. 난 편애하지 않네.[if:convo_thinking]" />
+		<string id="FLT0000621" text="자네 급료를 올려 주면, 내일 아침엔 진영의 절반이 손을 내밀고 내 막사 앞에 서 있을 걸세.[if:convo_thinking]" />
+		<string id="FLT0000622" text="안 되네. 그런 선례를 남길 순 없네." />
+		<string id="FLT0000623" text="그럼 그들도 저처럼 벌게 하십시오. 최고의 병사에게 주는 인상은 나머지를 더 열심히 싸우게 할 겁니다." />
+		<string id="FLT0000624" text="호의가 아니라 제 계급에 대한 급료라고 하십시오. 장부는 깨끗하게 남고, 병사들은 선물이 아니라 규칙을 보게 될 겁니다." />
+		<string id="FLT0000625" text="그럼 우리 둘만의 이야기로 하지요. 자랑하고 다니지 않겠다고 약속드리겠습니다." />
+		<string id="FLT0000626" text="좋네, 자네 뜻은 알겠네. 복무 기간이 끝날 때까지 하루 {RAISE}{COIN}을 더 주지. 그거면 만족하겠나?[if:convo_thinking]" />
+		<string id="FLT0000627" text="좋습니다, 영주님." />
+		<string id="FLT0000628" text="저는 그보다 값어치가 있습니다. 영주님도 아시잖습니까." />
+		<string id="FLT0000629" text="그럼 결정됐네. 새 급료로 내 깃발 아래서 한 번 더 복무하게.[if:convo_calm_friendly]" />
+		<string id="FLT0000630" text="계속 논쟁: 한 차례 더. 좋은 답은 제안을 올리고, 큰 실수는 제안을 잃고 관계 {BLUNDER}의 대가를 치릅니다." />
+		<string id="FLT0000631" text="들어 주십시오, 영주님. 더 나은 작별 방법이 있습니다." />
+		<string id="FLT0000632" text="내 대답은 변함없네. 조건은 말한 그대로일세.[if:convo_grave]" />
+		<string id="FLT0000633" text="그만! 자리로 돌아가게. 그리고 {DAYS}일 동안 이 일로 날 귀찮게 하지 말게.[if:convo_stern]" />
+		<string id="FLT0000634" text="세 차례 논쟁합니다. 이기면 관계 {RELATION} 대신 그의 호의를 얻고 떠납니다. 복무 기간마다 한 번; 큰 실수 시 관계 {BLUNDER}, {DAYS}일 동안 다시 청할 수 없습니다." />
+		<string id="FLT0000635" text="세 차례 논쟁합니다. 이기면 돈을 내지 않고 떠납니다. 복무 기간마다 한 번; 큰 실수 시 관계 {BLUNDER}, {DAYS}일 동안 다시 청할 수 없습니다." />
+		<string id="FLT0000636" text="좋네. 내 축복과 함께 가게. 그리고 자네 휘하에 병사를 거느리게 되면 이 가문을 좋게 기억해 주게.[if:convo_calm_friendly]" />
+		<string id="FLT0000637" text="좋네. 자네는 나를 정직하게 섬겼네. 가게, 돈은 넣어 두고.[if:convo_calm_friendly]" />
+		<string id="FLT0000638" text="원정 도중에 장교가 떠나면 진영 전체가 동요하네. 병사들이 이유를 물을 걸세.[if:convo_thinking]" />
+		<string id="FLT0000639" text="자네는 앞으로 {DAYS}일 더 복무하기로 서명했네. 병사는 약속을 지키는 법일세. 아니면 병사라 할 수 없지.[if:convo_thinking]" />
+		<string id="FLT0000640" text="맹세는 맹세일세." />
+		<string id="FLT0000641" text="저는 복무한 매일 약속을 지켰습니다. 약속을 깨게 해 달라는 게 아니라, 약속에서 풀어 달라고 청하는 겁니다." />
+		<string id="FLT0000642" text="고향에서 소식이 왔습니다, 영주님. 가족이 저를 필요로 합니다. 그렇지 않았다면 청하지 않았을 겁니다." />
+		<string id="FLT0000643" text="제 자리는 해 지기 전에 채워질 겁니다. 그 자리를 이어받을 병사들은 제가 훈련시켰습니다." />
+		<string id="FLT0000644" text="자네를 장교로 만드는 데 몇 년을 들였네. 그건 누가 갚나?[if:convo_grave]" />
+		<string id="FLT0000645" text="자네 숙식과 훈련에 {AMOUNT}{COIN}이 들었네. 자네가 떠나 버리면 그건 누가 갚나?[if:convo_grave]" />
+		<string id="FLT0000646" text="허풍으로는 셈이 치러지지 않네." />
+		<string id="FLT0000647" text="제가 가져온 약탈품과 벌어 드린 몸값을 세어 보십시오. 그 빚은 갚고도 남습니다." />
+		<string id="FLT0000648" text="너그러운 영주는 평화로이 보내 준 모든 이에게 기억됩니다. 사람들은 그런 깃발 아래로 모여들 겁니다." />
+		<string id="FLT0000649" text="영주님을 위해 치른 모든 전투에서 그 빚을 피로 갚았습니다." />
+		<string id="FLT0000650" text="그럼 내가 다시 자네 칼이 필요하면?[if:convo_thinking]" />
+		<string id="FLT0000651" text="약속은 값싼 것이지." />
+		<string id="FLT0000652" text="그럼 전갈을 보내십시오. 가겠습니다. 맹세합니다." />
+		<string id="FLT0000653" text="그때는 제 휘하 병사들을 이끌고 준비된 채로 찾아뵙겠습니다." />
+		<string id="FLT0000654" text="여기서 해안까지 모든 선술집에서 영주님을 좋게 말하겠습니다. 훌륭한 병사들이 영주님의 깃발을 찾아올 겁니다." />
+		<string id="FLT0000655" text="들어 주십시오, 영주님. 간청드립니다." />
+		<string id="FLT0000656" text="말을 잘하는군. 그리고 자네 말을 믿게 되는군. 계급은 잃지만 목숨과 지갑은 지키게. 내가 이 일을 후회하게 만들지 말게.[if:convo_calm_friendly]" />
+		<string id="FLT0000657" text="탈영에 거짓말과 변명까지? 들을 만큼 들었네. 이자를 끌고 가라![if:convo_stern]" />
+		<string id="FLT0000658" text="세 차례 논쟁합니다. 그의 자비 성향과 당신에 대한 평판이 영향을 줍니다. 이기면 채찍, 벌금, 한 계급 강등으로 사면받고, 훌륭하게 논쟁하면 강등만 당합니다. 실패하면 감옥행입니다." />
+		<string id="FLT0000659" text="내 진영에선 탈영병을 가장 가까운 나무에 매단다. 밧줄이 기다려야 할 이유를 하나만 대 보게.[if:convo_stern]" />
+		<string id="FLT0000660" text="내 병사를 벌하는 게 즐겁진 않네. 하지만 자네는 내 깃발 아래서 맹세하고는 밤중에 그걸 깼네. 왜인가?[if:convo_grave]" />
+		<string id="FLT0000661" text="자네는 내 깃발 아래서 맹세하고는 밤중에 그걸 깼네. 왜인가?[if:convo_grave]" />
+		<string id="FLT0000662" text="그걸로 달라지는 건 없네." />
+		<string id="FLT0000663" text="변명의 여지가 없습니다, 영주님. 하룻밤 두려움에 굴복했고, 그게 부끄럽습니다." />
+		<string id="FLT0000664" text="도망친 게 아닙니다, 영주님. 길을 정찰하러 나갔다가 어둠 속에서 길을 잃었습니다." />
+		<string id="FLT0000665" text="제가 영주님 곁에서 어떻게 싸웠는지 병사들에게 물어보십시오. 하룻밤의 실수가 그 모든 걸 지우진 않습니다." />
+		<string id="FLT0000666" text="이걸 그냥 넘기면 다음 초승달이 뜰 때쯤 진영의 절반이 사라질 걸세. 그들에게 뭐라고 말하란 건가?[if:convo_thinking]" />
+		<string id="FLT0000667" text="병사들은 나약함만 보게 될 걸세." />
+		<string id="FLT0000668" text="저를 벌하고 살려 주셨다고 하십시오. 그들은 정의와 자비를 함께 보고 영주님을 더욱 따를 겁니다." />
+		<string id="FLT0000669" text="훈련된 병사가 부족하지 않습니까. 밧줄은 병사 하나를 잃게 하지만, 채찍은 아무것도 잃게 하지 않습니다." />
+		<string id="FLT0000670" text="목 매달린 자는 누구를 위해서도 싸우지 못합니다, 영주님. 제 칼로 빚을 갚게 해 주십시오." />
+		<string id="FLT0000671" text="내가 왜 다시 자네를 믿어야 하나?[if:convo_thinking]" />
+		<string id="FLT0000672" text="신뢰는 구걸하는 게 아니라 얻는 것일세." />
+		<string id="FLT0000673" text="지금 여기, 영주님의 병사들 앞에서 맹세하기 때문입니다. 다시 어긴다면 직접 저를 꺾으십시오." />
+		<string id="FLT0000674" text="다음 전투에서 저를 최전열에 세우십시오. 제가 움찔하면 직접 제 목을 매다셔도 좋습니다." />
+		<string id="FLT0000675" text="이 진영에서 누가 또 도망칠 작정인지 알기 때문입니다. 살려 주시면 그들의 이름을 알려 드리겠습니다." />
+		<string id="FLT0000676" text="{LORD}(은)는 앞으로 {DAYS}일 동안 떠나겠다는 요청을 더 듣지 않을 것입니다." />
+		<string id="FLT0000677" text="신병: {RECRUIT}" />
+		<string id="FLT0000678" text="훈련 진행도: {PROGRESS} / {GOAL}" />
+		<string id="FLT0000679" text="남은 신병: {LEFT}" />
+		<string id="FLT0000680" text="쓰러뜨린 상대: {KILLS}" />
+		<string id="FLT0000681" text="신병들과 대련에서 이겨 훈련을 채우십시오. 신병이 모두 먼저 쓰러지면 임무에 실패합니다." />
+		<string id="FLT0000682" text="훈련 완료. Tab 키를 눌러 영주에게 보고하십시오." />
+		<string id="FLT0000683" text="신병이 모두 쓰러졌습니다. Tab 키를 눌러 투기장을 떠나십시오." />
+		<string id="FLT0000684" text="Tab 키를 눌러 투기장 떠나기 (지금 떠나면 임무 실패)" />
+		<string id="FLT0000685" text="당신의 소지품은 보급대에 맡겨 보관됩니다. 영주가 떠나도록 허락하면 돌려받지만, 다른 방식으로 복무가 끝나면 잃게 됩니다." />
+		<string id="FLT0000686" text="병력 훈련 ({SAS_TRAINING_FEE}{SAS_COIN})" />
+		<string id="FLT0000687" text="훈련하려면 건강한 병력이 최소 {COUNT}명 필요합니다." />
+		<string id="FLT0000688" text="투기장 관리인의 사용료를 낼 수 없습니다." />
+		<string id="FLT0000689" text="투기장 관리인이 {FEE}{COIN}에 경기장과 날을 무디게 한 연습용 무기 한 벌을 빌려줍니다. 당신과 동료들은 가장 미숙한 병사부터 차례로 상대합니다. 쓰러진 병사는 모두 부상을 입습니다." />
+		<string id="FLT0000690" text="적 영주가 당신을 증오합니다" />
+		<string id="FLT0000691" text="현재 영주 및 세력과의 관계가 나빠집니다" />
+		<string id="FLT0000692" text="영주의 가문이 왕국을 떠나 입대가 취소되었습니다" />
+		<string id="FLT0000693" text="자동 훈련 켜짐. H 키를 눌러 직접 조종하십시오." />
+		<string id="FLT0000694" text="Tab 키를 눌러 훈련 종료" />
+		<string id="FLT0000695" text="쓰러뜨린 상대: {KILLS} (직접 쓰러뜨림: {OWN})" />
+		<string id="FLT0000696" text="남은 상대: {LEFT}" />
+		<string id="FLT0000697" text="획득한 금화: {GOLD} 데나르 (훈련 종료 시 지급)" />
+		<string id="FLT0000698" text="복무 경험치: {XP} / {MAX}" />
+		<string id="FLT0000699" text="추가 영주 평판: +{REPUTATION} / +{MAX}" />
+		<string id="FLT0000700" text="{PLAYER}은(는) {RANK} 계급으로 {LORD}의 부대에 입대했다." />
+		<string id="FLT0000701" text="{PLAYER}은(는) {LORD}의 부대에서 {RANK}(으)로 진급했다." />
+		<string id="FLT0000702" text="{PLAYER}은(는) {LORD}의 부대에서 {RANK}(으)로 강등되었다." />
+		<string id="FLT0000703" text="{PLAYER}은(는) {LORD}의 부대에서 새 임무를 맡았다." />
+		<string id="FLT0000704" text="{PLAYER}은(는) 전투 중에 {OLD_LORD}을(를) 버리고 {LORD}의 편으로 넘어갔다." />
+		<string id="FLT0000705" text="{PLAYER}은(는) {DAYS}일의 복무를 마치고 {RANK} 계급으로 {LORD}의 군에서 명예롭게 전역했다." />
+		<string id="FLT0000706" text="{PLAYER}은(는) {DAYS}일 복무 후 {LORD}의 부대에서 탈영했다." />
+		<string id="FLT0000707" text="{PLAYER}은(는) {LORD}의 부대에서 탈영하려다 붙잡혀 투옥되었다." />
+		<string id="FLT0000708" text="{LORD}은(는) 복무 기간이 끝나기 전에 {PLAYER}을(를) 전역시켰다." />
+		<string id="FLT0000709" text="{PLAYER}은(는) {FACTION}의 봉신이 되기 위해 {LORD}의 부대를 떠났다." />
+		<string id="FLT0000710" text="{PLAYER}은(는) {FACTION} 군주의 봉신 제안에 응하기 위해 {LORD}의 부대를 떠났다." />
+		<string id="FLT0000711" text="{LORD}의 죽음으로 {PLAYER}의 복무가 끝났다." />
+		<string id="FLT0000712" text="{LORD}이(가) 포로가 되면서 {PLAYER}의 복무가 끝났다." />
+		<string id="FLT0000713" text="{PLAYER}은(는) 포로가 되었고, {LORD}의 부대에서의 복무가 끝났다." />
+		<string id="FLT0000714" text="{LORD}의 가문이 왕국을 떠나면서 {PLAYER}의 복무가 끝났다." />
+		<string id="FLT0000715" text="{PLAYER}의 {LORD} 부대 복무가 {DAYS}일 만에 끝났다." />
+		<string id="FLT0000716" text="{PLAYER}은(는) {LORD}의 부대가 도적의 매복을 물리치도록 도왔다." />
+		<string id="FLT0000717" text="{PLAYER}은(는) {LORD}의 부대를 노린 도적의 매복에서 싸웠지만 도적이 이겼다." />
+		<string id="FLT0000718" text="{PLAYER}은(는) {LORD}이(가) {SETTLEMENT}에서 밀렵꾼을 몰아내도록 도왔다." />
+		<string id="FLT0000719" text="{SETTLEMENT}의 밀렵꾼들이 {LORD}의 병사들과 {PLAYER}을(를) 물리쳤다." />
+		<string id="FLT0000720" text="{PLAYER}은(는) {LORD}의 부대가 {SETTLEMENT}을(를) 갈취하던 탈영병들을 섬멸하도록 도왔다." />
+		<string id="FLT0000721" text="{SETTLEMENT}을(를) 갈취하던 탈영병들이 {LORD}의 부대와 {PLAYER}을(를) 물리쳤다." />
+		<string id="FLT0000722" text="{PLAYER}은(는) {SETTLEMENT}에서 {HERO}을(를) 위해 {RIVAL}의 패거리와 벌인 골목 싸움에서 이겼다." />
+		<string id="FLT0000723" text="{PLAYER}은(는) {SETTLEMENT}에서 {HERO}을(를) 위해 {RIVAL}의 패거리와 벌인 골목 싸움에서 졌다." />
+		<string id="FLT0000724" text="{PLAYER}은(는) {SETTLEMENT}에서 {RIVAL}의 패거리와 싸워 달라는 {HERO}의 제안을 거절했다." />
+		<string id="FLT0000725" text="{PLAYER}은(는) {SETTLEMENT}에 있는 {HERO}의 가게에서 {RIVAL}의 깡패들을 쫓아냈다." />
+		<string id="FLT0000726" text="{RIVAL}의 깡패들이 {PLAYER}을(를) 때려눕히고 {SETTLEMENT}에 있는 {HERO}의 가게를 털었다." />
+		<string id="FLT0000727" text="{PLAYER}은(는) {SETTLEMENT}에서 {RIVAL}의 깡패들에 맞서 {HERO}을(를) 돕기를 거절했다." />
+		<string id="FLT0000728" text="{PLAYER}은(는) {SETTLEMENT}의 투기장에서 {LORD}의 신병들을 훈련시켰다." />
+		<string id="FLT0000729" text="{PLAYER}은(는) {SETTLEMENT}의 투기장에서 {LORD}의 신병 훈련에 실패했다." />
+		<string id="FLT0000730" text="{PLAYER}은(는) {SETTLEMENT}에서 신병을 훈련하라는 {LORD}의 명령을 거부했다." />
+		<string id="FLT0000731" text="{PLAYER}은(는) 약탈당한 {SETTLEMENT} 마을에서 발견한 고아 {CHILD}을(를) 거두었다." />
+		<string id="FLT0000732" text="{PLAYER}은(는) 약탈당한 {SETTLEMENT} 마을에 고아를 두고 떠났다." />
+		<string id="FLT0000733" text="보급대에 맡겨 둔 소지품을 잃었습니다." />
+		<string id="FLT0000734" text="상대 순서 선택" />
+		<string id="FLT0000735" text="쓰러뜨린 상대가 강할수록 복무 경험치를 더 많이 얻습니다." />
+		<string id="FLT0000736" text="약한 순서대로" />
+		<string id="FLT0000737" text="내 계급부터" />
+		<string id="FLT0000738" text="강한 순서대로" />
+		<string id="FLT0000739" text="사다리" />
+		<string id="FLT0000740" text="무작위" />
+		<string id="FLT0000741" text="신병만" />
+		<string id="FLT0000742" text="가장 낮은 등급부터 한 등급씩 올라갑니다." />
+		<string id="FLT0000743" text="내 계급과 같은 등급의 병사가 먼저 나오고, 그다음 더 높은 등급, 마지막으로 낮은 등급이 강한 순서대로 나옵니다." />
+		<string id="FLT0000744" text="가장 높은 등급부터 한 등급씩 내려갑니다." />
+		<string id="FLT0000745" text="낮은 등급부터 등급마다 한 명씩 나오고, 다시 맨 아래부터 반복합니다." />
+		<string id="FLT0000746" text="모든 등급의 병사가 무작위 순서로 나옵니다." />
+		<string id="FLT0000747" text="{TIER}등급 이하의 병사만 나오며 영웅은 없습니다." />
+		<string id="FLT0000748" text="{TIER}등급 이하의 건강한 병사가 없습니다." />
+		<string id="FLT0000749" text="그 뒤에 부대의 다른 영웅들이 나오고, 영주는 마지막에 나옵니다." />
+		<string id="FLT0000750" text="영주와 부대의 다른 영웅들이 먼저 나옵니다." />
+		<string id="FLT0000751" text="자네는 복무 기간을 명예롭게 마쳤지. 기꺼이 다시 받아들이겠네." />
+		<string id="FLT0000752" text="한 번은 자네를 보내 주었지. 그래, 군대 밖의 삶은 맞지 않던가?" />
+		<string id="FLT0000753" text="자네는 밤중에 내 진영에서 도망쳤지. 한 번 더 기회를 주겠네. 단 한 번이네." />
+		<string id="FLT0000754" text="자네는 밤중에 내 진영에서 도망쳤지. 교수형에 처해야 마땅하지만 창병이 부족하네. 한 발짝이라도 잘못 디디면 차라리 그때 목이 매달렸기를 바라게 될 걸세." />
+		<string id="FLT0000755" text="지난번 자네가 내 휘하를 떠나려 했을 때, 내 병사들이 자네를 쇠사슬에 묶어 끌고 왔지. 내가 이 일을 후회하게 만들지 말게." />
+		<string id="FLT0000756" text="자네는 전투 한가운데서 내 적들에게 넘어갔지. 그 죄로 교수형에 처해야 마땅하네. 한 번만 더 선을 넘으면 그렇게 하겠네." />
+		<string id="FLT0000757" text="내가 포로로 잡혔을 때 내 병사들은 흩어졌고, 자네도 그중 하나였지. 낯익은 얼굴을 보니 반갑군." />
+		<string id="FLT0000758" text="자네가 죽었거나 노예 상인에게 팔려 간 줄 알았네. 살아 있는 걸 보니 반갑군." />
+		<string id="FLT0000759" text="지난번에는 서로 갈 길이 갈렸지. 다시 보니 반갑네." />
+		<string id="FLT0000760" text="오래 떠나 있지는 않았군." />
+		<string id="FLT0000761" text="오랜만이군." />
+		<string id="FLT0000762" text="자네는 예전 계급인 {RANK}을(를) 유지하네." />
+		<string id="FLT0000763" text="예전 계급인 {OLD_RANK}은(는) 사라졌네. {RANK} 계급부터 다시 시작하게." />
+		<string id="FLT0000764" text="내 판단을 거스르고 한 번은 자네를 다시 받아 주었지. 두 번째 기회는 없네. 이자를 끌고 가라!" />
+		<string id="FLT0000765" text="붙잡히면 {LORD}은(는) 당신의 말을 들어 주지 않습니다. 곧장 감옥으로 끌려갑니다." />
+		<string id="FLT0000766" text="{PERK} ({HERO})" />
+		<string id="FLT0000767" text="{PERK} ×{COUNT}" />
+		<string id="FLT0000768" text="{PERK}: 명성 +{AMOUNT}" />
+		<string id="FLT0000769" text="{PERK}: 금화 +{AMOUNT}" />
+		<string id="FLT0000770" text="{PERK}: 입대 경험치 +{AMOUNT}" />
+		<string id="FLT0000771" text="{PERK}: {LORD} 평판 +{AMOUNT}" />
+		<string id="FLT0000772" text="{PERK}: {LORD}와(과)의 관계 +{AMOUNT}" />
+		<string id="FLT0000773" text="{PERK}: {LORD}의 병력 경험치 +{AMOUNT}" />
+		<string id="FLT0000774" text="{PERK}: 추가 기술 경험치 (명중: {COUNT})" />
+		<string id="FLT0000775" text="병사로 복무: 전투에서 도보로 근접 공격을 명중시키거나 처치하면 복무 경험치를 {PERCENT}% 더 얻습니다." />
+		<string id="FLT0000776" text="병사로 복무: 전투에서 초속 {SPEED}미터보다 빠르게 움직이는 적을 쇠뇌로 명중시키면 기술 경험치를 두 배로 얻습니다." />
+		<string id="FLT0000777" text="병사로 복무: 신병 훈련 이벤트에서 아군의 명중과 처치로 얻는 훈련 진행도가 {PERCENT}% 늘어납니다." />
+		<string id="FLT0000778" text="병사로 복무: 전투에서 {DISTANCE}미터 넘는 거리에서 투척 무기로 명중시키면 기술 경험치를 두 배로 얻습니다." />
+		<string id="FLT0000779" text="병사로 복무: 급료 협상, 탈영 탄원, 전역 탄원에서 당신의 논거가 더 쉬워집니다." />
+		<string id="FLT0000780" text="병사로 복무: 부사관 임무 중 {TIER}등급 이상인 영주의 병력이 매일 경험치를 {XP} 더 얻습니다." />
+		<string id="FLT0000781" text="병사로 복무: 마을에서 탈영병이나 밀렵꾼을 물리치면 그곳 유력자 한 명과의 관계가 +{RELATION} 오릅니다." />
+		<string id="FLT0000782" text="병사로 복무: 마을 강도 이벤트와 경쟁 갱단 이벤트의 금화, 경쟁 갱단 이벤트의 교활함 경험치가 {PERCENT}% 늘어납니다." />
+		<string id="FLT0000783" text="{PERK}: {SKILL} 경험치 +{AMOUNT}" />
+		<string id="FLT0000784" text="{PERK}: 훈련 진행도 +{AMOUNT}" />
+		<string id="FLT0000785" text="{PERK}: 당신의 논거가 더 쉬워집니다" />
+		<string id="FLT0000786" text="자네에게 성을 줄 수는 없네. 내 가문이 가진 성이 너무 적고, 내 혈족을 지켜 주는 성벽을 빼앗을 생각은 없네." />
+		<string id="FLT0000787" text="오늘은 자네에게 성을 줄 수 없네. 내 가문이 내줄 수 있는 성은 내 거처이거나, 포위되어 있거나, 이미 약속되었거나, 평의회의 판결을 기다리고 있네." />
+		<string id="FLT0000788" text="복무로 얻은 명성: +{AMOUNT}" />
+		<string id="FLT0000789" text="당신과 동료들의 처치" />
+		<string id="FLT0000791" text="복무 경험치: +{XP}" />
+		<string id="FLT0000792" text="적중과 처치" />
+		<string id="FLT0000795" text="{NAME}에 대한 평판: +{AMOUNT}" />
+		<string id="FLT0000796" text="처치 수당: {KILLS}명 처치에 {GOLD} 데나르, 전투 후 지급" />
+		<string id="FLT0000797" text="처치 수당 몰수: {KILLS}명 처치에 {GOLD} 데나르, 전투 패배" />
+		<string id="FLT0000798" text="처치 수당: {KILLS}명 처치에 {GOLD} 데나르, {LORD}의 편이 이길 때만 지급" />
+		<string id="FLT0000799" text="투척 무기로 처치한 영웅" />
+		<string id="FLT0000800" text="지급자" />
+		<string id="FLT0000801" text="{PERK}: 전리품에서 +{GOLD} 데나르, 전투 후 지급" />
+		<string id="FLT0000802" text="그들이 지닌 재물의 가치" />
+		<string id="FLT0000803" text="당신의 몫" />
+		<string id="FLT0000804" text="전리품은 {LORD}에게 돌아갑니다." />
+		<string id="FLT0000805" text="약탈한 금화, 물자, 포로, 풀려난 병력은 모두 {LORD}의 부대로 갑니다." />
+		<string id="FLT0000806" text="당신의 부하들" />
+		<string id="FLT0000807" text="보급대에서 제 소지품을 돌려받고 싶습니다." />
+		<string id="FLT0000808" text="장교의 특권이지. 수레에 있던 자네 물건은 이게 전부일세." />
+		<string id="FLT0000809" text="장교의 특권이지. 수레에 있던 자네 물건은 이게 전부일세. 군 지급품은 복무가 끝날 때까지 보급대에 남아 있네." />
+		<string id="FLT0000810" text="보급대: 무기 장인에게서 보급대에 맡긴 자신의 소지품을 돌려받습니다." />
+		<string id="FLT0000811" text="무명" />
+		<string id="FLT0000812" text="안면 있음" />
+		<string id="FLT0000813" text="신뢰" />
+		<string id="FLT0000814" text="중용" />
+		<string id="FLT0000815" text="총애" />
+		<string id="FLT0000816" text="{NAME}: {AMOUNT} / {MAX} ({BAND})" />
+		<string id="FLT0000817" text="당신의 처치" />
+		<string id="FLT0000818" text="당신이 쓰러뜨린 적 영주" />
+		<string id="FLT0000819" text="동료와 병력의 처치" />
+		<string id="FLT0000820" text="전투 승리" />
+		<string id="FLT0000821" text="더 강한 적을 상대로" />
+		<string id="FLT0000822" text="공성 돌격 승리" />
+		<string id="FLT0000823" text="당신의 복무 (몫 {PERCENT}%)" />
+		<string id="FLT0000824" text="다음 계급: {RANK}, 경험치 {XP} 남음, {LORD}에게서의 평판 '{BAND}' 필요" />
+		<string id="FLT0000825" text="{HERO}, 자네 손에 적 {KILLS}명이 쓰러졌으니 내 자네에게 {GOLD}{COIN}을 빚졌네. 허나 내 금고가 비어 있어 줄 수가 없네. 이 일은 잊지 않겠네. 자네에게 고마워하고 있으며, 내 마음속에서 자네 이름이 드높다는 것을 약속하지." />
+		<string id="FLT0000826" text="{HERO}! 오늘 자네 손에 적 {KILLS}명이 쓰러졌다. {LORD} 영주님께서 직접 보셨지. 자네 몫은 {GOLD}{COIN}이어야 하지만 영주님의 금고가 비어 있다. 대신 감사의 말씀을 전하라 하셨고, 이 일은 잊지 않으시겠다더군." />
+		<string id="FLT0000827" text="알겠습니다. 어려운 시절이지요." />
+		<string id="FLT0000828" text="자네 병사들은 내 병사들과 합류할 걸세. 장교 계급이 되기 전에는 자네 휘하의 병력을 이끌 수 없네." />
+		<string id="FLT0000829" text="장교 계급이 되기 전에는 자신의 병력을 이끌 수 없습니다: 당신의 병사들은 이제 {LORD}의 부대에서 복무합니다." />
+		<string id="FLT0000830" text="{HERO}의 입대 등급이 {TIER}등급이 되었습니다. {LORD} 밑에서 마지막으로 달았던 계급입니다." />
+		<string id="FLT0000831" text="{HERO}의 입대 등급이 {TIER}등급이 되었습니다. {LORD} 밑에서 마지막으로 달았던 계급보다 한 단계 낮습니다. 그때 어떻게 끝났는지 잊히지 않았습니다." />
+		<string id="FLT0000832" text="세 차례 논쟁합니다. 이기면 그가 새 부대를 꾸리고 당신은 그에게 입대합니다. 지면 그는 {DAYS}일 동안 이 이야기를 다시 듣지 않으며, 큰 실수 시 관계 {BLUNDER}도 따릅니다." />
+		<string id="FLT0000833" text="그는 당신의 지난 복무가 어떻게 끝났는지 잊지 않았습니다." />
+		<string id="FLT0000834" text="그는 신뢰하는 사람에게만 새 부대를 걸 것입니다: 그에게서의 평판 '{BAND}' ({NEEDED}) 필요. 당신의 평판: {AMOUNT}." />
+		<string id="FLT0000835" text="그는 얼마 전에 당신을 거절했습니다. {DAYS}일 후에 다시 청하십시오." />
+		<string id="FLT0000836" text="{CLAN} 가문은 이미 이끌 수 있는 최대 수의 부대를 이끌고 있습니다 ({LIMIT})." />
+		<string id="FLT0000837" text="그는 지금 부대를 이끌 수 없습니다." />
+		<string id="FLT0000838" text="안 되네. 말만 듣고 부대를 꾸리진 않겠네.[if:convo_grave]" />
+		<string id="FLT0000839" text="그만! 자네 분수를 잊었군. 물러가게.[if:convo_stern]" />
+		<string id="FLT0000840" text="감히 내 깃발을 두고 내게 훈계를 하는 겐가?[if:convo_stern]" />
+		<string id="FLT0000841" text="내 지난 원정은 참담하게 끝났고, 날 따른 자들이 그 대가를 치렀네. 내가 왜 다시 이끌어야 하나?" />
+		<string id="FLT0000842" text="말로는 죽은 자를 되살릴 수 없네." />
+		<string id="FLT0000843" text="새 부대에는 돈이 드네. 병사, 말, 식량, 급료까지. 내게 없을지도 모르는 돈이지." />
+		<string id="FLT0000844" text="그럴듯한 말로는 군자금이 채워지지 않네." />
+		<string id="FLT0000845" text="그리고 이번에는 자네가 내 곁을 지키리라고 왜 믿어야 하나?" />
+		<string id="FLT0000846" text="그런 약속은 전에도 들어 봤네." />
+		<string id="FLT0000847" text="성벽 뒤에 숨는 영주는 잊힙니다. 다시 일어서십시오. 병사들이 따를 것입니다." />
+		<string id="FLT0000848" text="영주님께서는 이 왕국을 지키겠다고 맹세하셨습니다. 그 맹세는 한 번의 패배로 끝나지 않았습니다." />
+		<string id="FLT0000849" text="이제 우리는 놈들이 어떻게 싸우는지 압니다. 다음에는 우리가 싸울 땅을 고르면 됩니다." />
+		<string id="FLT0000850" text="전장에 나선 부대는 스스로 비용을 벌어들입니다. 전리품, 몸값, 그리고 통치자의 총애까지요." />
+		<string id="FLT0000851" text="병사들은 급료를 후하게 준 영주를 기억합니다. 그들은 영주님의 깃발 아래로 돌아올 겁니다." />
+		<string id="FLT0000852" text="영주님께서 여기 앉아 계신 동안, 경쟁자들이 영주님의 것이 되어야 할 영지와 영광을 차지하고 있습니다." />
+		<string id="FLT0000853" text="전에도 영주님을 충실히 모셨습니다. 다시 그리하겠습니다." />
+		<string id="FLT0000854" text="대열의 맨 앞에 서고, 전장을 맨 마지막에 떠나겠습니다." />
+		<string id="FLT0000855" text="저는 영주님의 방식도, 병사들도 잘 압니다. 처음부터 다시 시작하실 필요는 없습니다." />
+		<string id="FLT0000856" text="전투에서 도망쳐 {LORD}을(를) 저버립니다. 혼란 속에서는 아무도 막지 않습니다. 장비는 그대로 갖지만 짐은 잃게 되며, {FACTION}은(는) 당신을 탈영병으로 낙인찍을 것입니다." />
+		<string id="FLT0000857" text="전투에서 도망쳐 {LORD}의 휘하를 떠나려 합니다. 아무도 막지 않겠지만, {LORD}와(과) {FACTION}은(는) 당신을 탈영병으로 기억할 것입니다. 그래도 감행하시겠습니까?" />
+		<string id="FLT0000858" text="전투에서 도망쳤습니다. {FACTION}은(는) 당신을 탈영병으로 기억할 것입니다." />
+		<string id="FLT0000859" text="출격 뒤로 성문이 닫혔습니다. 적을 뚫고 나가는 것 외에는 길이 없습니다." />
+		<string id="FLT0000860" text="{SAS_PATRON.NAME} {?SAS_PATRON.GENDER}부인{?}경{\?}이 당신의 검값을 치르고 있소. 당신의 계약을 사들이려면 얼마가 필요하오?" />
+		<string id="FLT0000861" text="토너먼트 경기는 낮에만 열립니다." />
+		<string id="FLT0000862" text="{HERO}의 입대 등급이 {TIER}등급이 되었습니다. {OLD_LORD} 밑에서 복무한 경력 덕분입니다." />
+		<string id="FLT0000863" text="자네의 복무 기간은 멈췄던 곳에서 이어지네. 남은 기간은 {DAYS}일이고, 급료는 하루 {WAGE}{COIN}일세." />
+		<string id="FLT0000864" text="자네의 복무 기간은 우리가 헤어지기 전에 이미 끝났으니, 앞으로의 일은 따로 이야기하세. 그때까지는 하루 {WAGE}{COIN}일세." />
+		<string id="FLT0000865" text="{HERO}의 {LORD} 휘하 복무가 재개되었습니다. 복무 기간은 멈췄던 곳에서 이어지며, 떠나 있던 날은 세지 않습니다." />
+		<string id="FLT0000866" text="도시가 포위된 동안에는 할 수 없습니다." />
+	</strings>
+</base>

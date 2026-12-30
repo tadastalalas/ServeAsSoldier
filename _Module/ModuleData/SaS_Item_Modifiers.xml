@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--No modifier_group: SaS issues these by id. In a vanilla group, crafting (DefaultSmithingModel.GetCraftedWeaponModifier picks by quality from the template's group) named crafted weapons "State Issued".-->
+<ItemModifiers>
+	<ItemModifier id="sas_horse" loot_drop_score="0" production_drop_score="0" name="{=FLT0000233}State Issued {ITEMNAME}" horse_speed="+0" maneuver="+0" charge_damage="+0" price_factor="0.01" quality="common"/>
+  <ItemModifier id="sas_weapon" loot_drop_score="0" production_drop_score="0" name="{=FLT0000233}State Issued {ITEMNAME}" damage="+0" price_factor="0.01" quality="common"/>
+  <ItemModifier id="sas_armor" loot_drop_score="0" production_drop_score="0" name="{=FLT0000233}State Issued {ITEMNAME}" armor="+0" price_factor="0.01" quality="common"/>
+</ItemModifiers>

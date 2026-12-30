@@ -1,0 +1,544 @@
+SaS v1.5.7.10 :
+
+- Added a setting to turn off the Allegiance and Experience screens at the end of character creation: AllegianceAndExperienceScreensEnabled in Settings.xml (default true).
+- This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files" on Nexus.
+- Harmony 2.4.3 or newer is now required.
+- Fixed a crash when the illegal poachers battle starts with Procedural Scenes.
+
+SaS v1.5.7.9 :
+
+- Added: public API v2 for mod makers. Add-on mods built on this mod can now enlist you with a lord, end your service, give service XP, set your rank and hand out a troop's kit or single items as state issue. They can also adjust what this mod decides: who takes you in, your joining rank and kit, the XP you earn, your promotions, the weaponsmith's stock and the start-enlisted screens. Add-ons no longer need to patch this mod's insides, so a mod update breaks them less often. Mod makers: see "For mod authors" on the mod page.
+- Added: the sas.api console command lists every other mod using the public API and what it hooks into, for when another mod seems to change how this one behaves.
+- Added: the sas.siege console command puts your lord into a castle or town besieged by enemy lords, and sas.siege assault has them storm it at once. See ConsoleCommands.txt in the mod folder.
+- Changed: below officer rank you now fight in your own troop formation in your lord's battles, led by its captain (his perks, and Battle Boosts captain boosts, now reach you), instead of standing with the general's guard. If no other troops of your kind are in the battle, you stay with the general.
+- Changed: thanks to player feedback on Nexus, the weaponsmith now follows the base game's one-shield rule: a new shield replaces the one you or your companion already wears. If you want to carry several, set AllowMultipleShields to true in Settings.xml (default false).
+- Changed: with Bannerlord Expanded - Settlement Interactions, "Host party for soldiers" and "Train Clan Members" are hidden in the castle menu while you serve.
+- Fixed: below officer rank the game could quietly make you the captain of a formation in your lord's battles. You now stay a plain soldier until you reach officer rank.
+- Fixed: below officer rank the game named you general in fights your own party starts (cavalry sorties, some random events): you stood alone in the general's spot, and with Battle Boosts you could boost as the general. Your strongest companion, or nobody, is the general there now.
+- Fixed: your lord's battle callouts (his portrait, horn and voice) also came when allied lords outside his army changed their troops' orders, and a fallen lord kept calling orders. Now only the orders of the troops you fight beside (your lord's, or his riders on a cavalry sortie) are called out, and once your lord falls, that formation's captain or the general calls them.
+- Fixed: with Nobles and Wanderers in AI Parties (or another mod that puts wanderers into lords' parties), a wanderer you let go after a battle while not enlisted lost his lord and could vanish from the map for good. He now stays with his lord's clan and turns up in a town again after some days, as in the base game.
+- Fixed: when your lord was inside a besieged town or castle and the enemy stormed it, the assault became a battle in the open field, and the besiegers did not take the place even if they won. You now defend the walls at his side.
+- Fixed: a lord without an army left the besieged town or castle in the middle of that battle. He now stays inside.
+- Fixed: gang, robber and recruit-training events could start in a besieged town. They now wait until the siege is over, and "Train with the troops" and tournaments are greyed out until then.
+- Fixed: talks with your lord while the party is in a town or castle were shown out in the open. You now meet lords in the keep, in their civilian clothes, and his soldiers or the weaponsmith in the streets. Also with Artem's Nostalgic Conversations.
+- Fixed: visiting the castle your lord is in first put you outside at the gates, sometimes with a bribe to pay. The castle menu now opens at once, and the lord's hall and dungeon need no bribe there.
+
+SaS v1.5.7.8 :
+
+- Added: ConsoleCommands.txt in the mod folder explains every sas.* developer-console command: what it does, how to type it and when it works.
+- Added: when another mod switches off this mod's healing, soldier's wage, sea-raid or settlement-wage rules, the mod's log file (Modules\ServeAsSoldier\logs) now says which rule is off, names that mod and advises the load order, even with "Logging for debugging" off.
+- Changed: "Wait in reserve" in your lord's battle is always available, however few troops his side has. It is no longer greyed out below 100 troops, and you are no longer called back into the fight when his side shrinks.
+- Changed: thanks to player feedback on Nexus, a capture no longer throws away your progress. Coming back to a lord you served, you keep the XP you had earned toward your next rank, not only the rank itself (not after deserting, his jail or defecting: then you still start one rank lower, at its bottom). Set how much you keep with ReturnXpKeptPercent in SaS_Balance.xml.
+- Changed: when your lord is captured, you are captured, or your lord loses his party, your service is only interrupted. Enlist with the same lord again within 30 days and the same term goes on: the days left of it, your pay raise, a leave plea already used, probation and pardons stay as they were. Only days on which you are free and he leads a party count, so waiting for a captive lord costs you nothing. The days away are not paid, give no XP and do not count as service. Set the days with ResumeServiceDays in SaS_Balance.xml.
+- Changed: in those cases, and when your lord dies or his clan leaves the kingdom, another lord of the same kingdom takes you in within 30 days of your freedom at one rank below the one you held (an officer rank only if he trusts you). If you lose no rank, the XP toward your next rank comes along too. Set the ranks lost with TransferRankLoss in SaS_Balance.xml.
+- Fixed a crash when entering the tavern (or another place in town) right after "Train with the troops", a tournament or the recruit training while the camp was paused.
+- Fixed no service XP, kill reputation or kill pay in your next fight after "Train with the troops", a tournament, the recruit training or a town alley fight while the camp was paused.
+- Fixed: gear the weaponsmith takes off a companion now goes to your inventory, as yours does, instead of vanishing; on a discharge the companion puts it back on if it is still in the inventory.
+- Fixed a crash while the bandit ambush battle loads with Reinforcement System and Procedural Scenes. Its "Join in progress" no longer treats you as arriving late to your lord's battles; its reinforcements still join as before.
+- Fixed starting the bandit ambush battle alone, far behind your lord's troops. You now deploy among his men, as in his other battles.
+- Fixed smithing stamina never coming back for you and your companions while your lord's party stayed in a town, castle or village. It now recovers every hour there, as in the base game. With Better Smithing Continued it recovers at that mod's "Recovery rate inside towns".
+- Fixed your character growing thinner over a long service, however often your lord's party stopped in towns, castles or villages. Those stays now count as settlement visits, as in the base game.
+- Fixed the Trade perk Content Trades not lowering your own troops' wages (officers keep their troops) while your lord's party waited in a town, castle or village.
+- Fixed, thanks to a player's report: with War Sails, talks while your lord's party is at sea (with your lord, his soldiers or the weaponsmith) were shown on land, and with Artem's Nostalgic Conversations your lord stood under water. They now take place on the deck of his ship, as the base game's own talks at sea do, and your lord stands there as he does on land instead of holding an invisible rope.
+
+SaS v1.5.7.7 :
+
+- Added: officers (tier 6 and up) can take their own belongings back from the baggage train: ask the weaponsmith. Items marked "State Issued" stay with the train until your service ends.
+- Changed: thanks to a suggestion by LL Muse, the original author of Serve as Soldier, the mod's healing, wage and sea-raid rules are now added on top of the game's own rules instead of replacing or rewriting them. War Sails and other mods that change these rules now keep their changes alongside this mod, and game updates are less likely to break these parts.
+- Changed: reputation with your lord and with his kingdom is no longer the same number as your service XP. Each now runs from 0 to 1000 in five steps: Unknown, Known, Trusted, Valued, Favoured (shown in the Service record). Saves from earlier versions convert the old values once.
+- Changed: in your lord's battles your first kill earns no reputation (a soldier is expected to kill), then every second kill does. Killing a troop more than one rank below yours earns none; regulars two or more ranks above you earn a bonus that grows with the gap. Enemy lords you strike down, every tenth kill of your companions and troops, a won battle you fought in (more against a stronger enemy) and a won siege assault count too. The battle results window shows each part. You still get service XP for every kill as before.
+- Changed: the kingdom no longer gets the same reputation as your lord. Below tier 4 it barely knows you; from tier 4 it gets a quarter of what you earn with your lord (half as an officer), plus its own share for enemy lords, sieges, terms served, promotion to officer, tournaments and enemy lords handed over as prisoners.
+- Changed: every 100 reputation you earn with your lord now gives +2 relation with him, instead of a random +1 now and then.
+- Changed: the promotion to officer (tier 6) now also needs your lord to trust you (Trusted reputation). The vassalage offer needs the highest rank, Valued with the kingdom and Favoured with your lord.
+- Changed: enlisting again with a lord you served starts you at the rank you last held with him, or higher if your reputation with the kingdom earns it; after leaving him as a deserter, from his jail or by defecting you start one rank below it. With a new lord your rank comes from your reputation with his kingdom.
+- Changed: your kill pay is now always handed over in person once you have enough kills, even when your lord's clan cannot pay. Then the gold is forgiven, but your lord thanks you with double reputation and +3 relation.
+- Changed: deserting now wipes your reputation with your lord and costs 250 with his kingdom (no longer every lord of the kingdom). Defecting wipes it with the lord you betrayed and drops his kingdom one step.
+- Changed: below officer rank your own troops join your lord's party when you enlist, and he says so. Officers keep their troops. A pardoned deserter demoted below officer rank loses them the same way.
+- Changed: asking a lord to reform his party is now a persuasion talk: a party-less lord you served before (not as a deserter or defector), who trusts you, can be talked into raising a new party in three rounds; you then enlist with him. Lose and he will not hear it for 7 days; a blunder also costs relation. The option is greyed out with the reason when his clan cannot field another party, he cannot lead one, or he does not trust you enough.
+- Changed: the start-enlisted allegiance screen no longer names Calradia, so it fits overhaul maps such as Dell'Arte Della Guerra.
+- Changed: from tier 3 you can also visit the castle your lord stops at, not only towns and villages.
+- Changed: in your lord's battle, raid, siege assault and while waiting in reserve, the base game's "Abandon army" and "Leave Army" are replaced by "Abandon Party". In the chaos of battle no one stops you: you always get away, but it is a desertion with the same penalties as slipping out of camp (kit kept, baggage lost, reputation with your lord gone, the kingdom and its lords remember it, your lord remembers you as a deserter). Greyed out at sea and during a sally-out; hidden once your term is served.
+- Changed: a wanderer who serves another lord (in that lord's party or army, or a companion of his clan waiting in a town) now gets his own line: "Lord X pays for your sword. What would it take to buy out your contract?", so it is clear you are buying him away from that lord. Free wanderers keep the old hire line.
+- Changed: "Participate in tournament" in the camp now follows the game's own tournament rules. At night it stays in the menu greyed out ("Tournament fights are held only in daytime.") and opens by itself at daybreak; while wounded it is greyed out. With Arena Overhaul Redux, its grand tournaments open to you only once they begin, and kingdom tournaments stay for sworn lords of that kingdom, as that mod intends.
+- Fixed the base game's "Abandon army" letting you walk out of your lord's battle or raid while enlisted, with no penalty and without the troop minimum of "Wait in reserve".
+- Fixed the War Sails Boatswain perk Resilience doing nothing for anyone while this mod was loaded. Troops heal faster at sea again, and heroes with the perk recover health after a won battle.
+- Fixed the tavern district's "Recruit mercenaries" and Fourberie's "Recruit minor faction troops" being usable below officer rank while enlisted. Like "Recruit troops" in the town menu, they now need tier 6.
+- Fixed arena training ("Train with the troops", "Train your troops" and the recruit-training event) giving everyone no weapons with Dell'Arte Della Guerra and other overhauls. When a training weapon is missing from the game (another mod stopped it from loading), the next training kit that exists is used, and fighters left without one keep their own weapons. The mod's log names the missing items.
+- Fixed time starting again after "Train with the troops" or "Participate in tournament" in a town while the camp was paused. Leaving the arena now returns to the camp as you left it: paused stays paused, running keeps its speed.
+- Fixed "Ride out as bait for bandits" being usable while your lord's party was inside a town, castle or village. It is now greyed out there, like the cavalry raids.
+- Fixed the camp's "Visit" option for a castle or village staying in the menu after your lord had left it (for example after a visit there).
+- Fixed hiring a companion who leads his own party: his price and the talk named him as his own lord. His clan's leader counts now.
+
+SaS v1.5.7.6 :
+
+- Changed: at the weaponsmith, the characters you pick with Switch Character stay picked for the rest of the talk. Each new visit starts with you again
+- Changed: while enlisted the battle results window no longer shows the game's "You gained X morale" line: your morale is your lord's.
+- Fixed hired wanderers losing their own gear: it was swapped for "State Issued" copies worth almost nothing. They now keep the gear you paid for. Wanderers hired before this fix keep the State Issued gear.
+- Fixed companions losing the gear the weaponsmith replaced when your service ended without handing in the kit (retiring, vassalage, desertion, lord dead or captured). It now goes to your inventory.
+
+SaS v1.5.7.5 :
+
+- Added: the battle results window now lists what you gained while enlisted, won or lost: renown, service XP and the XP still needed for the next rank, reputation with your lord and his kingdom, kill pay (paid or forfeited), the Head Hunter and Know-How gold. Hover a line for the breakdown. In your lord's battles "You earned X% of the loot" now reads "The spoils go to (your lord)".
+- Added: while enlisted you show as one of your lord's soldiers, no longer as a party of your own. In the battle results window and the Tab scoreboard you and your companions are listed in your lord's party (your lord first), the battle menu counts you in his party's row, and the tooltip and troop count of his party (or his army) on the map include you, your companions, troops and prisoners. Battle, raid and siege tooltips on the map no longer list your party apart (your men count with your lord's side). On a cavalry sortie you show among the detachment's riders. These lists are display only.
+- Added: while enlisted your lord feeds you, your companions and your troops. Your party no longer eats its own food and never starves; your lord's daily food use includes your men ("Your men" in his food tooltip). Your party's morale and view distance are now your lord's (the cavalry detachment's view on a sortie).
+- Changed: while enlisted the map bar shows your lord's food, morale, view distance and fleet condition (War Sails), and the speed of the party you travel with (his army's when he is in one; your own on a bait ride). Troops, wages, gold, health and influence stay yours.
+- Changed: the army panel in the bottom-right corner now shows only while your lord is in a real army, the whole time he is in it, and no longer in every battle. You and your men are counted in your lord's row; "Donate troops" and army management are gone.
+- Changed: while enlisted you no longer get the game's own renown and influence for a won battle (it gave a lone soldier far too much). The mod's own renown for kills stays. Two new switches in Settings.xml bring it back: LordBattleRenownEnabled (battles with your lord) and EventBattleRenownEnabled (your own fights in events and cavalry raids).
+- Changed: in battle you now earn service XP, reputation and renown only for the hits and kills of you and your companions. No more service XP for all the losses of the enemy, and no more renown just for being on the winning side.
+- Fixed being left alone in your lord's army after he died in its battle, with only the game's "Leave Army" option. Your service now ends cleanly, outside the army.
+- Fixed weapons you craft often being named "State Issued" (and worth almost nothing). Weapons already crafted that way keep the name.
+
+SaS v1.5.7.4 :
+
+- Fixed the mod's changes possibly not applying at all on some installs.
+- Fixed "About that lordship you offered me..." missing when you talk to the king you serve after turning down his offer.
+- Fixed your service with the king ending as soon as you took up his vassal offer. It now ends only once you say "I am ready"; backing out of the oath keeps you in his service.
+- Fixed start enlisted: the Allegiance screen now opens with the kingdom of your culture picked, the Experience screen with that kingdom's recruit picked.
+- Fixed start enlisted: the kingdom leader and his elite troop on the Allegiance screen now wear their kingdom's colours, not your culture's.
+
+SaS v1.5.7.3 :
+
+- Start enlisted: the Allegiance screen now shows the realm's ruler and his best elite soldier side by side in full gear, and the Experience screen shows you in the gear of the troop you pick.
+- Fixed the start-enlisted screens (Allegiance, Experience): in Story mode they showed nobody and replaced the escape screen and what it gives; in Sandbox they never showed, because the age screen came first. They now come after the game's last character-creation screen in both modes.
+
+SaS v1.5.7.2 :
+
+- Becoming a vassal now uses the game's own oath ceremony: you repeat the oath of the realm's culture with the king, line by line, and get the game's usual vassal rewards (items, troops, influence, better relation with the ruler) once. You can still back out during the oath; the offer stays open ("About that lordship you offered me...").
+- After the oath the king names your reward: one of his clan's castles, or, if his clan cannot spare one, he tells you why and pays you in gold. He closes with the game's own words for a new vassal.
+- Much bigger gold reward for becoming a vassal: 25,000 + 150 per day served + 3% of the king's gold, at least 40,000, with no upper limit (never more than half of the king's gold). New SaS_Balance.xml values VassalRewardBaseGold, VassalRewardGoldPerDay, VassalRewardKingGoldPercent and VassalRewardMinGold replace VassalRewardWageDays.
+- When your lord passes on the king's invitation, you now take your leave with the game's own farewell ("Thank you, sir. It was an honour to serve you.").
+- Fixed "About that lordship you offered me..." making you a vassal without ending your service. It now shows only when you are not enlisted, or when you serve the king himself; then your service ends with the oath.
+
+SaS v1.5.7.1 :
+
+- Perk effects added by SaS are now named in a chat line when they apply, e.g. "Show of Strength: +0.3 renown". Companions' perks show the companion's name. Effects that fire on many hits (Show of Strength, Phalanx, Long Reach, double skill Xp, Young and Respectful, Camaraderie...) are added up and shown once at the end of the battle.
+- New setting "Perk messages" (Settings.xml, ShowPerkMessages, default true) turns these chat lines off.
+- Eight more perks now do something while enlisted, so both perks of a pair have an SaS effect:
+   Corps-a-corps (One Handed): your melee hits and kills on foot give 20% more service Xp (companions with the perk too). Shown as one chat line at the end of the battle.
+   Donkey's Swiftness (Crossbow): crossbow hits on an enemy moving faster than 3 m/s (running, or a rider) give doubled skill Xp.
+   Peasant Leader (Crossbow): in the recruit training event, your side's hits and kills give 30% more training progress.
+   Perfect Technique (Throwing): throwing weapon hits from over 20 m away give doubled skill Xp.
+   Public Speaker (Charm): your arguments in the pay bargain, the desertion plea and the discharge plea are one step easier.
+   Seven Veterans (Steward): on Sergeant duty, your lord's troops of tier 4 and above get 35 more Xp a day.
+   In Best Light (Roguery): beating the deserters or the poachers in a village gives +5 relation with a notable there.
+   Carver (Roguery): the town robber and rival gang events pay 25% more gold, and the rival gang event gives 25% more Roguery Xp.
+- The clan income tooltip now shows the Standard Bearer wage bonus on its own line next to the soldier's wage.
+- Rewrote the explanations in SaS_Balance.xml in plain words: what each number does, which way makes things easier or harder, and examples (e.g. how to get more or fewer focus points in "Train with the troops"). No values changed.
+- Below officer rank you no longer pick the troops for the keep fight after your lord's siege assault. The default troops go in. Officers still choose.
+- You no longer get a share of the plundered gold after your lord's battles. Your share goes to your lord.
+- No more "<your party> has enlisted in / has left <lord>'s army." chat lines while enlisted (seen around naval raids and battles).
+- No more misleading "The army leader called off the raid on the village." screen after a battle at a village your lord keeps raiding. You go straight back to camp.
+- Fixed a crash after a won siege assault in which your lord (the army's leader) died: clicking Done on the battle results crashed in the game's "settlement taken" menu. The menu is now skipped and the service ends as after any lord's death.
+- Fixed the deserters event being cancelled while the deserters were still marching to the village (slow winter marches). They now give up only when they stop getting closer.
+
+SaS v1.5.7.0 :
+
+- Added support for game version 1.5.7 next to 1.4.8 and 1.4.7.
+- The mod now ships one DLL for each supported game version and the game loads the one that fits by itself. Delete the old ServeAsSoldier folder before updating.
+- Added "Logging for debugging" (Settings.xml, LoggingEnabled, default false). The detail lines of the SaS log are written only when it is on. Warnings and errors are always written. Turn it on before reporting a bug.
+
+SaS v1.4.8.2 :
+
+- Fixed a crash when enlisting with a lord in a keep or other scene: the scene now closes before you join his party.
+- Fixed coming back one rank lower: retiring and enlisting again with the same lord started you one rank below the rank you retired at, and leaving right at the start of a rank (e.g. just after a demotion) lost that rank when you came back.
+- Lords now remember you. Enlist again with a lord you served before and he greets you by how your last service with him ended: retired, released, deserted (a merciful lord and a harsh one say it differently), jailed for desertion, went over to the enemy in battle, his capture or yours. He adds a word when you were away only a short or a long time, and tells you whether you keep your old rank.
+   A deserter (escaped or jailed) or a defector is taken back on probation for his first term: caught deserting again, there is no plea, it is straight to the cells (the Abandon Party tooltip says so). He also gets no pay bargain.
+   Retiring opens the pay bargain with that lord once more when you come back, from ReturnBargainMinDays days after retiring.
+
+SaS v1.4.8.1 :
+
+- Fixed a rare crash when troops spawned for a naval battle ("An item with the same key has already been added"). Reported by Ulfkarl.
+- Fixed line breaks showing as a literal "\n" in translated texts (duty descriptions, menu tooltips); all strings now use {newline}. Reported by slimer91.
+- Fixed the player and companions wearing their own clan's colors in battle instead of the lord's. Reported by hehe.hehe5885.
+- Fixed being stuck at sea when the lord died there (e.g. assassinated by another mod): the raft menu now stays open and takes you ashore.
+- Leaving the service no longer empties your inventory or guesses what to put on you. What you keep depends on how the service ends:
+   Discharged by the lord (buy-out, officer's leave, plea): the service kit is handed in, your own gear goes back on, your baggage is returned.
+   Retirement, vassalage: you keep the kit and get your baggage back.
+   Desertion (away or jailed), or the service ends by itself (lord dead, captured, without a party or out of his kingdom; you captured): you keep the kit, the baggage is lost.
+   Companions: on a discharge only the slots holding service items go back to what they held before; in every other case they keep what they wear.
+- Enlisting now issues the kit of a troop of the rank you join at (of several, the one that suits your skills best), not always the recruit's kit. Your own gear goes to your inventory.
+- Fixed tournament prizes won while enlisted being handed out a second time on leaving.
+- The town robber event's goods now go straight to your inventory.
+- Fixed losing your gear and inventory when the enlistment state was lost while your party was still hidden.
+- "Train with the troops" and "Train your troops": after the training type, a second table now picks the order the opponents come in (before: always from your rank's tier up, which made weak skills hard to train at high ranks):
+   Weakest first: the lowest tier first, then tier by tier upward; the party's other heroes follow, the lord comes last.
+   From my rank (enlisted only): the old order - your rank's tier up, then the lower tiers from the strongest down; heroes, then the lord.
+   Strongest first: the lord, the party's other heroes, then the highest tier down.
+   Ladder: one man of each tier from the lowest up, then again from the bottom; heroes, then the lord.
+   Mixed: troops in random order; heroes, then the lord.
+   Green troops only: only troops up to tier ArenaGreenMaxTier (SaS_Balance.xml, 2), no heroes, no lord; greyed out when the party has no such healthy troop.
+- "Train with the troops": the service XP for a beaten opponent now depends on his tier: the old amount x tier / ArenaXpReferenceTier (3). A tier 3 troop pays as before, weaker ones less, stronger ones more; the party's other heroes count as tier ArenaXpHeroTier (6), the lord as ArenaXpLordTier (7). The cap per session (ArenaMaxServiceXp) is unchanged.
+
+SaS v1.4.8.0 :
+
+- Adapted to game version 1.4.8 from 1.3.15.
+   Saves from 1.3.x are not compatible; start a new game.
+- Added translations for 12 languages: Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日本語, 한국어, Polski, Русский, Español (LA), Türkçe.
+   Simplified and Traditional Chinese by Cartoonist57.
+- Renamed the English strings file; when updating, delete the old ModuleData\Languages\SaS_Strings_English.xml from the installed mod folder.
+- The launcher now shows the mod as "Serve as Soldier".
+
+Enlisting :
+- Asking a lord to enlist is now a short talk: he greets you by the rank you would join at, remarks on his strongest trait and offers standard pay for a term.
+- You can bargain for higher pay once per lord and at every re-enlistment.
+   It is a persuasion talk: 3 rounds, answered with Charm, Trade, Leadership, Tactics or Roguery.
+   The sooner the lord is convinced, the bigger the raise (5–8% of the wage, officers 8–12%). Failing costs relation.
+- Enlisting now tells you that your inventory is kept with the baggage train and handed back when you leave.
+- Enlisting cancels any pending mercenary or vassal offer.
+- Fixed the reform-party talk enlisting you before the lord finished speaking.
+
+Ranks and promotions :
+- Ranks now have names: Private, Soldier, Corporal, Sergeant, Veteran, Captain, Champion.
+- New XP thresholds: 1840 / 3750 / 6230 / 9870 / 14780 / 20940 / 27310; vassalage offer at 28400.
+- Daily XP: 40 → 32.
+- A senior soldier of the lord's party now hands out promotions; from officer rank (tier 6) the lord does it himself.
+   Every rank has its own speech, plus a line for each privilege it unlocks.
+- Fixed re-enlisting jumping several ranks; reputation above your service XP is now lost when you leave.
+- Fixed battle XP counting faction and lord reputation twice.
+
+Service term and leaving :
+- Service is now term-based: each term lasts 84 days (one year).
+   At the end the lord offers re-enlistment (bonus of 50 days' pay), retirement, or "Let me think on it" (asked again after 7 days).
+- "Ask commander for leave" is now a conversation.
+   Refused in the first 14 days.
+   Soldiers must buy out the rest of the term; officers may leave at a relation cost.
+   Once per term you can try to talk your way out ("Hear me out, my lord").
+- "Abandon Party" is now a desertion attempt. Hover shows the escape chance (Roguery, Scouting, Riding, night; worse in camp, in an army and at higher rank). Not possible at sea.
+   Escaped: you keep the kit, with the usual desertion penalties.
+   Caught the first time: you plead with the lord. Win: lashes, a fine, kill pay lost and one rank down. Lose: jail.
+   Caught again: jail.
+- Fixed officers being unable to finish asking for leave.
+- Fixed "Let me think on it" briefly bringing back leave and desertion options.
+
+Wages and pay :
+- Wage is now tier × 12 denars a day, paid by the lord's clan. If the clan cannot pay, you get nothing that day.
+   The lord no longer pays your companions' wages.
+   The lord's party pays its troops full wages again (vanilla).
+- Added kill pay: each enemy you knock down in the lord's battle earns gold, more for every further kill and for heroes.
+   Paid only after a win; auto-resolved battles pay nothing.
+   After 10 or more kills a soldier (officers: the lord) brings the pay in person.
+- All SaS rewards now come from a real purse (lord's clan, king, gang leader, shop owner, village notable); nobody pays more than they have.
+   Vassalage gold: 100 days' wages, at most half the king's gold.
+   Random-event rewards: 20 days' wages.
+- Fixed the wage showing 0 after loading a save.
+
+Duties :
+- "Ask for a different assignment" reworked: a senior soldier answers (officers: the lord). Role duties come first, training duties below; hover shows the effect, greyed options show why.
+   Scout, Quartermaster, Surgeon and Engineer need a free seat and more skill than the lord.
+   Sergeant from tier 4, Strategist from tier 5; both need 75 skill and 10 relation.
+   Removed bribing for a duty.
+- Added War Sails duties: First Mate and Navigator.
+- Role duties no longer replace a real role holder (e.g. Wanderers In AI Parties). If someone takes your seat or the lord outskills you, you return to grunt work.
+- Removed the Foraging duty.
+- Rewrote the duty descriptions; they now show the real daily XP.
+
+Camp menu :
+- Status shows rank, XP / next rank, days in service and duty.
+- Added a "Service record" submenu: rank, next rank, term, privileges now and later, reputation.
+- Reordered the options by use and added icons; "Hand over prisoners" is hidden when there is no one to hand over.
+- "Talk to…" the lord now has its own conversation: greeting by rank, campaign news, your standing and your orders.
+   Tavern wanderers of the town are no longer listed.
+- From tier 3 you can visit the town or village the lord is in, with its normal menus; "Return to camp" takes you back.
+   Leave, wait, sailing and fleet options are hidden; recruiting needs officer rank.
+- "Lure bandits into ambush" is now "Ride out as bait for bandits" (tier 3): you ride out on the map to the nearest bandits and lead them back to the lord.
+   Can be called off. The Tactics roll decides injuries; getting caught on the way back hurts more.
+- Cavalry sorties against villagers (tier 4) and caravans (tier 5) are now visible rides on the map with the lord's mounted troops.
+   Options always show, greyed with the reason; the strength check now counts healthy riders properly.
+   Riders keep their wounds and XP; loot and prisoners go to the lord.
+   Fixed sorties often doing nothing, teleporting onto the target, and riders lost on save.
+   Fixed time staying paused, with no way to resume it, on the ride back from a sortie.
+   Only the cavalry detachment shows on the map during a sortie; your party no longer sits on top of it.
+
+Companions :
+- Hiring wanderers while enlisted depends on rank: 1 companion at tier 4, +1 per tier, the clan limit from officer rank.
+- Hire price now depends on the wanderer's gear and his relation with his lord.
+- Companions' gear can be changed in the inventory again; the weaponsmith lists every hero in your party at any rank.
+- Companions' own gear is stored on enlist and given back when you leave.
+- Fixed wanderers offering two hire options with different prices.
+- Fixed hiring a prisoner wanderer ignoring the companion limit.
+
+Weaponsmith :
+- Redesigned the armoury window: larger cards, correct item images, full-body character preview.
+- Select and Copy Equipment no longer close the window; Select is greyed out on items already worn.
+- The weaponsmith greets you by rank, shows how many items of each type are available, and lets you ask for something else after an item.
+- State-issued gear now has common quality and shows its name ("State Issued <item>").
+- Fixed unlimited free items: replaced state-issued items came back at full price. Your own items keep their modifiers.
+- Fixed Copy Equipment duplicating worn items.
+- The "Requires" line now updates when switching character.
+
+Battles :
+- You join the lord's battles inside a temporary army, disbanded after the battle; his nameplate still looks normal.
+- Below officer rank you can no longer deploy formations, lead a formation or take a ship's helm.
+- Fixed battle XP being cut to a third while enlisted.
+- Removed the extra skill XP multipliers on lords and wanderers (now vanilla; tunable in SaS_Balance.xml).
+- Fixed "Wait in reserve" getting stuck, and restarting the siege attack.
+- Fixed starting your own raid after a battle at a village.
+- Fixed unwanted talks after battles: the lord's greeting, "you saved my life", and talks with captured or freed heroes (they now go to the lord).
+- Fixed not being at war with rebels and minor factions fighting your kingdom.
+- War / peace popups caused by enlisting are hidden below officer rank.
+- Fixed crashes: pressing "Attack!" below officer rank, undefended village raids, a leaderless party meeting you after battle.
+
+War Sails :
+- Below officer rank the AI steers your ship.
+- The lord's sea raids work: "Attack!" is available and your companions board your ship.
+- Fixed a crash when the lord fought a naval battle alone.
+- Fixed the raft menu after the lord's naval battles and after loading a save made mid-battle.
+- Leaving the service at sea now puts you on a raft.
+
+Training :
+- "Train with the troops" reworked: once a day, needs 25% health, fight until knocked out.
+   XP grows with each opponent; gold for your own kills, paid when you leave.
+   Your heroes leave with at least 25% health.
+- Added "Train your troops" to the town arena when not enlisted: your heroes spar against your own troops for a fee.
+- Fixed: Bow and Crossbow both labelled "Ranged", U key issues, companions left at 0 HP.
+- Fixed crashes after the town arena and with leftover town events.
+
+Random events :
+- Enabled the "train the recruits" event (5% per town entry), with an on-screen panel instead of chat lines.
+- Re-enabled the Abandoned Orphan event (10% per raid by the lord).
+- No events for 24 hours after a won siege.
+- Being knocked out in an event fight ends it at 25% health.
+- Deserters now give up after 48 hours.
+- Town robbery: replies give trait XP; refusing costs the shop owner power and the town prosperity; the reward is shown correctly and no longer paid twice.
+- Bandit ambush: you now fight in your formation; fixed "No hideout reachable"; the alarm soldier looks angry.
+- Skill gains now show in the battle results after the alley fights.
+- Removed debug messages.
+- Fixed several event crashes (missing hideout, troop, notable or gang troops; alley fight end; Procedural Scenes).
+
+Perks :
+- The character screen tooltip now shows the SaS effect.
+- Show of Strength, Phalanx, Renowned Archer and Head Hunter now need the matching weapon.
+- Fixed bow and crossbow XP perks and killing blows; Phalanx renown matches its text; Slinging Competitions counts javelins.
+- Added SaS effects to 13 more perks: Camaraderie, Sheriff, Renowned Marksmen, Long Reach, Military Tradition, Drill Sergeant, Combat Tips, Raise the Meek, Parade, Young and Respectful, In Bloom, Ransom Broker, Know-How.
+
+Vassalage :
+- The king now grants a spare castle of his own clan; without one he pays gold.
+- Bellum Civile: only a clean crown barony is granted, with its legal title.
+
+Time :
+- The town-entry pause now holds through submenus, talks and settlement visits, and also applies to army and siege entries.
+- With the pause off, entering a town keeps your game speed.
+- Fixed time stopping when the lord left town and the map staying paused after a won siege.
+
+Other :
+- Fixed the service ending badly when the lord died: your gear is returned and his wars end.
+- Fixed a new or loaded campaign inheriting the previous one's service.
+- Tournament prizes are now returned on every way of leaving.
+- Fixed a crash when loading a save after a tournament.
+- Fixed the hourly healing stopping during the lord's battles.
+- Fixed several lines showing the wrong text.
+- Compatibility: BetterTime, Artem's Nostalgic Conversations, Bandit Militias Redux, Procedural Scenes, RTS Camera / RBM, Fourberie, Education.
+- Added a public API for other mods (AI dialogue, journals); see docs\PublicApi.md.
+- Added sas.* console commands for testing (sas.status, sas.enlist, sas.event, …).
+
+Settings :
+- Most gameplay numbers are now in ModuleData\SaS_Balance.xml, with comments.
+- Added: TrainTroopsEnabled / TrainTroopsChance, AbandonedOrphanEnabled / AbandonedOrphanChance, OwnTroopsTrainingEnabled, TimeTraceLog (for bug reports).
+- Removed: RetirementXP, BaseGameWages, WandererWages, XPtoWageRatio, MaxWage.
+- Rank XP thresholds now reload with Settings.xml.
+
+SaS v1.3.15.2 :
+
+- Hotfixed the hourly Bandit Ambush event.
+
+SaS v1.3.15.1 :
+
+- Fixed the player's nameplate being visible while serving in certain situations.
+- Fixed war / peace popups naming the player's clan instead of the kingdom they serve.
+- Fixed a crash before starting a sea battle.
+- Bandit ambushes no longer trigger at sea.
+
+SaS v1.3.15.0 :
+
+- Adapted to game version 1.3.15 from 1.2.12.
+- Added Fourberie compatibility.
+- Fixed the player losing item modifiers when getting his old equipment back.
+- Removed the feature of lords hiring wanderers (probably a temporary change).
+
+SaS v1.2.12.2 :
+
+- Changed the weaponsmith to support equipment from troops above tier 7.
+- Increased the XP rewarded on hit and kill during battles; further increased the bonus against heroes.
+   Renown granted on kill is consequently increased.
+- Fixed a crash during simulated battles if the player was mounted.
+- Fixed a crash if the notable selected for the Town Robbery event didn't have a workshop that produced trade goods.
+- Preliminary changes to try and fix cavalry detachment crashes and issues.
+- Fixed a duplicate localization id.
+- Fixed the healing model calling the Regulars method instead of the Heroes method when using the default method.
+- Fixed a crash occurring if the mission ended while a character was giving formation instructions to the player.
+- Fixed a crash if an agent died while attempting to issue a war cry.
+- Fixed a crash if the main player was dead when issuing a war cry.
+- Fixed a punctuation error in an English line.
+- Added tooltips to the enlistment dialog option to describe why a player can't join certain nobles.
+- Potential support for wanderers to receive gender-specific equipment when recruited by the AI (untested).
+- Much tidying, some optimizations.
+
+SaS v1.2.12.1 :
+
+- Bribing a noble for a specific assignment now requires the correct amount of gold.
+   Added an explanation for why the dialog option is disabled.
+- Added new dialogs to the successful Town Robbery event outcome.
+   Each option will grant XP towards a single trait.
+   Changed an existing line to be localizable.
+- Added null checks to SoldierMission to address a possible crash.
+- Added a check for an active campaign to address a custom battle crash due to SoldierMission.
+- Fixed an issue with some code getting reapplied on every game load; hopefully this solves the remaining bugs.
+   E.g. XP multipliers on wanderers stacking until they could reach 1k+ in a skill.
+- Changed the IsEnemy return in SoldierMission to try and fix a crash with RBM when punching people in town.
+- Fixed a crash related to "Training with Troops" in combination with EoE after a random town event.
+- Some code changes to make large conversations easier to follow; you're welcome, me.
+- Changed the settings XMLs to make clear which ones are templates.
+
+SaS v1.2.11.3 :
+
+- SaS settings will now be loaded correctly from the settings.xml file on campaign creation.
+- Fixed an issue with battle menu options duplicating when a save file was loaded.
+- Removed a debug message when creating a list of notables for the Town Robbery event.
+
+SaS v1.2.11.2 :
+
+- The Town Robbery event will now grant trade goods and proportional Trade XP based on the merchant helped (look in the chat log).
+- Items are sorted by tier, then by value when requisitioning equipment from the weaponsmith.
+   Code courtesy of TadasTheLithuanian in the SaS Discord channels, who originally wrote a patch for SaS after only a couple of messages of suggestions; kudos not just for the code, but for going and learning how to Harmony-patch a method.
+- Abandoned Orphan event disabled due to crashes.
+- Fixed a crash due to kicking an NPC in town (I kicked 2 ladies and 2 children during testing; I hope you're happy).
+
+SaS v1.2.11.1 :
+
+Other mods :
+- DRM troops added to Additional_Troops.xml.
+- Changed the Visit Weaponsmith conversation to use civilian equipment instead of battle equipment for the armorer NPC; should improve compatibility with mods like Calradia Expanded Kingdoms that don't define battle equipment for some NPCs.
+
+Character Creation :
+- Fixed troop selection for the maximum previous rank attained being based on your birth culture rather than the selected kingdom.
+- Added a renown bonus to the player clan if the maximum rank achieved in prior service, selected during character creation, is tier 5 or higher.
+
+Perks :
+- Reworked various perks and clarified their descriptions.
+   Trainer: damage is doubled when calculating skill XP.
+      Only the player character needs this perk for the bonus to apply.
+   Show of Strength: knocking enemies down grants renown.
+   Baptised in Blood: melee kills while below 50% health grant renown.
+   Phalanx: knocking enemies back with thrust attacks grants renown.
+   Renowned Archer: missile kills grant renown.
+   Bulls Eye: bow headshots grant double XP.
+   Long Shots: crossbow hits from beyond 50m grant double XP.
+   Steady: crossbow hits while mounted grant double XP.
+   Head Hunter: rewrote the description.
+   Throwing Competitions: rewrote the description.
+- Perks also apply in simulated battles, albeit with less restrictive conditions.
+
+Warband :
+- Rank-ups, retirement offers and vassalship offers occur on the daily tick rather than the hourly tick; should improve performance a little.
+- Wage is now displayed in the clan income breakdown; includes companion salaries as a separate line if the player is tier 6+.
+- Fixed the liege paying for companions when below tier 6.
+- Fixed being able to give state-issued gear to companions when below tier 6.
+- Fixed the State-Issued modifiers appearing on crafted weapons; using a mod like BetterCraft and making ranged equipment or armour can still encounter them.
+- All companions and family can have equipment selected for them: removed the culture check on heroes when generating the list to show for the "Switch" button in the weaponsmith.
+- Increased the companions' XP multiplier: 2× → 3×.
+- Nobles get a 3× XP multiplier (not including the player).
+- SaS only forces war / peace with kingdoms when joining / leaving (potential issue with modded minor factions that go to war with the player and do not have a mechanic to declare peace, like mercenary clans).
+- During siege assaults, the player spawns without a horse rather than needing to unequip it beforehand.
+- Player clan members will now gain service XP for their hits and kills during battles.
+- Kills and hits in simulated battles grant service XP for the player and companions.
+   Fixed a calculation that was granting kill XP for a non-fatal hit.
+- Reduced the service XP gained from hitting and killing enemies; XP from hits is now proportional to the fraction of health removed by the hit, i.e. stabbing a shield repeatedly gives no service XP.
+   Fixed a bug where killing villagers granted negative service XP :,(
+   Fixed a calculation that was squaring the XP gained on kill.
+- Kills in battles will now grant small amounts of renown based on the tier of the troop killed.
+- Removed wage scaling with player level: wages scale only with service XP and Standard Bearer; leveling-scaled wages moved to the new HeroWages setting.
+- The Standard Bearer perk allows the max wage to bypass the normal cap.
+- Increased the cost to bribe your liege to allow you into a position you are not qualified for: 5 days' worth → 21 days' worth (1 season).
+- The re-enlistment bonus is now either 1 year (84 days) of salary or 25k gold, whichever is lower.
+- Subsequent retirement offers scale with the RetirementXP setting: the first offer is at RetirementXP, subsequent offers are every RetirementXP/2.
+- Daily XP now uses the DailyXP setting for both noble and faction XP.
+- Increased service XP from giving prisoners: value/5 → value/2.
+- Increased gold from giving prisoners: value/50 → value/5.
+- The followed warband now pays 80% of its troop wages rather than 0%; the noble should stop fielding 300+ troop parties, which heavily sway the favour of battles and wars.
+- Retiring will set the player's XP back to the minimum required to enlist at the same rank; the player forgoes the gold bonus and the reduced XP required for the next retirement offer in exchange for keeping their state-issued equipment.
+
+Warband Menu :
+- Changed the travelling menu options to always display, but become greyed out if they can't be performed; should stop aggravation from menu options constantly shifting position, particularly at higher game speeds.
+- The Train with Troops option remains available while a tournament is active in a town.
+- Added a new menu option to allow the player to have time stop or continue when entering a town.
+
+Train with Troops :
+- Changed cavalry training horses to Battanian hobbies so soldiers can remount.
+- Changed kill notifications in training to only be on every 10th kill.
+- Added a delay to the training banner message shown every 10 kills, as it would sometimes fail to appear.
+- The player now gains service XP equal to the kill count on every 10 kills in a training session.
+- Removed javelins from the AI for melee training.
+- Bows have an increased chance (1/50) of getting a focus / attribute point during training; other weapons stay at 1/250.
+- Kills in training will use the perk of the hero who killed a target for determining renown gain or bonus XP.
+- Added 1 noble XP for each kill in training.
+- Added an RBM-specific bow and crossbow for training to avoid the issue of getting one-shot while auto-training and making bow focus gains so difficult without plate armour.
+
+Assignments :
+- Added 50 or 100 daily XP to most of the non-combat (battle) roles (besides Quartermaster, as Steward gives lots of XP, and Scout for the same reason).
+- Updated descriptions for some roles.
+- Updated XP for some roles:
+   Grunt Work: added minor Engineering XP.
+   Guard Duty: added minor Tactics XP.
+   Cook: added minor Medicine XP.
+   Foraging: reduced Riding XP, added Roguery XP.
+- Added 3 new assignments to cover all non-combat skills:
+   Smithing: Artisan.
+   Roguery: Special Provisioner.
+   Charm: Diplomat (requires tier 6+ and a combination of high reputation and Charm skill).
+   Trade: Suttler.
+
+Random Events :
+- Reduced the number of foot bandits spawned during the Bandit Ambush event; with mods like ER that increase the power of common bandits, this event would stomp kingdom parties.
+- The Rival Gang event now spawns 14–17 friendly gang members, +3 for the rival side.
+- Reduced the number of gang members spawned during the Town Robbery event; changed to a flat amount, as it scaled with the total heroes in the party, which included the noble and their recruited wanderers.
+- Gold granted from winning the Rival Gang fight is a function of current wages, to not inflate gold gain when using the lower wage settings; long term I'd like to tie this into a different system, such as receiving trade goods if the gang leader owns a workshop, etc.
+- Equalized reputation change and power change for gang leader notables in the Rival Gang event.
+- Equalized notable power change for the Town Robbery event.
+- Added a reputation penalty with the gang leader for successfully defending against the gang in the Town Robbery event.
+
+Settings :
+- Settings are now reloaded when starting a game or loading a save file, allowing the user to change settings while the game is running.
+   Retirement XP for factions that have been served previously is recalculated on load.
+- Changed settings.xml; the file with this name is what the mod loads.
+   The mod folder contains 2 settings templates: my settings and the original ones chosen by Muse.
+   Default retirement XP is now the same as tier 5.
+   Added 2 new settings for wages:
+      Base Game: uses the troop wages for each tier.
+      Wanderer: 2 × Hero Level + 2.
+   Added a setting to control the maximum number of wanderers spawned in a game; default 120.
+   Added an option to suppress the chat log messages when wanderers are hired or fired by nobles.
+   For my version:
+      Increased the XP required for each tier, retirement and vassalship.
+      BaseGameWages on by default.
+      WageRatio increased.
+      MaxWage is capped at the XP required for tier 5; tier 5 makes the player a captain, granting them Tactics XP and applying their perk bonuses to a squad; tier 6 has the liege cover the cost of hired companions and allows the player to equip companions and family in state-issued gear; tier 7 gives the player access to the Legendary prefix on all State-Issued gear (including for companions / family).
+      SuppressWandererMessages on by default.
+
+Other :
+- Wanderers can now be hired by nobles of any culture, albeit at a reduced rate compared to matching cultures.
+- Reduced the number of horn blows to 1 when the AI gives certain commands like "Charge!".
+- Changed the healing amount's random factor to be consistent across Medicine levels.
+- Fixed the Bulls Eye bow perk affecting headshots from weapons other than a bow.
+- Fixed the Steady crossbow perk checking the target for a mount rather than the shooter.
+- Fixed a crash that I introduced, self-high-five.
+- Removed a patch for party limit that allowed a noble to ignore a restricted party size based on weak clan finances.
+- Fixed an issue causing tournament rewards to be granted twice.
+- If a companion wins a tournament, the renown reward will account for their Duelist perk.
+- Changed when the mod loads to avoid a crash when debugging through Visual Studio.
+
+Non-mechanical :
+- Various corrections to descriptions and phrasing.
+- Corrections to some method and variable name spellings.
+- Charge damage text in the weaponsmith changed to speed for horses.
+
+Requires testing :
+- (Fixed in 1.2.11.3) Abandoned Orphan event set to trigger when a raid finishes rather than by chance every tick during a raid.
+- (Finalized in a later version) Added weaponsmith support for units of tiers above 6.
+- (Works) Changed the calculation for StartingTier to not crash with custom tiers above 6.
+- Wanderer 50× XP multiplier stops applying if they join a kingdom and become a noble.
+- Changed the logic for cavalry detachment disbanding to avoid a crash when the cavalry detachment has 0 troops in it.
+   Pretty sure the crash still happens.
+
+SaS v1.2.8 :
+
+- Base version.

@@ -1,0 +1,27 @@
+# Serve as Soldier
+
+A mod for Mount & Blade II: Bannerlord. Enlist in a lord's party as a common soldier: march with him, fight in his battle line, and earn your pay, your gear and his trust. Rise from Private to Champion, then retire with honour, become a vassal, or desert.
+
+Original mod by LL Muse, continued by Sly, now maintained by TadasTheLithuanian.
+
+- **Download:** [Nexus Mods](https://www.nexusmods.com/mountandblade2bannerlord/mods/3242)
+- **Game version:** 1.5.7
+- **Required:** [Harmony](https://www.nexusmods.com/mountandblade2bannerlord/mods/2006) 2.4.3 or newer
+- **Optional:** War Sails, for service at sea
+- **For other mods:** [API](Docs/PublicApi.md)
+
+## Features
+
+All features, with their settings and source files, are listed in [FEATURES.md](FEATURES.md).
+
+## Building
+
+The build reads the game version from a file one folder above this one. Create `supported-game-versions.txt` there with the line `v1.5.7`, then run:
+
+```
+dotnet build ServeAsSoldier.csproj -c Release
+```
+
+## License
+
+[MIT](_Module/LICENSE.txt)

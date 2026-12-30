@@ -1,0 +1,28 @@
+﻿<Prefab>
+    <Window>
+        <!-- "Train the recruits" (TrainTroopsEvent) panel, top-left; display only, never takes input. Same look as SaSTrainingHud.xml -->
+        <Widget DoNotAcceptEvents="true" DoNotPassEventsToChildren="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+            <Children>
+                <Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Left" VerticalAlignment="Top" MarginLeft="30" MarginTop="120" Sprite="BlankWhiteSquare_9" Color="#000000AA">
+                    <Children>
+                        <ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" MarginLeft="20" MarginRight="20" MarginTop="14" MarginBottom="14" StackLayout.LayoutMethod="VerticalTopToBottom">
+                            <Children>
+                                <RichTextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" Brush="Recruitment.Popup.Title.Text" Brush.FontSize="30" Brush.TextHorizontalAlignment="Left" Text="@TitleText" />
+                                <RichTextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" MarginBottom="10" Brush="Recruitment.Popup.Title.Text" Brush.FontSize="22" Brush.TextHorizontalAlignment="Left" Text="@RecruitText" />
+
+                                <!-- Tallies -->
+                                <RichTextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" MarginTop="4" Brush="Recruitment.Popup.Title.Text" Brush.FontSize="20" Brush.FontColor="#FFFFFFFF" Brush.TextHorizontalAlignment="Left" Text="@ProgressText" />
+                                <RichTextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" MarginTop="4" Brush="Recruitment.Popup.Title.Text" Brush.FontSize="20" Brush.FontColor="#FFFFFFFF" Brush.TextHorizontalAlignment="Left" Text="@RecruitsLeftText" />
+                                <RichTextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" MarginTop="4" Brush="Recruitment.Popup.Title.Text" Brush.FontSize="20" Brush.FontColor="#FFFFFFFF" Brush.TextHorizontalAlignment="Left" Text="@DefeatedText" />
+
+                                <!-- Objective / result and key hint -->
+                                <RichTextWidget WidthSizePolicy="Fixed" SuggestedWidth="460" HeightSizePolicy="CoverChildren" MarginTop="14" Brush="Recruitment.Popup.Title.Text" Brush.FontSize="18" Brush.FontColor="#C8C8C8FF" Brush.TextHorizontalAlignment="Left" Text="@StatusText" />
+                                <RichTextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" MarginTop="4" Brush="Recruitment.Popup.Title.Text" Brush.FontSize="18" Brush.FontColor="#C8C8C8FF" Brush.TextHorizontalAlignment="Left" IsVisible="@IsLeaveVisible" Text="@LeaveText" />
+                            </Children>
+                        </ListPanel>
+                    </Children>
+                </Widget>
+            </Children>
+        </Widget>
+    </Window>
+</Prefab>

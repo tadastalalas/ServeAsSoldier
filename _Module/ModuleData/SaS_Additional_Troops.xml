@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Extra troop-tree roots per culture for the enlisted gear/troop list.
+     Each Id is resolved via MBObjectManager; unknown ids (mod not loaded) are skipped.
+     Deserialized by SubModule.LoadRecruits into List<Recruit>; root name must stay ArrayOfRecruit. -->
+<ArrayOfRecruit>
+
+	<!-- Eagle Rising -->
+	<Recruit Id="cla_rome_auxilia_recruit" />
+	<Recruit Id="cla_rome_infantry_2" />
+	<Recruit Id="cla_rome_infantry_evocatus_3" />
+	<Recruit Id="cla_rome_officer_optio_5" />
+	<Recruit Id="cla_rome_officer_centurion_6" />
+	<Recruit Id="cla_rome_officer_centurion_7" />
+	<Recruit Id="cla_rome_officer_decurio_6" />
+	<Recruit Id="cla_rome_standard_bearer_4" />
+	<Recruit Id="cla_rome_standard_bearer_5" />
+	<Recruit Id="cla_rome_standard_bearer_6" />
+	<Recruit Id="cla_rome_praetorian_6" />
+	<Recruit Id="cla_rome_praetorian_infantry_6" />
+	<Recruit Id="cla_rome_infantry_engineer_5" />
+	<Recruit Id="cla_carthage_hoplite_phoenician_2" />
+	<Recruit Id="cla_carthage_sacred_phoenician_3" />
+	<Recruit Id="cla_carthage_machairaphoroi_libyan_1" />
+	<Recruit Id="cla_iberian_caetrati_2" />
+	<Recruit Id="cla_carthage_numidian_skirmisher_1" />
+	<Recruit Id="cla_carthage_bodyguard_6" />
+	<Recruit Id="cla_carthage_officer_phoenician_5" />
+	<Recruit Id="cla_carthage_officer_phoenician_6" />
+	<Recruit Id="cla_carthage_standard_phoenician_5" />
+	<Recruit Id="cla_carthage_standard_phoenician_6" />
+	<Recruit Id="cla_scythia_infantry_1" />
+	<Recruit Id="cla_scythia_cavalry_2" />
+	<Recruit Id="cla_scythia_cavalry_elite_3" />
+	<Recruit Id="cla_scythia_cavalry_ranged_2_f" />
+	<Recruit Id="cla_scythia_bodyguard_6" />
+	<Recruit Id="cla_scythia_cavalry_leader_7" />
+	<Recruit Id="cla_scythia_infantry_banner_5" />
+	<Recruit Id="cla_scythia_cavalry_banner_5" />
+	<Recruit Id="cla_dacia_recruit" />
+	<Recruit Id="cla_dacia_elite_infantry_3" />
+	<Recruit Id="cla_dacia_standard_flag_5" />
+	<Recruit Id="cla_dacia_standard_bucium_6" />
+	<Recruit Id="cla_dacia_standard_draco_7" />
+	<Recruit Id="cla_dacia_infantry_officer_7" />
+	<Recruit Id="cla_dacia_bodyguard_6" />
+	<Recruit Id="cla_celt_recruit" />
+	<Recruit Id="cla_celt_infantry_heavy_3" />
+	<Recruit Id="cla_celt_elite_cavalry_3" />
+	<Recruit Id="cla_celt_standard_boar_5" />
+	<Recruit Id="cla_celt_standard_carnyx_6" />
+	<Recruit Id="cla_celt_infantry_officer_6" />
+	<Recruit Id="cla_celt_officer_cavalry_7" />
+	<Recruit Id="cla_celt_bodyguard_6" />
+	<Recruit Id="cla_germ_infantry_1" />
+	<Recruit Id="cla_germ_infantry_heavy_3" />
+	<Recruit Id="cla_germ_officer_7" />
+	<Recruit Id="cla_germ_standard_bearer_6" />
+	<Recruit Id="cla_germ_bodyguard_infantry_6" />
+	<Recruit Id="cla_germ_bodyguard_cavalry_6" />
+
+	<!-- De Re Militari -->
+	<Recruit Id="DRM_imperial_00" />
+	<Recruit Id="DRM_imperial_03" />
+	<Recruit Id="DRM_imperial_13" />
+	<Recruit Id="DRM_imperial_16" />
+	<Recruit Id="DRM_vlandian_00" />
+	<Recruit Id="DRM_vlandian_05" />
+	<Recruit Id="DRM_vlandian_07" />
+	<Recruit Id="DRM_vlandian_11" />
+	<Recruit Id="DRM_vlandian_14" />
+	<Recruit Id="DRM_vlandian_17" />
+	<Recruit Id="DRM_aserai_00" />
+	<Recruit Id="DRM_aserai_06" />
+	<Recruit Id="DRM_aserai_10" />
+	<Recruit Id="DRM_aserai_13" />
+	<Recruit Id="DRM_aserai_14" />
+	<Recruit Id="DRM_aserai_17" />
+	<Recruit Id="DRM_aserai_20" />
+	<Recruit Id="DRM_battanian_00" />
+	<Recruit Id="DRM_battanian_08" />
+	<Recruit Id="DRM_battanian_09" />
+	<Recruit Id="DRM_battanian_10" />
+	<Recruit Id="DRM_battanian_14" />
+	<Recruit Id="DRM_battanian_17" />
+	<Recruit Id="DRM_battanian_18" />
+	<Recruit Id="DRM_khuzait_00" />
+	<Recruit Id="DRM_khuzait_02" />
+	<Recruit Id="DRM_khuzait_05" />
+	<Recruit Id="DRM_khuzait_08" />
+	<Recruit Id="DRM_khuzait_11" />
+	<Recruit Id="DRM_khuzait_14" />
+	<Recruit Id="DRM_sturgian_00" />
+	<Recruit Id="DRM_sturgian_03" />
+	<Recruit Id="DRM_sturgian_04" />
+	<Recruit Id="DRM_sturgian_08" />
+	<Recruit Id="DRM_sturgian_12" />
+	<Recruit Id="DRM_sturgian_15" />
+
+</ArrayOfRecruit>

@@ -1,0 +1,313 @@
+[center][size=6][b]Serve as Soldier - Integration API (v2)[/b][/size]
+[size=3][i]For mod authors: AI dialogue bridges, journals, companion and UI mods - and add-on mods built on Serve as Soldier[/i][/size][/center]
+
+[line]
+
+[size=5][b]New in v2 (SaS 1.5.7.9)[/b][/size]
+[list]
+[*][b]Actions[/b] - enlist the player, end the service, add service XP, set the rank, issue a troop's kit or a single item, change reputation. They go through SaS's own code, the same code its talks use.[/*]
+[*][b]Hooks[/b] - change what SaS decides without Harmony patches on SaS internals: who may enlist in its talks, the joining rank, the enlist kit, every service XP grant, promotions, the weaponsmith's stock, the kingdoms and troops of the Allegiance and Experience screens.[/*]
+[*][b]More queries[/b] - enlist check, joining rank, rank XP, kit troops, state-issue items, reputation. Snapshot field [i]RankStartXp[/i].[/*]
+[*][b]Console[/b] - [i]sas.api[/i] lists every mod subscribed to an event or hook.[/*]
+[*]Every v1 member and id is unchanged. Check [b]ApiVersion >= 2[/b] before you use a v2 member.[/*]
+[/list]
+
+[line]
+
+[size=5][b]What it is[/b][/size]
+Serve as Soldier (SaS) has a public API. With it, other mods can see the player's military service (lord, rank, duty, wage, term), get notified when something changes or happens in camp, and - from v2 - act on the service and adjust SaS's decisions.
+
+[list]
+[*]Type: [b]ServeAsSoldier.Compat.SaSPublicApi[/b] (public static class)[/*]
+[*]Snapshot type: [b]ServeAsSoldier.Compat.SaSServiceSnapshot[/b][/*]
+[*]DLL: [b]ServeAsSoldier.dll[/b] (up to SaS 1.5.7.9 it was named by game version). Find the type by its name, never by the assembly name.[/*]
+[*]Module id: [b]ServeAsSoldier[/b][/*]
+[*]Reach it by [b]reflection[/b] so your mod does not hard-depend on SaS.[/*]
+[/list]
+
+[line]
+
+[size=5][b]Rules (the contract)[/b][/size]
+[list]
+[*][b]Versioned, additive.[/b] [i]SaSPublicApi.ApiVersion[/i] (const int, currently [b]2[/b]). It rises when members are added; members and ids of an earlier version are never renamed or removed.[/*]
+[*][b]No overloads, no optional parameters.[/b] [i]GetMethod(name)[/i] always finds exactly one method; pass every argument.[/*]
+[*][b]Stable ids next to text.[/b] Make decisions on the ids (e.g. [i]"quartermaster"[/i], [i]"deserted"[/i], [i]"not_enlisted"[/i]) and show the localized text to the player.[/*]
+[*][b]Never throws.[/b] Queries and actions are safe at any time (main menu, loading, mid-battle). "Not applicable" = [i]false[/i] / [i]0[/i] / [i]null[/i] / a refusal id.[/*]
+[*][b]Events after the change.[/b] Raised on the main thread from the application tick, once per change, never while a conversation is open. Inside a handler, the queries already return the new state.[/*]
+[*][b]Listener isolation.[/b] Each event handler runs in its own try/catch; failures are written to the SaS log, not thrown at you. A [b]hook[/b] handler that throws is logged and removed for the rest of the session.[/*]
+[*][b]Not saved.[/b] After a load, [i]StateChanged[/i] fires once: rebuild your state from the queries.[/*]
+[*][b]Main thread only.[/b] Call SaS from the game's own callbacks (behaviors, menus, missions), never from another thread.[/*]
+[/list]
+
+[line]
+
+[size=5][b]State queries[/b][/size]
+[list]
+[*][b]ApiVersion[/b] - [i]const int[/i] - API version (2).[/*]
+[*][b]IsPlayerEnlisted[/b] - [i]bool[/i] - The player is serving a lord right now. Cheap: safe every frame.[/*]
+[*][b]CurrentLord[/b] - [i]Hero?[/i] - The commanding lord, else null. Cheap.[/*]
+[*][b]HostParty[/b] - [i]MobileParty?[/i] - The lord's party. Cheap.[/*]
+[*][b]GetSnapshot()[/b] - [i]SaSServiceSnapshot?[/i] - Everything below in one read; null when not enlisted. Allocates: read it on [i]StateChanged[/i], not every frame.[/*]
+[*][b]IsPartyReserved(MobileParty)[/b] - [i]bool[/i] - True for the bandit party SaS controls during a bait run: leave its AI alone.[/*]
+[*][b]CanEnlist(Hero lord)[/b] [i](v2)[/i] - [i]string?[/i] - null: [i]TryEnlist(lord, 0)[/i] would enlist now; else its refusal id. The lord's own say in a talk (crime rating, relation) and [i]EnlistVeto[/i] are not part of it.[/*]
+[*][b]GetJoiningRank(Hero lord)[/b] [i](v2)[/i] - [i]int[/i] - The rank SaS gives on enlisting with him (past service, kingdom reputation, transfer, then [i]JoiningRankFilter[/i]); 0 without a campaign.[/*]
+[*][b]GetRankStartXp(int rank)[/b] [i](v2)[/i] - [i]int[/i] - Service XP at which the rank starts (rank clamped to 1..7). Promotion to rank + 1 once Xp passes [i]GetRankStartXp(rank + 1) - 1[/i], at SaS's daily tick.[/*]
+[*][b]GetKitTroops(CultureObject)[/b] [i](v2)[/i] - [i]IReadOnlyList<CharacterObject>[/i] - The culture's troops SaS issues kits and stocks the weaponsmith from, in SaS's order (basic and elite trees, SaS_Additional_Troops.xml roots, then their upgrades). A copy.[/*]
+[*][b]IsStateIssue(EquipmentElement)[/b] [i](v2)[/i] - [i]bool[/i] - Handed out by SaS (its "State Issued" modifier): SaS takes it back when the kit is handed in.[/*]
+[*][b]GetLordReputation(Hero)[/b], [b]GetKingdomReputation(IFaction)[/b] [i](v2)[/i] - [i]int[/i] - Reputation 0..MaxReputation with a lord / a kingdom (the lord's MapFaction), apart from service XP.[/*]
+[*][b]MaxReputation[/b] [i](v2)[/i] - [i]int[/i] - Top of the reputation scale (SaS_Balance.xml ReputationMax, 1000).[/*]
+[/list]
+
+[size=4][b]The player inside the host party[/b][/size]
+While enlisted, the player's [i]MobileParty.MainParty[/i] is hidden and moved along with the lord's party. Treat [b]HostParty[/b]'s position as the player's position:
+[list]
+[*]do not order the lord to ride to the player;[/*]
+[*]do not start encounters with the hidden main party.[/*]
+[/list]
+During a [b]bait run[/b] or [b]cavalry sortie[/b], the player rides visibly on the map away from the lord. [i]SaSServiceSnapshot.IsPlayerInsideHostParty[/i] is [b]false[/b] during that time.
+
+[line]
+
+[size=5][b]SaSServiceSnapshot (public fields)[/b][/size]
+[list]
+[*][b]Lord[/b], [b]HostParty[/b], [b]Faction[/b] - [i]Hero?[/i], [i]MobileParty?[/i], [i]IFaction?[/i] - Commander, his party, his map faction.[/*]
+[*][b]IsPlayerInsideHostParty[/b] - [i]bool[/i] - false while out on the map (bait run, sortie).[/*]
+[*][b]EnlistedSince[/b], [b]DaysServed[/b] - [i]CampaignTime[/i], [i]int[/i] - Start of this service. When the player picks up a term interrupted by a capture or the lord losing his party, EnlistedSince is moved later by the days away, so DaysServed counts only days in service.[/*]
+[*][b]Rank[/b], [b]MaxRank[/b], [b]OfficerRank[/b], [b]IsOfficer[/b] - [i]int, int, int, bool[/i] - Rank 1..MaxRank (7); officer from rank 6.[/*]
+[*][b]RankId[/b], [b]RankName[/b] - [i]string[/i], [i]TextObject?[/i] - See rank ids.[/*]
+[*][b]Xp[/b], [b]XpForNextRank[/b] - [i]int[/i] - Promotion when Xp passes XpForNextRank; 0 at the top rank.[/*]
+[*][b]RankStartXp[/b] [i](v2)[/i] - [i]int[/i] - Xp on reaching this rank. Progress bar: Xp - RankStartXp out of XpForNextRank + 1 - RankStartXp.[/*]
+[*][b]DailyWage[/b] - [i]int[/i] - Today's wage, including a negotiated raise.[/*]
+[*][b]DutyId[/b], [b]DutyDescription[/b] - [i]string[/i], [i]TextObject?[/i] - See duty ids.[/*]
+[*][b]IsInReserve[/b] - [i]bool[/i] - Held back in the lord's current battle.[/*]
+[*][b]IsEventRunning[/b] - [i]bool[/i] - A SaS camp event is running.[/*]
+[*][b]IsTermServed[/b], [b]TermDaysLeft[/b] - [i]bool[/i], [i]int[/i] - Term served: retirement is the honourable way out (TermDaysLeft is 0 then).[/*]
+[/list]
+
+[line]
+
+[size=5][b]Events[/b][/size]
+[list]
+[*][b]StateChanged[/b] - [i]Action[/i]
+Raised when: enlisted / left, lord, rank, duty, reserve, term served or inside-host-party changed; also once after a game is loaded or started. [b]Not[/b] raised for XP or wage changes.[/*]
+[*][b]ServiceEvent[/b] - [i]Action<string eventId, string outcomeId, string summary, IReadOnlyList<Hero> heroes>[/i]
+Raised when something happens (ids below). [i]summary[/i] is one localized sentence with its variables filled in, readable by a human or an LLM. [i]heroes[/i] = everyone involved, [b]the lord first[/b]. Raised [b]before[/b] the [i]StateChanged[/i] of the same change.[/*]
+[*][b]StartingChoiceMade[/b] [i](v2)[/i] - [i]Action<Kingdom? kingdom, CharacterObject? troop>[/i]
+Raised when character creation ends, after SaS applied the choice: the kingdom and troop picked on the Allegiance and Experience screens (null: nothing picked, or the player turned the screens off with [i]AllegianceAndExperienceScreensEnabled[/i]).[/*]
+[/list]
+Plain types only, so a reflection-only consumer can subscribe without referencing SaS.
+
+[size=4][b]Event ids[/b][/size]
+[list]
+[*][b]enlisted[/b] - outcome: "" - extra heroes: none[/*]
+[*][b]promoted[/b], [b]demoted[/b] - outcome: "" - extra heroes: none[/*]
+[*][b]duty_changed[/b] - outcome: the new duty id - extra heroes: none[/*]
+[*][b]lord_changed[/b] - outcome: [i]defected[/i] (switched to the enemy lord in battle) - extra heroes: the old lord[/*]
+[*][b]service_ended[/b] - outcome: ending id (below) - extra heroes: none[/*]
+[*][b]bandit_ambush[/b] - [i]success[/i] / [i]failure[/i][/*]
+[*][b]illegal_poachers[/b] - [i]success[/i] / [i]failure[/i][/*]
+[*][b]deserter_extortion[/b] - [i]success[/i] / [i]failure[/i][/*]
+[*][b]rival_gang[/b] - [i]success[/i] / [i]failure[/i] / [i]declined[/i] - extra heroes: employer, rival[/*]
+[*][b]town_robbery[/b] - [i]success[/i] / [i]failure[/i] / [i]declined[/i] - extra heroes: shop owner, gang leader[/*]
+[*][b]train_recruits[/b] - [i]success[/i] / [i]failure[/i] / [i]declined[/i][/*]
+[*][b]abandoned_orphan[/b] - [i]accepted[/i] (adopted) / [i]declined[/i] - extra heroes: the child (when accepted)[/*]
+[/list]
+
+[size=4][b]Ending ids (outcome of service_ended)[/b][/size]
+[list]
+[*][b]retired[/b] - retired after the term[/*]
+[*][b]deserted[/b] - deserted[/*]
+[*][b]jailed_for_desertion[/b] - caught deserting and jailed[/*]
+[*][b]released[/b] - discharged on request, bought out, or officer released[/*]
+[*][b]vassalage[/b] - became the king's vassal[/*]
+[*][b]left_for_vassalage[/b] - left to swear to the king through the lord[/*]
+[*][b]lord_died[/b][/*]
+[*][b]lord_captured[/b][/*]
+[*][b]player_captured[/b][/*]
+[*][b]lord_left_kingdom[/b][/*]
+[*][b]lord_lost_party[/b][/*]
+[*][b]ended[/b] - any other way[/*]
+[/list]
+
+[size=4][b]Rank ids (ranks 1-7)[/b][/size]
+[b]private[/b] · [b]soldier[/b] · [b]corporal[/b] · [b]sergeant[/b] · [b]veteran[/b] · [b]captain[/b] · [b]champion[/b]
+
+[size=4][b]Duty ids[/b][/size]
+[b]none[/b] · [b]grunt_work[/b] · [b]guard_duty[/b] · [b]cook[/b] · [b]surgeon[/b] · [b]engineer[/b] · [b]quartermaster[/b] · [b]scout[/b] · [b]sergeant[/b] · [b]strategist[/b] · [b]artisan[/b] · [b]special_provisioner[/b] · [b]diplomat[/b] · [b]suttler[/b] · [b]first_mate[/b] · [b]navigator[/b]
+
+[line]
+
+[size=5][b]Actions (v2)[/b][/size]
+Each returns [b]null[/b] when done (or queued, below), else a [b]refusal id[/b]: nothing changed. Inside a hook handler every action returns [i]"busy"[/i].
+[b]TryEnlist[/b], [b]TryEndService[/b], [b]IssueKit[/b] and [b]IssueItem[/b] run on the next tick once the map is free (no mission, no conversation open) and are checked again then; a late refusal goes to the SaS log. [i]StateChanged[/i] / [i]ServiceEvent[/i] follow as for any change. The others act at once.
+[list]
+[*][b]TryEnlist(Hero lord, int rank)[/b] - Enlists as the lord talk does: term, pay, own troops, baggage, kit, diplomacy, an interrupted term picked up again. No [i]EnlistVeto[/i], no pay bargain. [i]rank <= 0[/i]: SaS's joining rank ([i]GetJoiningRank[/i]); [i]1..7[/i]: that rank, with the XP earned in it before when it is the rank last left at with him. The player leaves the settlement or encounter he is in, as after the lord talk.[/*]
+[*][b]TryEndService(string endingId, string gearId)[/b] - Ends the service.
+[i]endingId[/i]: [b]released[/b], [b]retired[/b], [b]deserted[/b] or [b]ended[/b] - how the lord remembers it ([i]deserted[/i]: one rank lower and probation on return) and what other mods hear.
+[i]gearId[/i]: [b]kit_returned[/b] (kit handed in, own gear back on, baggage returned), [b]kit_kept[/b] (kit kept, baggage returned), [b]baggage_lost[/b] (kit kept, baggage lost), or [b]""[/b] for the ending's own (released / ended: kit_returned; retired: kit_kept; deserted: baggage_lost).
+No SaS reward or penalty (relation, crime, reputation): give your own.[/*]
+[*][b]AddServiceXp(int amount, string sourceId)[/b] - [i]amount > 0[/i]: through [i]ServiceXpFilter[/i] with your sourceId ("" = "api"; use your own id). [i]amount < 0[/i]: removed, never below the rank's start. Rank-ups come with SaS's daily tick.[/*]
+[*][b]SetRank(int rank)[/b] - The rank (1..7) at its starting XP, without the promotion talk; a duty the rank no longer allows falls back to grunt work. The current rank: nothing changes.[/*]
+[*][b]IssueKit(CharacterObject troop)[/b] - The player now wears the troop's battle set as state-issue copies (every slot except the banner). Each replaced own item goes to the inventory, a replaced state-issue item back to the armoury; slots the set leaves empty are emptied the same way.[/*]
+[*][b]IssueItem(ItemObject item, EquipmentIndex slot)[/b] - One item worn in a battle slot (Weapon0-Weapon3, Head, Body, Leg, Gloves, Cape, Horse, HorseHarness) as a state-issue copy, as the weaponsmith hands out; the replaced item as above. The weaponsmith's one-shield rule does not apply: a shield worn in another slot stays.[/*]
+[*][b]ChangeLordReputation(Hero, int)[/b], [b]ChangeKingdomReputation(IFaction, int)[/b] - Plain change within 0..MaxReputation: no perks, no relation, no kingdom share. Enlisted or not.[/*]
+[/list]
+
+[size=4][b]Refusal ids[/b][/size]
+[b]not_ready[/b] (no campaign loaded) · [b]busy[/b] (called from inside a hook handler) · [b]failed[/b] (unexpected error, see the SaS log) · [b]not_enlisted[/b] · [b]already_enlisted[/b] · [b]player_prisoner[/b] · [b]player_in_kingdom[/b] (the player's clan is in a kingdom) · [b]player_in_battle[/b] · [b]player_in_army[/b] · [b]lord_unavailable[/b] (not a living, free lord) · [b]lord_no_party[/b] (no party, or he does not lead it) · [b]lord_no_kingdom[/b] (mercenary clan or no kingdom) · [b]lord_at_war[/b] (his kingdom is at war with the player) · [b]lord_in_battle[/b] · [b]bad_rank[/b] · [b]unknown_ending[/b] · [b]unknown_gear[/b] · [b]no_kit[/b] (troop without a battle set) · [b]no_item[/b] · [b]bad_slot[/b] · [b]item_does_not_fit[/b] · [b]no_faction[/b]
+
+[line]
+
+[size=5][b]Hooks (v2)[/b][/size]
+SaS asks these before it decides. Handlers run in subscription order, inside SaS's own code on the main thread, each getting the result so far.
+[list]
+[*]Keep them fast: [i]ServiceXpFilter[/i] runs on every hit in battle.[/*]
+[*]Do not call SaS actions from them (they return [i]"busy"[/i]). Queries are fine; a hook asked again from inside its own handler runs no handlers.[/*]
+[/list]
+[list]
+[*][b]EnlistVeto[/b] - [i]Func<Hero lord, string sourceId, string? reason>[/i]
+When SaS offers enlistment in a talk: sourceId [b]lord_talk[/b] (asking a lord to enlist) or [b]reform_talk[/b] (talking a party-less lord into raising a party). Return null (or "") to allow, or the localized reason shown on the greyed-out line. Not asked by [i]TryEnlist[/i] or the [i]sas.enlist[/i] console command.[/*]
+[*][b]JoiningRankFilter[/b] - [i]Func<Hero lord, int rank, int>[/i]
+Wherever SaS works out the joining rank: the enlist greeting, terms and wage, the enlistment itself, [i]GetJoiningRank[/i]. Result clamped to 1..7.[/*]
+[*][b]KitTroopFilter[/b] - [i]Func<Hero lord, int rank, CharacterObject? troop, CharacterObject?>[/i]
+On enlisting: the troop whose battle set is issued (SaS's pick first: a culture troop of the joining rank the player's skills suit best). Return null to keep the troop given; a troop without a battle set is ignored.[/*]
+[*][b]ServiceXpFilter[/b] - [i]Func<int amount, string sourceId, CharacterObject? victim, int>[/i]
+Every service XP grant above 0, before it is added. A result below 0 counts as 0. sourceId below; victim = the troop hit or beaten for battle_hit, battle_kill and arena, else null. The battle results window shows the amount after the hooks.[/*]
+[*][b]PromotionVeto[/b] - [i]Func<int nextRank, string? reason>[/i]
+At the daily rank-up and wherever the next-rank line is shown (camp-menu rank tooltip, service record, battle results). Return null to allow, or the localized reason shown after the next-rank line. XP keeps adding up while held.[/*]
+[*][b]WeaponsmithStockFilter[/b] - [i]Action<IReadOnlyList<EquipmentIndex> slots, List<ItemObject> stock>[/i]
+Whenever the weaponsmith's stock for a slot group is built (his options, the selector, copying a kit). Add or remove items; SaS then keeps each item once, and only if it fits one of the slots.[/*]
+[*][b]StartingKingdomFilter[/b] - [i]Func<Kingdom, bool>[/i]
+Allegiance and Experience screens (end of character creation): false hides the kingdom. Hiding every one shows them all.[/*]
+[*][b]StartingTroopFilter[/b] - [i]Func<CharacterObject troop, bool>[/i]
+Same, for the troops of the Experience screen. Hiding every troop of a culture shows them all.[/*]
+[/list]
+
+[size=4][b]XP source ids (ServiceXpFilter)[/b][/size]
+[list]
+[*][b]daily[/b] - daily service XP[/*]
+[*][b]perk[/b] - Military Tradition[/*]
+[*][b]battle_hit[/b], [b]battle_kill[/b] - hits and kills of the player and his clan's heroes in fights that give service XP: the lord's battles, bait runs, sorties, the ambush, poacher and deserter fights[/*]
+[*][b]arena[/b] - "Train with the troops"[/*]
+[*][b]tournament[/b] - a tournament won[/*]
+[*][b]prisoners[/b] - prisoners handed over for XP[/*]
+[*][b]api[/b] or the caller's own id - [i]AddServiceXp[/i][/*]
+[/list]
+Console XP ([i]sas.add_xp[/i], [i]sas.promote[/i]) is exact and skips the hook.
+
+[line]
+
+[size=5][b]Add-on recipes (v2)[/b][/size]
+[list]
+[*][b]Your own way into service[/b] (e.g. a recruiting office): [i]EnlistVeto[/i] refusing lord_talk with your reason, then [i]TryEnlist(lord, 1)[/i] when your rules say so.[/*]
+[*][b]A start rank unlocked across playthroughs[/b]: [i]StartingTroopFilter[/i] hides troops above the unlocked tier; [i]StartingChoiceMade[/i] tells you the pick.[/*]
+[*][b]Your own troop-tree progression[/b]: [i]GetKitTroops(culture)[/i] for the tree, [i]IssueKit(troop)[/i] on ServiceEvent [i]promoted[/i], or when the player picks another troop of the same tier.[/*]
+[*][b]Faster or harder ranks[/b]: [i]ServiceXpFilter[/i] (scale by sourceId, or by victim.Tier against the player's rank), [i]PromotionVeto[/i] for your own conditions.[/*]
+[*][b]Earned gear[/b]: [i]IssueItem[/i] for one unlocked item, or [i]WeaponsmithStockFilter[/i] to add it to the weaponsmith's stock; [i]IsStateIssue[/i] tells SaS's items from the player's own.[/*]
+[/list]
+
+[line]
+
+[size=5][b]Setup[/b][/size]
+[b]1. Optional load order[/b] - in your SubModule.xml, so SaS loads first when present:
+[code]<DependedModuleMetadatas>
+  <DependedModuleMetadata id="ServeAsSoldier" order="LoadBeforeThis" optional="true" />
+</DependedModuleMetadatas>[/code]
+
+[b]2. Subscribe once[/b] - events and hooks are static and live for the whole game session, across loads. Hook them once, e.g. in [i]OnBeforeInitialModuleScreenSetAsRoot[/i] (all module DLLs are loaded by then, and it is before character creation, so the starting hooks are in place), guarded by a bool.
+
+[b]3. Check it[/b] - in game, open the developer console (Alt + ~) and type [b]sas.api[/b]: your handlers are listed under each event and hook.
+
+[size=5][b]Reflection example: reading the service (v1)[/b][/size]
+[code]private static bool _sasHooked;
+private static Func<bool>? _sasIsEnlisted;
+private static Func<object?>? _sasGetSnapshot;
+
+internal static void HookSaS()
+{
+    if (_sasHooked)
+        return;
+    _sasHooked = true;
+
+    Type? api = AccessTools.TypeByName("ServeAsSoldier.Compat.SaSPublicApi");
+    if (api == null || (int)api.GetField("ApiVersion")!.GetRawConstantValue()! < 1)
+        return; // SaS not installed or too old
+
+    _sasIsEnlisted = AccessTools.MethodDelegate<Func<bool>>(AccessTools.PropertyGetter(api, "IsPlayerEnlisted"));
+    MethodInfo getSnapshot = AccessTools.Method(api, "GetSnapshot");
+    _sasGetSnapshot = () => getSnapshot.Invoke(null, null);
+
+    api.GetEvent("StateChanged")!.AddEventHandler(null, new Action(OnSaSStateChanged));
+    api.GetEvent("ServiceEvent")!.AddEventHandler(null,
+        new Action<string, string, string, IReadOnlyList<Hero>>(OnSaSServiceEvent));
+}
+
+private static void OnSaSStateChanged()
+{
+    object? snapshot = _sasGetSnapshot?.Invoke();
+    if (snapshot == null)
+        return; // not enlisted
+
+    Type t = snapshot.GetType();
+    Hero? lord = (Hero?)t.GetField("Lord")!.GetValue(snapshot);
+    string rankId = (string)t.GetField("RankId")!.GetValue(snapshot)!;
+    string dutyId = (string)t.GetField("DutyId")!.GetValue(snapshot)!;
+    // ... rebuild your own state here
+}
+
+private static void OnSaSServiceEvent(string eventId, string outcomeId, string summary, IReadOnlyList<Hero> heroes)
+{
+    // eventId / outcomeId: branch on these (stable ids)
+    // summary: localized sentence, ready to show or feed to an LLM
+    // heroes[0]: the lord; further heroes depend on the event (see Event ids)
+}[/code]
+
+You can read snapshot fields by name, as above, or with [i]dynamic[/i].
+
+[size=5][b]Reflection example: an add-on (v2)[/b][/size]
+[code]private static Func<Hero, int, string?>? _sasTryEnlist;
+private static Func<CharacterObject, string?>? _sasIssueKit;
+
+internal static void HookSaSAddOn()
+{
+    Type? api = AccessTools.TypeByName("ServeAsSoldier.Compat.SaSPublicApi");
+    if (api == null || (int)api.GetField("ApiVersion")!.GetRawConstantValue()! < 2)
+        return; // SaS not installed, or older than 1.5.7.9
+
+    // Actions as delegates (one method per name: no overloads).
+    _sasTryEnlist = AccessTools.MethodDelegate<Func<Hero, int, string?>>(AccessTools.Method(api, "TryEnlist"));
+    _sasIssueKit = AccessTools.MethodDelegate<Func<CharacterObject, string?>>(AccessTools.Method(api, "IssueKit"));
+
+    // Only your recruiting office takes recruits: the lord talk is greyed out with your reason.
+    api.GetEvent("EnlistVeto")!.AddEventHandler(null, new Func<Hero, string, string?>(
+        (lord, source) => source == "lord_talk" ? new TextObject("{=my_mod_001}Report to a recruiting office first.").ToString() : null));
+
+    // Double XP for killing troops of tier 4 and up.
+    api.GetEvent("ServiceXpFilter")!.AddEventHandler(null, new Func<int, string, CharacterObject?, int>(
+        (xp, source, victim) => source == "battle_kill" && victim != null && victim.Tier >= 4 ? xp * 2 : xp));
+
+    // Only tier 1 troops on the Experience screen.
+    api.GetEvent("StartingTroopFilter")!.AddEventHandler(null, new Func<CharacterObject, bool>(troop => troop.Tier <= 1));
+}
+
+// From your recruiting office menu:
+internal static void Recruit(Hero lord)
+{
+    string? refused = _sasTryEnlist?.Invoke(lord, 1);   // null: enlisting at rank 1 on the next tick
+    if (refused != null)
+        InformationManager.DisplayMessage(new InformationMessage("Cannot enlist: " + refused));
+}[/code]
+
+[line]
+
+[size=5][b]Tips[/b][/size]
+[list]
+[*]Use [b]IsPlayerEnlisted[/b] / [b]CurrentLord[/b] / [b]HostParty[/b] in per-frame code. Read [b]GetSnapshot()[/b] only on [b]StateChanged[/b].[/*]
+[*]XP and wage changes do not raise [b]StateChanged[/b]. If you show them, poll the snapshot now and then (e.g. on a daily tick), or watch XP grants in [b]ServiceXpFilter[/b] (return the amount unchanged).[/*]
+[*]Never cache SaS state in your save: it is rebuilt from [b]StateChanged[/b] after every load.[/*]
+[*]Bandit-AI mods: skip any party where [b]IsPartyReserved(party)[/b] is true. [i]Bandit Militias Redux[/i] already does this.[/*]
+[*]Add-ons: prefer the actions and hooks over Harmony patches on SaS internals. SaS's internals change between versions; this API does not.[/*]
+[*]Need a new field, event, action or hook? Ask in the Posts tab. Additions raise ApiVersion; nothing existing changes.[/*]
+[/list]
+
+[center][i]Questions or integration requests: Posts tab of the Serve as Soldier page.[/i][/center]

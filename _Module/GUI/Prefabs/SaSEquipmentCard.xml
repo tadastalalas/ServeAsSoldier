@@ -1,0 +1,62 @@
+<Prefab>
+	<Constants>
+		<!-- Root = one SaSEquipmentSelection grid cell (240x500); the card is inset 5 px so cells get a 10 px gutter -->
+		<Constant Name="Cell.Width" Value="240" />
+		<Constant Name="Cell.Height" Value="500" />
+		<Constant Name="Card.Width" Value="230" />
+		<Constant Name="Card.Height" Value="490" />
+		<!-- 1.5x the vanilla InventoryItemTuple image box (Inventory\portrait 128x60, image padding 2) -->
+		<Constant Name="Image.Frame.Width" Value="192" />
+		<Constant Name="Image.Frame.Height" Value="90" />
+		<Constant Name="Image.Padding" Value="2" />
+		<Constant Name="Button.Width" Value="80" />
+		<Constant Name="Button.Height" Value="30" />
+	</Constants>
+	<Window>
+		<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Cell.Width" SuggestedHeight="!Cell.Height">
+			<Children>
+				<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Card.Width" SuggestedHeight="!Card.Height" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="StdAssets\Popup\order_popup_canvas">
+					<Children>
+						<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="!Frame.Overhang" MarginRight="!Frame.Overhang" MarginTop="!Frame.Overhang" MarginBottom="!Frame.Overhang" Sprite="frame_9" DoNotAcceptEvents="true" />
+
+						<!-- Item image -->
+						<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Image.Frame.Width" SuggestedHeight="!Image.Frame.Height" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="24" Sprite="Inventory\portrait" DoNotAcceptEvents="true">
+							<Children>
+								<ImageIdentifierWidget DataSource="{Image}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="!Image.Padding" MarginRight="!Image.Padding" MarginTop="!Image.Padding" MarginBottom="!Image.Padding" ImageId="@Id" AdditionalArgs="@AdditionalArgs" TextureProviderName="@TextureProviderName" LoadingIconWidget="LoadingIconWidget">
+									<Children>
+										<Standard.CircleLoadingWidget Id="LoadingIconWidget" HorizontalAlignment="Center" VerticalAlignment="Center" />
+									</Children>
+								</ImageIdentifierWidget>
+							</Children>
+						</Widget>
+
+						<!-- Name: up to two wrapped lines, overflow clipped -->
+						<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="206" SuggestedHeight="44" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="118" ClipContents="true" DoNotAcceptEvents="true">
+							<Children>
+								<RichTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Top" Brush="Recruitment.Popup.Title.Text" Brush.FontSize="18" Brush.TextHorizontalAlignment="Center" Text="@ItemName" />
+							</Children>
+						</Widget>
+
+						<!-- Stats: clipped so long weapon lists never run into the buttons -->
+						<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="206" SuggestedHeight="268" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="166" ClipContents="true">
+							<Children>
+								<InventoryTooltipInnerContent Parameter.ItemFlagsDataSource="{ItemFlagList}" Parameter.PropertiesDataSource="{ItemProperties}" HorizontalAlignment="Center" VerticalAlignment="Top" />
+							</Children>
+						</Widget>
+
+						<ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Button.Width" SuggestedHeight="!Button.Height" HorizontalAlignment="Left" VerticalAlignment="Bottom" MarginLeft="18" MarginBottom="16" Brush="ButtonBrush1" Command.Click="Apply" IsEnabled="@CanSelect">
+							<Children>
+								<RichTextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="OverlayPopup.ButtonText" Brush.FontSize="18" Text="@SelectText" />
+							</Children>
+						</ButtonWidget>
+						<ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Button.Width" SuggestedHeight="!Button.Height" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginRight="18" MarginBottom="16" Brush="ButtonBrush2" Command.Click="Preview">
+							<Children>
+								<RichTextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="OverlayPopup.ButtonText" Brush.FontSize="18" Text="@PreviewText" />
+							</Children>
+						</ButtonWidget>
+					</Children>
+				</Widget>
+			</Children>
+		</Widget>
+	</Window>
+</Prefab>

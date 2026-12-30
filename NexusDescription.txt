@@ -1,0 +1,253 @@
+[center][size=4][color=#93c47d]Enlist[/color] in a lord's party as a [color=#93c47d]common soldier[/color].[/size]
+[size=4]Rise from [color=#93c47d]Private[/color] to [color=#93c47d]Champion[/color]. Earn your pay, your gear and your lord's trust.[/size]
+[size=4]Retire with honour, become a [color=#93c47d]vassal[/color] - or [color=#93c47d]desert[/color] and hope you are not caught.[/size]
+
+[color=#93c47d][size=3]Supported game versions: 1.5.7. And legacy 1.4.8, 1.3.15, 1.2.12.[/size][/color]
+
+[img]https://i.ibb.co/Xfc7wWpG/Nexus-Description-Logo.jpg[/img]
+
+[i][color=#6d9eeb](Original mod by LL Muse & [url=https://www.nexusmods.com/profile/SlyDevilicious]Sly[/url]. Now maintained by [url=https://www.nexusmods.com/profile/TadasTheLithuanian]TadasTheLithuanian[/url])[/color][/i][/center]
+
+[color=#ffff00][size=4]Why this mod exists[/size][/color]
+   In the unmodded game you are a commander from the first day. You can't start at the bottom and work your way up.
+
+[color=#e06666]   You can join a kingdom only as a mercenary or a vassal, and always as the leader of your own party.[/color]
+[color=#ea9999]   No lord takes you in as a soldier. You can ride in his army, but never in his ranks.[/color]
+[color=#e06666]   You recruit, feed and pay your own men from the start, even if all you want is to fight.[/color]
+[color=#ea9999]   Nobody gives you gear, a duty or a promotion. You buy everything yourself.[/color]
+
+[color=#93c47d][size=4]   This mod changes all of that.[/size][/color]
+
+   You march with a lord and fight in his battle line. He feeds you, pays you and gives you gear. [color=#93c47d]What you become is up to you[/color]: a loyal officer, a rich veteran, a lord with your own castle, or a deserter on the run.
+
+[color=#ffff00][size=4]Quick answers[/size][/color]
+   This mod is [color=#93c47d]plug and play[/color]: install it together with Harmony and play.
+
+[color=#6fa8dc]   Do I have to configure something? [/color][color=#93c47d]No.[/color] The default settings are ready to play. Change them only if you want to.
+[color=#6fa8dc]   Can I add it to an ongoing save? [/color][color=#93c47d]Yes, anytime.[/color] You don't need a new campaign.
+[color=#6fa8dc]   Will it break my save? [/color][color=#93c47d]No.[/color] It stores your service in your save, so [color=#e06666]leave the service before you remove the mod[/color].
+[color=#6fa8dc]   Does it work without other mods or War Sails? [/color][color=#93c47d]Yes.[/color] It only needs Harmony.
+[color=#6fa8dc]   Will it work with that other mod? [/color][color=#93c47d]Most likely yes.[/color] Only big overhauls with [color=#e06666]their own enlistment[/color] get in its way, see Compatibility. If you see something strange with another mod, tell me.
+[color=#6fa8dc]   How do I enlist? [/color]Talk to a lord who leads a party and belongs to a kingdom, and ask him to take you in. [color=#e06666]You must not belong to a kingdom yourself.[/color] Leaders of mercenary clans and other minor factions can't take you in.
+[color=#6fa8dc]   What happens to my own troops? [/color]Below officer rank [color=#e06666]your regular troops join the lord's party for good[/color], you don't get them back. Your companions and family stay with you.
+[color=#6fa8dc]   What happens to my own gear? [/color]Your inventory waits for you in the baggage train, and what you wore stays with you. [color=#e06666]If you desert or lose your lord, the baggage is lost.[/color]
+
+[color=#ffff00][size=4]What's new in v1.5.7.10 (since v1.5.7.9)[/size][/color]
+[color=#ffd966]   New setting: turn off the kingdom and troop screens at the end of character creation.[/color]
+[color=#93c47d]   This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files".[/color]
+[color=#ffd966]   Harmony 2.4.3 or newer is now required.[/color]
+[color=#93c47d]   Fixed: the illegal poachers battle crashed with Procedural Scenes.[/color]
+
+[color=#ffff00][size=4]Features[/size][/color]
+   Everything below is part of the mod from the start. Under Settings you can [color=#e06666]turn off[/color] the Allegiance and Experience screens at the end of character creation, each random event and the training of your own troops.
+
+[color=#6fa8dc][size=3]Enlist with a lord[/size][/color]
+[color=#ffd966]   He greets you by the rank you would join at and offers you pay for a term.[/color]
+[color=#93c47d]   Bargain for more in 3 rounds, with Charm, Trade, Leadership, Tactics or Roguery. The sooner he agrees, the bigger the raise.[/color]
+[color=#ffd966]   A high crime rating or a bad relation with him keeps you out.[/color]
+[color=#93c47d]   You carry his banner and share his wars, also against rebels and minor factions.[/color]
+
+[color=#6fa8dc][size=3]Allegiance and Experience screens[/size][/color]
+[color=#ffd966]   At the end of character creation, in Sandbox or Story mode, pick a kingdom and one of its troops.[/color]
+[color=#93c47d]   You start with the combat skills of that troop and can join that kingdom at its rank. To enlist, talk to one of its lords.[/color]
+
+[color=#6fa8dc][size=3]Rise through 7 ranks[/size][/color]
+[color=#ffd966]   Private, Soldier, Corporal, Sergeant, Veteran, Captain, Champion.[/color]
+[color=#93c47d]   You earn service XP every day, and more from battles, kills, tournaments, duties and random events.[/color]
+[color=#ffd966]   Rank 3: visit settlements and ride out as bait. Rank 4: your first companion, and raids on villagers. Rank 5: raids on caravans.[/color]
+[color=#93c47d]   Rank 6: you are an officer. You command a formation, keep your own troops and take the helm at sea. For this, your lord has to trust you.[/color]
+[color=#ffd966]   A senior soldier hands you your promotion, from officer rank the lord does it himself.[/color]
+
+[color=#6fa8dc][size=3]Fight as a common soldier[/size][/color]
+[color=#ffd966]   You stand in your own troop formation, led by its captain. Your lord's orders come with his portrait, his horn and his voice.[/color]
+[color=#93c47d]   Before a battle you can wait in reserve, or defect to the enemy. Your old lord will remember it.[/color]
+[color=#ffd966]   Loot and prisoners of his battles go to him, not to you. You are paid for your work instead.[/color]
+[color=#93c47d]   After the battle, the results window shows what you gained: XP, renown, reputation and kill pay.[/color]
+
+[color=#6fa8dc][size=3]Earn your pay[/size][/color]
+[color=#ffd966]   Your wage is 12 gold a day for each rank, paid by the lord's clan. He feeds you and your men, too.[/color]
+[color=#93c47d]   Every enemy you knock down earns gold, more for each further kill and for heroes. [color=#e06666]You get it only if your side wins.[/color][/color]
+[color=#ffd966]   If his clan is broke, [color=#e06666]nobody pays you[/color].[/color]
+
+[color=#6fa8dc][size=3]Get your gear from the weaponsmith[/size][/color]
+[color=#ffd966]   When you enlist, you get the kit of a troop of your rank.[/color]
+[color=#93c47d]   The weaponsmith gives out what the troops of your rank wear. Pick any branch and switch whenever you like, for your companions, too.[/color]
+[color=#ffd966]   As a Champion you can choose from every troop of the culture, and from noble gear.[/color]
+[color=#93c47d]   When the lord releases you, or you retire or become a vassal, your baggage comes back. If you retire, you also keep the gear he gave you.[/color]
+[color=#ffd966]   Officers can take their belongings back early.[/color]
+
+[color=#6fa8dc][size=3]Live in the camp[/size][/color]
+[color=#ffd966]   Talk to your lord about news and orders, train in the arena, join tournaments, hand over prisoners and look at your service record.[/color]
+[color=#93c47d]   From rank 3 you can enter the town, castle or village your lord is in, with its normal menus.[/color]
+[color=#ffd966]   While he stays there, you and your companions recover smithing stamina.[/color]
+[color=#93c47d]   Buy a wanderer in the tavern a few drinks, and he will like you more.[/color]
+
+[color=#6fa8dc][size=3]Take on a duty[/size][/color]
+[color=#ffd966]   Grunt work, guard duty, cook, artisan, diplomat and more: each one trains its own skills every day.[/color]
+[color=#93c47d]   Scout, Quartermaster, Surgeon and Engineer need a free seat and more skill than the lord has. War Sails adds First Mate and Navigator.[/color]
+[color=#ffd966]   Sergeants drill the troops, Strategists advise the lord, and Surgeons can bandage a wounded hero they talk to.[/color]
+
+[color=#6fa8dc][size=3]Ride out on your own[/size][/color]
+[color=#ffd966]   Be the bait: from rank 3, ride to the nearest bandits and lead them back to your lord. Your Tactics decides if you get hurt.[/color]
+[color=#93c47d]   Lead a cavalry sortie: take the lord's riders against enemy villagers, and later against caravans. The loot goes to him.[/color]
+
+[color=#6fa8dc][size=3]Live through 7 random events[/size][/color]
+[color=#ffd966]   A bandit ambush, rival gangs, a town robber, deserters who squeeze a village, poachers, recruits to train, and an orphan in a raided village whom you can adopt.[/color]
+[color=#93c47d]   Some of them end in a fight, some you can settle with words.[/color]
+[color=#ffd966]   Each event can be turned off, and you can change how often it happens.[/color]
+
+[color=#6fa8dc][size=3]Train in the arena[/size][/color]
+[color=#ffd966]   Once a day, fight your comrades in a town arena with practice weapons: melee, bow, crossbow, mounted or throwing.[/color]
+[color=#93c47d]   You choose the order your opponents come in. With some luck you even gain a focus or an attribute point.[/color]
+[color=#ffd966]   Not enlisted? Your own party can train there for a fee.[/color]
+
+[color=#6fa8dc][size=3]Bring your companions[/size][/color]
+[color=#ffd966]   You can have 1 at rank 4, 2 at rank 5, and as many as your clan allows from officer rank.[/color]
+[color=#93c47d]   Hire free wanderers, buy them out from other lords, or talk prisoners into joining you.[/color]
+[color=#ffd966]   They fight at your side.[/color]
+
+[color=#6fa8dc][size=3]Earn a reputation[/size][/color]
+[color=#ffd966]   Your lord and his kingdom each have their own opinion of you: Unknown, Known, Trusted, Valued or Favoured.[/color]
+[color=#93c47d]   Your lord values hard fights, fallen enemy lords and won battles. The kingdom notices you only from rank 4.[/color]
+[color=#ffd966]   Return to the same lord and you get back the rank and XP you left with. Another lord of his kingdom takes you in by your standing there.[/color]
+
+[color=#6fa8dc][size=3]Lords remember you[/size][/color]
+[color=#ffd966]   A lord you once served greets you by how you parted: retired, released, deserted, jailed, defected or captured.[/color]
+[color=#93c47d]   Deserters and defectors serve their next term on probation.[/color]
+[color=#ffd966]   You or your lord were captured? Rejoin him within 30 days and your term goes on, or join another lord of his kingdom one rank lower.[/color]
+
+[color=#6fa8dc][size=3]Serve your term, or leave early[/size][/color]
+[color=#ffd966]   A term lasts 84 days. After that, stay for a bonus, retire with your gear, or take your time to decide.[/color]
+[color=#93c47d]   You want to go earlier? After 14 days you can ask for leave. Soldiers buy out the rest of their term, officers lose some relation.[/color]
+[color=#ffd966]   Once per term you can try to talk your way out.[/color]
+
+[color=#6fa8dc][size=3]Desert[/size][/color]
+[color=#ffd966]   Your chance to escape depends on Roguery, Scouting, Riding and the night.[/color]
+[color=#93c47d]   Caught the first time, you can plead for mercy. Caught again, or on probation, [color=#e06666]you go to jail[/color].[/color]
+[color=#ffd966]   In battle, "Abandon Party" always gets you away, but [color=#e06666]as a deserter[/color].[/color]
+
+[color=#6fa8dc][size=3]Become a vassal[/size][/color]
+[color=#ffd966]   At the highest rank, Valued by the kingdom and Favoured by your lord, the ruler offers you a place among his lords.[/color]
+[color=#93c47d]   Swear the oath of his realm, as in the base game, and you receive a spare castle of his own clan or at least 40,000 gold.[/color]
+
+[color=#6fa8dc][size=3]Raise a fallen lord[/size][/color]
+[color=#ffd966]   A lord you served lost his party and sits in a settlement? If he trusts you and his clan can afford it, talk him into raising a new one.[/color]
+[color=#93c47d]   Then enlist with him again.[/color]
+
+[color=#6fa8dc][size=3]Heal faster[/size][/color]
+[color=#ffd966]   You and your companions heal about 30 HP a day, and up to about 100 with high Medicine.[/color]
+[color=#93c47d]   In a settlement it is 3 times as fast.[/color]
+
+[color=#6fa8dc][size=3]Perks for soldiers[/size][/color]
+[color=#ffd966]   33 perks get an extra effect that helps only while you are enlisted. The perk's tooltip tells you which.[/color]
+[color=#93c47d]   If one perk of a pair has an effect, the other one has one, too, so neither is the wrong choice.[/color]
+[color=#ffd966]   A chat line names each effect when it applies, for example "Show of Strength: +0.3 renown".[/color]
+
+[color=#6fa8dc][size=3]Serve at sea[/size][/color]
+[color=#ffd966]   With War Sails, you fight on your lord's ships and join his raids from the sea.[/color]
+[color=#93c47d]   Below officer rank the game steers your ship.[/color]
+
+[center][color=#6fa8dc][size=4]Additional languages included (no extra file needed)[/size][/color]
+Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日本語, 한국어, Polski, Русский, Español (LA), Türkçe
+简体中文 and 繁體中文 by [url=https://www.nexusmods.com/profile/Cartoonist57]Cartoonist57[/url], the others using AI translation.
+Want to translate or fix a translation? [color=#93c47d]You have the permission[/color].[/center]
+
+[color=#ffff00][size=4]Settings[/size][/color]
+   You can play without touching any of these.
+
+[color=#6fa8dc]New game[/color]
+[color=#ffd966]   Allegiance and Experience screens[/color] - default [color=#6aa84f]on[/color] (off = no kingdom and troop screens at the end of character creation)
+
+[color=#6fa8dc]Ranks[/color]
+[color=#ffd966]   Daily XP[/color] - default [color=#93c47d]32[/color]
+[color=#ffd966]   XP needed for each rank[/color] - default [color=#93c47d]1840 / 3750 / 6230 / 9870 / 14780 / 20940 / 27310[/color]
+
+[color=#6fa8dc]Random events[/color]
+[color=#ffd966]   Bandit ambush[/color] - default [color=#6aa84f]on[/color], chance [color=#93c47d]1 in 2500[/color] every hour
+[color=#ffd966]   Rival gang[/color], [color=#ffd966]Town robber[/color], [color=#ffd966]Train the recruits[/color] - default [color=#6aa84f]on[/color], chance [color=#93c47d]5%[/color] per town entry
+[color=#ffd966]   Extortion by deserters[/color] - default [color=#6aa84f]on[/color], chance [color=#93c47d]5%[/color] per village entry
+[color=#ffd966]   Illegal poachers[/color] - default [color=#6aa84f]on[/color], chance [color=#93c47d]2%[/color] per village entry
+[color=#ffd966]   Abandoned orphan[/color] - default [color=#6aa84f]on[/color], chance [color=#93c47d]10%[/color] per village raid by the lord
+[color=#ffd966]   Retreat from random event battles[/color] - default [color=#6aa84f]on[/color]
+
+[color=#6fa8dc]Battles and gear[/color]
+[color=#ffd966]   Renown and influence from your lord's battles[/color] - default [color=#e06666]off[/color] (on = you also get what the base game gives for a won battle; the renown for your kills is always yours)
+[color=#ffd966]   Renown and influence from your own fights[/color] - default [color=#e06666]off[/color] (the same for cavalry sorties and the fights of some random events)
+[color=#ffd966]   Several shields from the weaponsmith[/color] - default [color=#e06666]off[/color] (off = one shield, as in the base game)
+
+[color=#6fa8dc]Other[/color]
+[color=#ffd966]   Train your troops (while not enlisted)[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Perk messages[/color] - default [color=#6aa84f]on[/color] (chat line when a perk's soldier effect is applied)
+[color=#ffd966]   Time trace log[/color] - default [color=#e06666]off[/color] (large log, for time / pause bug reports)
+[color=#ffd966]   Logging for debugging[/color] - default [color=#e06666]off[/color]
+
+[color=#6fa8dc]   Where:[/color] open [color=#ffd966]Modules[/color]\[color=#f1c232]ServeAsSoldier[/color]\[color=#ffd966]Settings.xml[/color] in any text editor. The file is read every time a campaign is started or loaded. No Mod Configuration Menu needed.
+[color=#6fa8dc]   Balance: [/color][color=#ffd966]Modules[/color]\[color=#f1c232]ServeAsSoldier[/color]\[color=#ffd966]ModuleData[/color]\[color=#ffd966]SaS_Balance.xml[/color] holds wages, rewards, ranks and almost every other number, with comments.
+[color=#6fa8dc]   Updating:[/color] keep a copy of the files you edited, the new version brings its own.
+
+[color=#ffff00][size=4]Game versions[/size][/color]
+[color=#93c47d]   1.5.7[/color]. For 1.4.8, use the last version for it under "Old files". Also legacy downloads: 1.3.15, 1.2.12.
+   War Sails is optional.
+
+[color=#ffff00][size=4]Compatibility[/size][/color]
+   Can be added [color=#93c47d]anytime[/color]. [color=#e06666]Leave the service before removing it.[/color]
+   Saves made with the 1.3.x versions of the mod [color=#e06666]do not load[/color], start a new game.
+   Uses Harmony patches for battles, menus, the map and talks. The healing, wage and sea-raid rules are [color=#93c47d]added on top of the game's own rules[/color].
+   Works with War Sails, [url=https://www.patreon.com/ArtemOfficial/posts/artems-nostalgic-144672887]Artem's Nostalgic Conversations[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2849]Better Time[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/9064]Bandit Militias Redux[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/355]RTS Camera (War Sails Compatible)[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/791]Realistic Battle Mod[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/4633]Immersive Battlefields[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/12218]Battle Boosts[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/9587]All Heroes Are Visible In Battle[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/6501]Reinforcement System[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11459]Arena Overhaul Redux[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/4318]Better Smithing Continued[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2969]Fourberie (Cunning)[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/10609]Bellum Civile[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/8600]Nobles and Wanderers in AI Parties[/url] and [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/5157]Education[/url].
+[color=#e06666]   Not compatible with[/color] these overhauls, they have their own enlistment: [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/6724]Eastern Europe 1259[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2907]Realm of Thrones[/url], [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/8417]Shokuho[/url], [url=https://www.moddb.com/mods/the-old-realms]The Old Realms[/url].
+
+[color=#ffff00][size=4]Requirements[/size][/color]
+[color=#e06666]   Required: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url], version 2.4.3 or newer
+
+[color=#ffff00][size=4]Installation[/size][/color]
+   Updating? [color=#e06666]Delete the old mod folder first[/color], never overwrite it.
+   Advisable to use [color=#ffd966]7zip[/color] to extract archive.
+   Put it in [color=#ffd966]Mount & Blade II Bannerlord[/color]\[color=#f1c232]Modules[/color] folder.
+   Enable the mod in the launcher. [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] must be above it.
+
+[color=#ffff00][size=4]Found a problem?[/size][/color]
+   Generate a crash report link using [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] mod. How to do that the mini guide is here: [url=http://bannerlordmodding.lt/guides/how_to_report_a_crash/]How To Report A Crash[/url]
+   Stuck somewhere? The [color=#b6d7a8]sas.*[/color] commands in the developer console can help you out. [color=#ffd966]ConsoleCommands.txt[/color] in the mod folder explains each one.
+   Set [color=#ffd966]LoggingEnabled[/color] to [color=#6aa84f]true[/color] in [color=#ffd966]Modules[/color]\[color=#f1c232]ServeAsSoldier[/color]\[color=#ffd966]Settings.xml[/color], [color=#f6b26b]repeat the problem[/color], then attach the file from [color=#ffd966]Modules[/color]\[color=#f1c232]ServeAsSoldier[/color]\[color=#ffd966]logs[/color] to your [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] crash report.
+   Report it in the [url=https://discord.gg/Ux2SVrAsbG]Eagle Rising[/url] or [url=https://discord.gg/NwS7yQgxvu]TadasTheLithuanian Hub[/url] discord.
+
+[color=#ffff00][size=4]For mod authors[/size][/color]
+   Serve as Soldier has a [color=#93c47d]public API[/color] for other mods: AI dialogue, journals, companion or UI mods, and add-on mods built on it. You reach it by reflection, so your mod keeps working without mine.
+   Everything is in [color=#ffe599]ServeAsSoldier.Compat[/color].[color=#f1c232]SaSPublicApi[/color], a public static class. Find it by its type name, never by the name of the DLL.
+   Calls may be added, but none is ever renamed or removed, and no call throws an error into your mod.
+
+[color=#6fa8dc][size=3]See how the player serves[/size][/color]
+[color=#b6d7a8]   IsPlayerEnlisted[/color], [color=#b6d7a8]CurrentLord[/color], [color=#b6d7a8]HostParty[/color] - is he serving, whom, and in which party.
+[color=#b6d7a8]   GetSnapshot()[/color] - rank, XP, wage, duty, days served and term left in one read.
+[color=#b6d7a8]   StateChanged[/color] - an event when he enlists or leaves, or his rank or duty changes.
+[color=#b6d7a8]   ServiceEvent[/color] - an event for promotions, how a service ended and how a random event went, with one readable sentence for AI mods.
+
+[color=#6fa8dc][size=3]Change his service[/size][/color]
+[color=#b6d7a8]   TryEnlist[/color], [color=#b6d7a8]TryEndService[/color] - start or end a service.
+[color=#b6d7a8]   AddServiceXp[/color], [color=#b6d7a8]SetRank[/color] - give him XP or a rank. His reputation can be changed, too.
+[color=#b6d7a8]   IssueKit[/color], [color=#b6d7a8]IssueItem[/color] - hand out a troop's kit or a single item.
+   All of them run through the mod's own code, and tell you why if they refuse.
+
+[color=#6fa8dc][size=3]Change what the mod decides[/size][/color]
+   Hooks let you adjust who may enlist, the joining rank and kit, every XP grant, promotions, the weaponsmith's stock, and the kingdoms and troops to start with.
+   You don't have to patch anything. A hook that throws is switched off and logged.
+
+[color=#6fa8dc][size=3]Test your mod[/size][/color]
+[color=#b6d7a8]   sas.status[/color], [color=#b6d7a8]sas.enlist[/color], [color=#b6d7a8]sas.promote[/color], [color=#b6d7a8]sas.event[/color] and more - console commands that put you into the situation you need.
+[color=#b6d7a8]   sas.api[/color] - shows which mods are hooked in.
+
+[color=#6fa8dc]   Full guide with code to copy: [/color]in the Articles tab of this page. If something is missing, just tell me on [url=https://discord.gg/NwS7yQgxvu]Discord[/url] or by Nexus private message.
+
+[color=#a4c2f4]General Credits:[/color]
+   Thanks to LL Muse, the original creator of Serve as Soldier, and to [url=https://www.nexusmods.com/profile/SlyDevilicious]Sly[/url], who continued it.
+[i]   "All of the code in this mod was written by me. None of the code from the 1.6.0 Freelancer was used, as that mod's author wished. Serve as Soldier is a separate mod with its own features, even though the idea of serving as a soldier is the same." (LL Muse) - [color=#6fa8dc]since then, the code has been completely refactored[/color].[/i]
+   Thanks to Taragoth for [url=https://www.nexusmods.com/mbwarband/mods/3520]Freelancer 1.5[/url] for Warband, and to [url=https://www.nexusmods.com/mountandblade2bannerlord/users/43085797]BlocTheWorker[/url] for [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2831]Freelancer[/url] for Bannerlord. They pioneered the idea.
+   Thanks to [url=https://next.nexusmods.com/profile/LesserScholar]Lesser Scholar[/url], who made the extensive [url=https://www.youtube.com/watch?v=tOziMRXJ7tM&list=PLzebdAxJeltRwfJ8jzsNolgHkRvLjoCRC]Artisan Workshop Mod Tutorial[/url].
+   Thanks to [url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
+   Thanks to the Mount & Blade Modding community and its [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
+
+[color=#a4c2f4]Source On GitHub: [/color][url=https://github.com/tadastalalas/ServeAsSoldier]https://github.com/tadastalalas/ServeAsSoldier[/url]
+[color=#a4c2f4]Issues, Suggestions & Other Miscellaneous: [/color][url=https://discord.gg/NwS7yQgxvu]https://discord.gg/NwS7yQgxvu[/url]
+[color=#a4c2f4]Comprehensive Bannerlord Modding Guide: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11354]Vanilla Plus Proper Modding Notes[/url]
+[color=#a4c2f4]Other Mods: [/color][url=https://www.nexusmods.com/profile/TadasTheLithuanian/mods]TadasTheLithuanian Nexus Profile[/url]
+[color=#a4c2f4]Support Me On: [/color][url=https://ko-fi.com/tadasthelithuanian]https://ko-fi.com/tadasthelithuanian[/url][color=#a4c2f4] or [/color][url=https://paypal.me/tadastalalas]https://paypal.me/tadastalalas[/url]

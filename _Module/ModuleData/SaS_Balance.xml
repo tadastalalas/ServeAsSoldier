@@ -1,0 +1,721 @@
+<?xml version="1.0"?>
+<Balance xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <!--
+        SERVE AS SOLDIER: GAMEPLAY BALANCE
+
+        HOW TO EDIT
+          - Edit the copy in <game>\Modules\ServeAsSoldier\ModuleData\SaS_Balance.xml.
+          - Updating the mod replaces this file: keep a copy of your changes.
+          - Changes count from the next time you load a save or start a campaign (no need to restart the game).
+          - Delete a line to get its default back (the value shipped here).
+          - Decimals take a dot: 0.25, not 0,25.
+          - On/off switches, random-event chances and the rank XP table (Level1XP to Level7XP) are in Settings.xml.
+
+        HOW TO READ THE NUMBERS
+          "1 in N" chance   N = 100 is 1 %, N = 250 is 0.4 %, N = 1000 is 0.1 %.  Bigger N = rarer.  Smaller N = more often.
+          percent           0 to 100.
+          ratio             0 to 1. 0.25 = a quarter, 0.5 = half.
+          factor            a multiplier. 1 = no change, 2 = double, 0.5 = half, 1.2 = +20 %.
+          divisor           the result is divided by it. Bigger divisor = smaller result.
+          random A to B     a random whole number, chosen each time.
+
+        WORDS USED BELOW
+          rank (tier)   your rank as a soldier: 1 (recruit) to MaxTier.
+          service XP    the mod's own XP that raises your rank. It does not raise your reputation.
+                        XP needed by default: rank 2 = 1841, rank 3 = 3751, rank 4 = 6231, rank 5 = 9871, rank 6 = 14781, rank 7 = 20941.
+          reputation    the mod's own standing with a lord or a kingdom, 0 to 1000 (see REPUTATION). Not the normal relation.
+          relation      the normal game relation with a character (-100 to 100).
+          wage days     5 wage days = 5 x your current daily wage.
+          distance      distance on the campaign map. Hours and days are game time.
+          the lord      the lord you serve.
+    -->
+
+    <!-- ═══ RANKS & PRIVILEGES ═════════════════════════════════════════════════
+         The rank you need before a camp option opens (below it the option is greyed out). Lower = sooner. Duty ranks: see DUTIES. -->
+    <!-- Officer rank: you command a group of soldiers in battle, may recruit troops in towns and villages, and keep your clan's full companion limit. -->
+    <OfficerTier>6</OfficerTier>
+    <!-- Highest rank. 7 at most (the XP table has 7 levels). -->
+    <MaxTier>7</MaxTier>
+    <!-- "Visit" the town, castle or village where the lord stops. -->
+    <VisitSettlementMinTier>3</VisitSettlementMinTier>
+    <!-- "Ride out as bait for bandits" (see BAIT RUN). -->
+    <BaitMinTier>3</BaitMinTier>
+    <!-- "Attack enemy villagers" / "Attack the enemy caravan" with the lord's horsemen (see CAVALRY SORTIES). -->
+    <CavalryVillagerMinTier>4</CavalryVillagerMinTier>
+    <CavalryCaravanMinTier>5</CavalryCaravanMinTier>
+    <!-- Companions you may keep before officer rank (you pay their wages). Never more than your clan's limit.
+         At rank CompanionMinTier you get CompanionsPerTier companions; every rank above it adds CompanionsPerTier more.
+         Defaults: rank 4 = 1 companion, rank 5 = 2. -->
+    <CompanionMinTier>4</CompanionMinTier>
+    <CompanionsPerTier>1</CompanionsPerTier>
+
+    <!-- ═══ ENLISTING ══════════════════════════════════════════════════════════ -->
+    <!-- A lord refuses you if your crime rating with his faction is above this. Higher = lords forgive more. -->
+    <EnlistMaxCrimeRating>30</EnlistMaxCrimeRating>
+    <!-- A lord refuses you if your relation with him is this or lower. Lower = lords forgive more. -->
+    <EnlistMinRelation>-10</EnlistMinRelation>
+    <!-- Your starting rank when you join comes from your reputation (see REPUTATION). -->
+    <!-- Each promotion gives you (new rank x this) relation with the lord. Example: promoted to rank 4 = +8 relation. -->
+    <EnlistPromotionRelationPerTier>2</EnlistPromotionRelationPerTier>
+    <!-- Coming back to a lord you served before: he greets you based on how your last service ended.
+         He also remarks on the time away if it was shorter than ReturnShortAbsenceDays days, or ReturnLongAbsenceDays days or longer (84 days = one game year). -->
+    <ReturnShortAbsenceDays>7</ReturnShortAbsenceDays>
+    <ReturnLongAbsenceDays>84</ReturnLongAbsenceDays>
+    <!-- After you retire from a lord, you may bargain over pay once more when you enlist with him again, from this many days after retiring.
+         Deserters and defectors never get to bargain. They are taken back on probation for their first term: caught deserting again = jail, no plea. -->
+    <ReturnBargainMinDays>30</ReturnBargainMinDays>
+    <!-- Coming back to a lord at the rank you left him at (not as a deserter, from his jail or after defecting): you get back this percent (0 to 100)
+         of the XP you had earned toward your next rank. 100 = all of it, 0 = you start at the bottom of the rank. Also used by a transfer (below) that costs no rank. -->
+    <ReturnXpKeptPercent>100</ReturnXpKeptPercent>
+    <!-- When your service ends because your lord was captured, you were captured, or your lord lost his party:
+         enlist with the same lord again within ResumeServiceDays days and you pick up the same term: the days left of it, your pay raise, your leave plea,
+         probation and pardons stay as they were. Only days on which you are free and he leads a party in a kingdom count toward the limit, so waiting for
+         him while he is a prisoner or has no party costs you nothing. The days away are not paid, give no XP and do not count as service.
+         In those cases, and when your lord dies or his clan leaves the kingdom: within ResumeServiceDays days of your own freedom, another lord of the
+         same kingdom takes you in at the rank you held minus TransferRankLoss (never below rank 1, never below what your reputation earns anyway).
+         An officer rank (6 and up) that way also needs Trusted reputation with the new lord. Example: a Corporal (rank 3) whose lord was captured joins
+         another lord of the kingdom as a Soldier (rank 2). TransferRankLoss 0 = same rank, and the XP toward the next rank comes along too.
+         ResumeServiceDays 0 = picking up the term and transfers are both off. -->
+    <ResumeServiceDays>30</ResumeServiceDays>
+    <TransferRankLoss>1</TransferRankLoss>
+    <!-- Starting the game as a soldier (character creation): renown = (tier of the troop you picked - StartRenownAboveTier) x StartRenownPerTier, if above 0.
+         Example with defaults: a tier 6 troop = (6 - 4) x 50 = 100 renown. -->
+    <StartRenownAboveTier>4</StartRenownAboveTier>
+    <StartRenownPerTier>50</StartRenownPerTier>
+
+    <!-- ═══ PAY ═══════════════════════════════════════════════════════════════ -->
+    <!-- Daily wage = your rank x this. Defaults: rank 1 = 12, rank 7 = 84 denars. Paid by the lord's clan; nothing on days it cannot pay.
+         The wage is also the unit for most rewards and fines in this file ("wage days"), so raising it raises those too. -->
+    <WagePerTier>12</WagePerTier>
+    <!-- KILL PAY: gold for every enemy you kill or knock out yourself in the lord's battles.
+         Paid only if the lord's side wins, by the lord's clan (nothing if it cannot pay it all).
+           a soldier:             his tier (at least 1) x KillGoldPerTier
+           a lord or wanderer:    his clan tier (at least 1) x KillGoldPerTier x KillGoldHeroFactor
+           every kill also adds:  KillGoldStep x your earlier kills in that battle (your 5th kill: + 4 x 4 = 16)
+         Higher numbers = more gold. KillGoldPerTier also sets the gold per opponent in "Train with the troops". -->
+    <KillGoldPerTier>12</KillGoldPerTier>
+    <KillGoldStep>4</KillGoldStep>
+    <KillGoldHeroFactor>3</KillGoldHeroFactor>
+    <!-- With at least this many kills, the kill pay is handed over in person (by the lord's best soldier; from officer rank by the lord himself), with lord reputation (see REPUTATION);
+         even when his clan cannot pay it. With fewer kills it is paid at once, without reputation. -->
+    <KillPayConversationMinKills>10</KillPayConversationMinKills>
+    <!-- PAY BARGAINING: the first time you enlist with each lord (one try; accepting standard pay uses it up) and every time you re-enlist.
+         It is a persuasion talk of three rounds (see PERSUASION TALKS). Good relation with the lord gives you a head start.
+         The sooner you convince him, the bigger the raise: round 1 = the top of the raise range, round 2 = the middle, round 3 = the bottom.
+         Not convinced: you can still take the standard pay. -->
+    <!-- From this rank the lord treats you as a veteran (normal arguments). Below it every argument is one step harder; from officer rank one step easier.
+         The rank used is your joining rank (first enlistment) or your current rank (re-enlistment). -->
+    <BargainVeteranMinTier>3</BargainVeteranMinTier>
+    <!-- Progress needed to convince the lord. Higher = harder. -->
+    <BargainPersuasionGoal>2</BargainPersuasionGoal>
+    <!-- How hard each argument is (values: see PERSUASION TALKS). -->
+    <BargainPersuasionDifficulty>Medium</BargainPersuasionDifficulty>
+    <!-- If the lord's clan leader has less gold than this, he pleads empty coffers. -->
+    <BargainPoorPurseGold>20000</BargainPoorPurseGold>
+    <!-- The raise, in percent of your rank's normal wage: soldiers BargainRaiseMinPercent to BargainRaiseMaxPercent,
+         officers BargainOfficerRaiseMinPercent to BargainOfficerRaiseMaxPercent. Higher = bigger raise. -->
+    <BargainRaiseMinPercent>5</BargainRaiseMinPercent>
+    <BargainRaiseMaxPercent>8</BargainRaiseMaxPercent>
+    <BargainOfficerRaiseMinPercent>8</BargainOfficerRaiseMinPercent>
+    <BargainOfficerRaiseMaxPercent>12</BargainOfficerRaiseMaxPercent>
+    <!-- The raise is at least this many denars a day (or your rank number, if that is lower). Paid by the lord's clan until the term ends. -->
+    <BargainRaiseMinGold>2</BargainRaiseMinGold>
+    <!-- Relation lost with the lord when he is not convinced. -->
+    <BargainFailRelation>-2</BargainFailRelation>
+    <!-- Relation lost with the lord when you blunder (a critical failure). -->
+    <BargainBlunderRelation>-5</BargainBlunderRelation>
+
+    <!-- ═══ PERSUASION TALKS ═══════════════════════════════════════════════════
+         Used by the pay bargain, the discharge plea and the desertion plea.
+         Every argument you make moves a progress bar. You win when it reaches the talk's goal (BargainPersuasionGoal, LeavePleaGoal, DesertPleaGoal).
+         Difficulty values for the ...Difficulty lines, easiest first:
+           VeryEasy, Easy, EasyMedium, Medium, MediumHard, Hard, VeryHard, UltraHard, Impossible -->
+    <!-- Progress added by a success. Higher = easier to win. -->
+    <PersuasionSuccessValue>1</PersuasionSuccessValue>
+    <!-- Progress added by a critical success. Higher = easier to win. -->
+    <PersuasionCriticalSuccessValue>2</PersuasionCriticalSuccessValue>
+    <!-- Progress lost by a failure. Higher = harder to win. -->
+    <PersuasionFailValue>0</PersuasionFailValue>
+    <!-- Progress lost by a critical failure (a blunder). A blunder also ends the talk. -->
+    <PersuasionCriticalFailValue>2</PersuasionCriticalFailValue>
+    <!-- Winning a talk gives skill XP for every argument that worked: this much each (more for arguments harder than normal),
+         x PersuasionCriticalXpFactor for a critical success. Works like the game's own talk that makes a lord change sides. -->
+    <PersuasionXpCoefficient>50</PersuasionXpCoefficient>
+    <PersuasionCriticalXpFactor>2</PersuasionCriticalXpFactor>
+
+    <!-- ═══ SERVICE XP & REPUTATION ════════════════════════════════════════════
+         Service XP raises your rank. The XP you get every day is DailyXP in Settings.xml. -->
+    <!-- XP FROM YOUR OWN HITS AND KILLS in battle (your companions' count too):
+           enemy points = enemy level / MissionXpLevelDivisor (at least 1), + MissionXpHeroBonus if he is a lord or wanderer
+           a hit gives:  enemy points x (damage / enemy's max health)
+           a kill gives: enemy points x MissionXpKillFactor
+         MORE XP: lower MissionXpLevelDivisor, or raise MissionXpHeroBonus / MissionXpKillFactor. -->
+    <MissionXpLevelDivisor>3</MissionXpLevelDivisor>
+    <MissionXpHeroBonus>5</MissionXpHeroBonus>
+    <MissionXpKillFactor>3</MissionXpKillFactor>
+    <!-- Renown per kill = (enemy level / MissionXpLevelDivisor, at least 1) / MissionKillRenownDivisor, rounded down, x MissionKillRenownPerStep.
+         Example with defaults: a level 18 enemy = 6 / 2 = 3 x 0.1 = 0.3 renown. Lower divisor or higher per-step = more renown. -->
+    <MissionKillRenownDivisor>2</MissionKillRenownDivisor>
+    <MissionKillRenownPerStep>0.1</MissionKillRenownPerStep>
+
+    <!-- ═══ SKILL XP MULTIPLIERS ══════════════════════════════════════════════
+         While you are enlisted. 1 = normal game speed, 2 = double, 0.5 = half. (SaS 1.3 used 3 / 50 / 3 / 0.33333334.) -->
+    <!-- All lords. -->
+    <XpLordFactor>1</XpLordFactor>
+    <!-- Wanderers who belong to other clans. -->
+    <XpForeignWandererFactor>1</XpForeignWandererFactor>
+    <!-- Your own wanderer companions. -->
+    <XpPlayerClanWandererFactor>1</XpPlayerClanWandererFactor>
+    <!-- You, on the campaign map only (battles, arena and tournaments are not changed).
+         On Scout, Surgeon, Engineer, Quartermaster or Strategist duty you also get the lord's XP in that duty's skill, x XpLordFactor x XpEnlistedFactor. -->
+    <XpEnlistedFactor>1</XpEnlistedFactor>
+
+    <!-- ═══ DUTIES ════════════════════════════════════════════════════════════
+         What you need to ask for a duty (no bribes):
+           Scout, Surgeon, Engineer, Quartermaster:  the post must be free and your skill in it must be higher than the lord's.
+           Sergeant, Strategist:                     the rank, skill and relation set below.
+           Diplomat:                                 officer rank and the approval score below. -->
+    <!-- Rank needed for Sergeant duty. -->
+    <DutySergeantMinTier>4</DutySergeantMinTier>
+    <!-- Rank needed for Strategist duty. -->
+    <DutyStrategistMinTier>5</DutyStrategistMinTier>
+    <!-- Leadership (Sergeant) or Tactics (Strategist) needed. -->
+    <DutyCommandMinSkill>75</DutyCommandMinSkill>
+    <!-- Relation with the lord needed for Sergeant or Strategist. -->
+    <DutyCommandMinRelation>10</DutyCommandMinRelation>
+    <!-- Diplomat: your relation with the lord + Charm / DutyDiplomatCharmDivisor must reach DutyDiplomatApprovalScore.
+         Example with defaults: relation 50 and Charm 180 = 50 + 60 = 110, enough. Lower score = easier. -->
+    <DutyDiplomatCharmDivisor>3</DutyDiplomatCharmDivisor>
+    <DutyDiplomatApprovalScore>110</DutyDiplomatApprovalScore>
+    <!-- Daily chance in percent of a free focus point in your duty's main skill. Higher = more focus points. -->
+    <DutyFocusChancePercent>1</DutyFocusChancePercent>
+    <!-- The same, for the Diplomat duty. -->
+    <DutyDiplomatFocusChancePercent>5</DutyDiplomatFocusChancePercent>
+    <!-- Sergeant duty: XP given every day to each troop type in the lord's party. -->
+    <DutySergeantTroopXp>50</DutySergeantTroopXp>
+    <!-- Skill XP you get every day on each duty (Grunt = the default grunt work, Guard = guard duty). Higher = faster skill gain. -->
+    <DutyGruntAthleticsXp>100</DutyGruntAthleticsXp>
+    <DutyGruntEngineeringXp>5</DutyGruntEngineeringXp>
+    <DutyGuardScoutingXp>100</DutyGuardScoutingXp>
+    <DutyGuardTacticsXp>10</DutyGuardTacticsXp>
+    <DutyCookStewardXp>100</DutyCookStewardXp>
+    <DutyCookMedicineXp>10</DutyCookMedicineXp>
+    <DutyArtisanCraftingXp>100</DutyArtisanCraftingXp>
+    <DutyArtisanTradeXp>10</DutyArtisanTradeXp>
+    <DutyProvisionerRogueryXp>100</DutyProvisionerRogueryXp>
+    <DutyProvisionerCharmXp>5</DutyProvisionerCharmXp>
+    <DutyDiplomatCharmXp>25</DutyDiplomatCharmXp>
+    <DutyDiplomatLeadershipXp>20</DutyDiplomatLeadershipXp>
+    <DutyDiplomatStewardXp>20</DutyDiplomatStewardXp>
+    <DutyDiplomatTradeXp>10</DutyDiplomatTradeXp>
+    <DutyDiplomatTacticsXp>15</DutyDiplomatTacticsXp>
+    <DutySuttlerTradeXp>100</DutySuttlerTradeXp>
+    <DutySuttlerStewardXp>10</DutySuttlerStewardXp>
+    <DutySurgeonMedicineXp>50</DutySurgeonMedicineXp>
+    <DutyEngineerEngineeringXp>100</DutyEngineerEngineeringXp>
+    <DutyQuartermasterStewardXp>50</DutyQuartermasterStewardXp>
+    <DutySergeantLeadershipXp>100</DutySergeantLeadershipXp>
+    <DutyStrategistTacticsXp>100</DutyStrategistTacticsXp>
+
+    <!-- ═══ HEALING (you and your companions) ════════════════════════════════ -->
+    <!-- Every hour each hero heals 1 + Medicine / this HP. Example: Medicine 200 = 3 HP an hour. Lower = faster healing. -->
+    <HealMedicinePerPoint>100</HealMedicinePerPoint>
+    <!-- Hourly chance in percent of 1 extra HP. -->
+    <HealBonusChancePercent>20</HealBonusChancePercent>
+    <!-- Hourly healing x this while the lord is in a town, castle or village. -->
+    <HealSettlementFactor>3</HealSettlementFactor>
+    <!-- Hourly chance in percent to heal one wounded soldier of your own party. -->
+    <HealWoundedTroopChancePercent>10</HealWoundedTroopChancePercent>
+    <!-- The daily healing rate shown in the party screen = HealDailyBase x (1 + Medicine / HealMedicineSkillDivisor),
+         and in a settlement also x (1 + HealSettlementBonusFactor). Your healing perks are added on top (judged on the lord's party). -->
+    <HealDailyBase>24</HealDailyBase>
+    <HealMedicineSkillDivisor>100</HealMedicineSkillDivisor>
+    <HealSettlementBonusFactor>2</HealSettlementBonusFactor>
+    <!-- Bush Doctor perk: counts while the lord's party stands still this close to the village it last visited (squared map distance). Higher = counts from farther away. -->
+    <HealVillageMaxDistanceSquared>2</HealVillageMaxDistanceSquared>
+
+    <!-- ═══ SMITHING STAMINA (you and your companions) ═══════════════════════ -->
+    <!-- While your lord's party is in a town, castle or village, smithing stamina comes back every hour at the game's own rate
+         (5 + Smithing / 40, more with the Stamina perk). This value is used instead only if a game update hides that rate from the mod. -->
+    <CraftingStaminaHourlyFallback>5</CraftingStaminaHourlyFallback>
+
+    <!-- ═══ BAIT RUN ("Ride out as bait for bandits", from rank BaitMinTier) ═════
+         You ride out alone to the nearest bandits and lead them back into the lord's party. All distances are map distances. -->
+    <!-- The bandits take the bait once you are this close. -->
+    <BaitLureDistance>1</BaitLureDistance>
+    <!-- The bandits catch you once they are this close. Lower = harder for them to catch you. -->
+    <BaitCatchDistance>0.3</BaitCatchDistance>
+    <!-- You are back safe once you are this close to the lord. Higher = safe sooner. -->
+    <BaitArriveDistance>0.5</BaitArriveDistance>
+    <!-- Technical: movement orders are updated once the target has moved this far (cavalry sorties too). -->
+    <BaitRetargetDistance>0.2</BaitRetargetDistance>
+    <!-- The run is called off after this many hours. -->
+    <BaitMaxHours>8</BaitMaxHours>
+    <!-- HP lost when caught = BaitCaughtInjuryMin + random 0 to (BaitCaughtInjuryRandom - 1). Defaults: 15 to 29 HP. Never below 1 HP. -->
+    <BaitCaughtInjuryMin>15</BaitCaughtInjuryMin>
+    <BaitCaughtInjuryRandom>15</BaitCaughtInjuryRandom>
+    <!-- After you lead bandits back (caught or not) you may get hurt in the chase:
+           your score = Tactics - ChaseDistancePenalty x (map distance from the lord to the bandits when you set out)
+           you are hurt when random 0 to (ChaseRollMax - 1) is above your score
+         Example with defaults: Tactics 60, distance 4 = score 40 = about 60 % chance to get hurt.
+         SAFER: lower ChaseDistancePenalty or lower ChaseRollMax. -->
+    <ChaseDistancePenalty>5</ChaseDistancePenalty>
+    <ChaseRollMax>100</ChaseRollMax>
+    <!-- HP lost when hurt in the chase = ChaseInjuryMin + random 0 to (ChaseInjuryRandom - 1). Defaults: 5 to 19 HP. Never below 1 HP. -->
+    <ChaseInjuryMin>5</ChaseInjuryMin>
+    <ChaseInjuryRandom>15</ChaseInjuryRandom>
+    <!-- Tactics XP you always get for leading bandits back. -->
+    <ChaseTacticsXp>200</ChaseTacticsXp>
+
+    <!-- ═══ CAVALRY SORTIES ("Attack enemy villagers" / "Attack the enemy caravan") ═
+         You lead the lord's healthy horsemen. Their strength: 1 per rider, +1 for a horse archer, +1 for a rider of tier CavalryEliteMinTier or higher. -->
+    <!-- Riders of this tier or higher count +1 strength. -->
+    <CavalryEliteMinTier>6</CavalryEliteMinTier>
+    <!-- Strength needed to attack villagers. Lower = easier to start. -->
+    <CavalryVillagerMinStrength>24</CavalryVillagerMinStrength>
+    <!-- Strength needed to attack a caravan. Lower = easier to start. -->
+    <CavalryCaravanMinStrength>40</CavalryCaravanMinStrength>
+    <!-- Riding out and riding back each give up after this many hours (the riders then rejoin the lord). -->
+    <CavalrySortieMaxHours>6</CavalrySortieMaxHours>
+    <!-- The riders attack once they are this close to the target (map distance). -->
+    <CavalrySortieEngageDistance>1</CavalrySortieEngageDistance>
+    <!-- The riders are back once they are this close to the lord (map distance). -->
+    <CavalrySortieArriveDistance>0.5</CavalrySortieArriveDistance>
+
+    <!-- ═══ ARENA: TOURNAMENTS & "TRAIN WITH THE TROOPS" ═══════════════════════ -->
+    <!-- Service XP for winning a tournament while enlisted (x PerkDuelistTournamentXpFactor with the Duelist perk). -->
+    <TournamentWinXp>200</TournamentWinXp>
+    <!-- "Train with the troops" (lord in a town): the lord's party needs at least this many healthy men. -->
+    <ArenaTrainingMinHealthyTroops>11</ArenaTrainingMinHealthyTroops>
+    <!-- Days to wait between two training sessions. -->
+    <ArenaTrainingCooldownDays>1</ArenaTrainingCooldownDays>
+    <!-- Heroes never drop below this part of their max HP (0.25 = a quarter). You need at least this much health to start. -->
+    <ArenaMinHealthRatio>0.25</ArenaMinHealthRatio>
+    <!-- Opponents in the arena at the same time = your side / ArenaWaveTeamDivisor + opponents beaten / ArenaWaveKillsPerExtraEnemy + 1.
+         Lower numbers = more opponents at once = harder. -->
+    <ArenaWaveTeamDivisor>2</ArenaWaveTeamDivisor>
+    <ArenaWaveKillsPerExtraEnemy>10</ArenaWaveKillsPerExtraEnemy>
+    <!-- Opponent order "Green troops only": only troops up to this tier, no heroes, no lord. -->
+    <ArenaGreenMaxTier>2</ArenaGreenMaxTier>
+    <!-- Service XP for each opponent you beat in a session:
+           (ArenaXpPerKill + ArenaXpPerKillStep x opponents beaten before) x opponent tier / ArenaXpReferenceTier
+         A soldier of tier ArenaXpReferenceTier gives the plain amount, weaker ones less, stronger ones more.
+         The party's other heroes count as tier ArenaXpHeroTier, the lord as tier ArenaXpLordTier.
+         MORE XP: raise ArenaXpPerKill / ArenaXpPerKillStep, or lower ArenaXpReferenceTier. -->
+    <ArenaXpPerKill>14</ArenaXpPerKill>
+    <ArenaXpPerKillStep>8</ArenaXpPerKillStep>
+    <ArenaXpReferenceTier>3</ArenaXpReferenceTier>
+    <ArenaXpHeroTier>6</ArenaXpHeroTier>
+    <ArenaXpLordTier>7</ArenaXpLordTier>
+    <!-- Most service XP one session can give. -->
+    <ArenaMaxServiceXp>1000</ArenaMaxServiceXp>
+    <!-- Lord reputation: +1 for each opponent you beat, at most this many per session. -->
+    <ArenaMaxLordReputation>5</ArenaMaxLordReputation>
+    <!-- Gold for each opponent beaten by the fighter you control (auto-train too) = opponent tier (at least 1) x KillGoldPerTier,
+         and every later kill pays this many times more (1.06 = +6 % per kill). Paid by the lord's clan when you leave. -->
+    <ArenaGoldGrowth>1.06</ArenaGoldGrowth>
+    <!-- A kill-count message every this many opponents. -->
+    <ArenaKillBonusInterval>10</ArenaKillBonusInterval>
+    <!-- XP the lord's soldiers gain (also in recruit training): per hit they land / per knockout they land / when they are knocked out. -->
+    <ArenaTroopXpPerHit>100</ArenaTroopXpPerHit>
+    <ArenaTroopXpPerKill>100</ArenaTroopXpPerKill>
+    <ArenaTroopXpPerDefeat>20</ArenaTroopXpPerDefeat>
+    <!-- FOCUS POINTS: every hit a hero lands rolls for a free focus point.
+           First the weapon's skill (One Handed, Bow, ...): 1 chance in ArenaFocusRollMax.  Default 250 = 0.4 % per hit.
+             Bows (not crossbows) get ArenaFocusBowWins chances in ArenaFocusRollMax instead.         Default 5 in 250 = 2 % per hit.
+           If that misses: Riding (on a horse) or Athletics (on foot): 1 chance in ArenaFocusAthleticsRollMax.  Default 500 = 0.2 % per hit.
+         MORE focus points: LOWER ArenaFocusRollMax / ArenaFocusAthleticsRollMax, or RAISE ArenaFocusBowWins.
+         FEWER focus points: do the opposite. Examples: ArenaFocusRollMax 100 = 1 % per hit, 1000 = 0.1 % per hit. -->
+    <!-- Weapon skill: 1 chance in this many per hit. Lower = more focus points. -->
+    <ArenaFocusRollMax>250</ArenaFocusRollMax>
+    <!-- Bows only: this many chances in ArenaFocusRollMax per hit. Higher = more focus points. -->
+    <ArenaFocusBowWins>5</ArenaFocusBowWins>
+    <!-- Riding / Athletics: 1 chance in this many per hit. Lower = more focus points. -->
+    <ArenaFocusAthleticsRollMax>500</ArenaFocusAthleticsRollMax>
+    <!-- "Train your troops" (when NOT enlisted, from a town's arena menu; same waiting time as ArenaTrainingCooldownDays):
+         your own healthy regular troops spar against you and your companions. -->
+    <!-- Healthy regular troops needed. -->
+    <OwnTrainingMinTroops>5</OwnTrainingMinTroops>
+    <!-- Arena master's fee, paid to the town = OwnTrainingFeeBase + OwnTrainingFeePerMan x your healthy regular troops.
+         Example with defaults: 40 men = 100 + 200 = 300 denars. -->
+    <OwnTrainingFeeBase>100</OwnTrainingFeeBase>
+    <OwnTrainingFeePerMan>5</OwnTrainingFeePerMan>
+
+    <!-- ═══ IN THE LORD'S BATTLES ═════════════════════════════════════════════ -->
+    <!-- "Defect" to the enemy lord: not offered if his relation with you is this or lower. -->
+    <DefectMinEnemyRelation>-10</DefectMinEnemyRelation>
+    <!-- Cost of defecting: relation with your old lord. -->
+    <DefectRelationPenalty>-25</DefectRelationPenalty>
+
+    <!-- ═══ LEAVING SERVICE ═══════════════════════════════════════════════════ -->
+    <!-- A term of service lasts this many days (84 = one game year). Once it is served the lord offers you retirement. -->
+    <RetireTermDays>84</RetireTermDays>
+    <!-- If you answer "Let me think on it", he asks again after this many days. -->
+    <RetireAskAgainDays>7</RetireAskAgainDays>
+    <!-- Re-enlisting for a new term: a bonus of this many wage days from the lord's clan (nothing if it cannot pay). -->
+    <RetireBonusWageDays>50</RetireBonusWageDays>
+    <!-- Relation gained with the lord when you retire or re-enlist. -->
+    <RetireRelationGain>20</RetireRelationGain>
+    <!-- "Ask for leave" in the middle of a term (hidden once the term is served). Your issued gear is handed in and your baggage returned.
+         Refused before this many days in service. -->
+    <LeaveMinServiceDays>14</LeaveMinServiceDays>
+    <!-- Below officer rank you buy out the rest of the term, paid to the lord = days left x daily wage x this / 100.
+         Example: 50 = half your wage for every day left. Lower = cheaper. -->
+    <LeaveBuyoutWagePercent>50</LeaveBuyoutWagePercent>
+    <!-- Officers leave without paying but lose this much relation with the lord. -->
+    <LeaveOfficerRelationPenalty>-10</LeaveOfficerRelationPenalty>
+    <!-- DISCHARGE PLEA ("Hear me out" in the ask-for-leave talk, once per term): a persuasion talk of three rounds (see PERSUASION TALKS).
+         Won: you leave without the buy-out (officers: without the relation loss). Lost: the normal terms stand. -->
+    <!-- Progress needed to win. Higher = harder. -->
+    <LeavePleaGoal>2</LeavePleaGoal>
+    <!-- How hard each argument is. -->
+    <LeavePleaDifficulty>MediumHard</LeavePleaDifficulty>
+    <!-- A blunder (critical failure) costs this much relation with the lord, and you cannot ask for leave again for LeavePleaLockDays days. -->
+    <LeavePleaBlunderRelation>-5</LeavePleaBlunderRelation>
+    <LeavePleaLockDays>7</LeavePleaLockDays>
+    <!-- DESERTION ("Abandon Party"). Your chance in percent to escape =
+             DesertBaseChance
+           + Roguery x DesertRogueryFactor + Scouting x DesertScoutingFactor
+           + Riding x DesertRidingFactor   (if you are on a horse)
+           + DesertNightBonus              (at night)
+           - DesertCampPenalty             (the lord is in a settlement or besieging one)
+           - DesertArmyPenalty             (the lord is in an army)
+           - (your rank - 1) x DesertTierPenalty
+         and always between DesertMinChance and DesertMaxChance.
+         Example with defaults: Roguery 100, Scouting 50, on foot, by day, rank 3, lord alone on the road = 30 + 15 + 5 - 6 = 44 %.
+         EASIER escape: raise the base, factors and night bonus, or lower the penalties. -->
+    <DesertBaseChance>30</DesertBaseChance>
+    <DesertRogueryFactor>0.15</DesertRogueryFactor>
+    <DesertScoutingFactor>0.1</DesertScoutingFactor>
+    <DesertRidingFactor>0.05</DesertRidingFactor>
+    <DesertNightBonus>15</DesertNightBonus>
+    <DesertCampPenalty>20</DesertCampPenalty>
+    <DesertArmyPenalty>10</DesertArmyPenalty>
+    <DesertTierPenalty>3</DesertTierPenalty>
+    <DesertMinChance>5</DesertMinChance>
+    <DesertMaxChance>90</DesertMaxChance>
+    <!-- Caught the first time, you plead with the lord: a persuasion talk of three rounds (see PERSUASION TALKS). The lord's Mercy makes every argument easier or harder.
+           Won:                         you lose DesertFlogHp HP (never below 1), pay a fine of DesertFineWageDays wage days (at most your gold), lose your kill pay, lose DesertPardonLordReputation lord reputation and drop one rank.
+           Won with a critical success: you only lose the lord reputation and drop one rank.
+           Lost or a blunder:           jail.
+         Caught a second time: jail, no plea. -->
+    <!-- Progress needed to win the plea. Higher = harder. -->
+    <DesertPleaGoal>2</DesertPleaGoal>
+    <!-- How hard each argument is. -->
+    <DesertPleaDifficulty>Medium</DesertPleaDifficulty>
+    <!-- HP lost to the flogging. -->
+    <DesertFlogHp>40</DesertFlogHp>
+    <!-- The fine, in wage days. -->
+    <DesertFineWageDays>5</DesertFineWageDays>
+    <!-- A deserter's penalties (escaped or jailed). Crime rating gained with the lord's faction: -->
+    <AbandonCrimeRating>55</AbandonCrimeRating>
+    <!-- Relation with every clan leader of the kingdom: -->
+    <AbandonClanLeaderRelation>-20</AbandonClanLeaderRelation>
+    <!-- Deserting within DesertEarlyDays days of enlisting costs DesertEarlyLordRelation more relation with the lord. -->
+    <DesertEarlyDays>7</DesertEarlyDays>
+    <DesertEarlyLordRelation>-10</DesertEarlyLordRelation>
+    <!-- War Sails, when not enlisted: a party stuck on a raft at sea with no raft menu gets its raft menu back after this many real seconds
+         (it could get stuck out there after the lord died at sea). -->
+    <RaftRescueSeconds>2</RaftRescueSeconds>
+
+    <!-- ═══ THE LORD'S REWARDS ════════════════════════════════════════════════ -->
+    <!-- VASSALAGE (offered at the highest rank with Valued kingdom and Favoured lord reputation, see REPUTATION): the king's clan gives you one of its castles (never its home),
+         if it still has at least this many castles afterwards. Otherwise you get gold instead. Lower = more likely to get a castle. -->
+    <VassalFiefKingKeepsCastles>1</VassalFiefKingKeepsCastles>
+    <!-- The gold instead of a castle: this base sum... -->
+    <VassalRewardBaseGold>25000</VassalRewardBaseGold>
+    <!-- ...plus this much per day you served the lord (counted when the offer came)... -->
+    <VassalRewardGoldPerDay>150</VassalRewardGoldPerDay>
+    <!-- ...plus this percent of the king's gold. -->
+    <VassalRewardKingGoldPercent>3</VassalRewardKingGoldPercent>
+    <!-- The sum is never below this (no upper limit: longer service and a richer king pay more)... -->
+    <VassalRewardMinGold>40000</VassalRewardMinGold>
+    <!-- ...and at most this percent of the king's gold. Paid by the king. -->
+    <VassalRewardMaxKingGoldPercent>50</VassalRewardMaxKingGoldPercent>
+    <!-- Handing enemy prisoners to the lord: gold = their ransom / PrisonerHandoverGoldDivisor (paid by the lord's clan; you keep the prisoners if it cannot pay),
+         or service XP = ransom / PrisonerHandoverXpDivisor. Lower divisor = more. -->
+    <PrisonerHandoverGoldDivisor>2</PrisonerHandoverGoldDivisor>
+    <PrisonerHandoverXpDivisor>5</PrisonerHandoverXpDivisor>
+
+    <!-- ═══ REPUTATION ════════════════════════════════════════════════════════
+         Your standing with the lord you serve and with his kingdom, 0 to ReputationMax each. Kept apart from service XP: XP raises your rank,
+         reputation opens the officer ranks, vassalage, the reform-party talk and your starting rank when you enlist again. It never decays.
+           Unknown below ReputationKnown, Known, Trusted, Valued, Favoured from ReputationFavoured.
+           officer ranks (OfficerTier and up)   need Trusted with the lord.
+           vassalage                            needs the highest rank, Valued with the kingdom and Favoured with the lord.
+           enlisting                            starts you at the kingdom's band rank (Unknown 1, Known 2, Trusted 3, Valued 4, Favoured 5),
+                                                or with a lord you served before at the higher of that and the rank you left at
+                                                (one rank below it, and never raised by the kingdom, after you deserted, were jailed or defected).
+         The kingdom: below KingdomReputationMinTier you are just a face in the ranks and it notices nothing. From that rank it gets KingdomSharePercent
+         of what you earn with the lord (own kills, battles won, kill pay, events, recruit training); from OfficerTier KingdomShareOfficerPercent.
+         Gains that name their own kingdom amount below do not add the share.
+         Perks: Young and Respectful / In Bloom raise lord gains; Camaraderie the lord gains from battle kills. Never the kingdom's. -->
+    <ReputationMax>1000</ReputationMax>
+    <ReputationKnown>100</ReputationKnown>
+    <ReputationTrusted>250</ReputationTrusted>
+    <ReputationValued>500</ReputationValued>
+    <ReputationFavoured>750</ReputationFavoured>
+    <!-- Saves from before v1.5.7.7 kept reputation on the service XP scale: on loading, old value x ReputationMax / this (capped). Only used once per save. -->
+    <ReputationLegacyScale>28400</ReputationLegacyScale>
+    <KingdomReputationMinTier>4</KingdomReputationMinTier>
+    <KingdomSharePercent>25</KingdomSharePercent>
+    <KingdomShareOfficerPercent>50</KingdomShareOfficerPercent>
+    <!-- Every RelationCarryStep reputation you gain with the lord you serve = + RelationCarryGain relation with him (given after the battle, never in the middle of it). -->
+    <RelationCarryStep>100</RelationCarryStep>
+    <RelationCarryGain>2</RelationCarryGain>
+    <!-- YOUR KILLS in the lord's battle (knockouts count too). A kill counts only if the enemy's rank is at least (your rank, at most KillRepTierCap) - KillRepTierMargin,
+         or he is an enemy lord. The first counting kill of a battle gives nothing: that is the least a soldier must do.
+         Then every KillRepEvery-th counting kill gives KillRepGain, and every counting kill after the first gives a bonus for an enemy at least KillRepBonusMinGap ranks above you:
+         2 ranks above +1, 3 above +2, 4 above +3, 5 above +4 (at most KillRepBonusMax). Service XP is not affected: every kill still gives XP. -->
+    <KillRepTierCap>6</KillRepTierCap>
+    <KillRepTierMargin>1</KillRepTierMargin>
+    <KillRepEvery>2</KillRepEvery>
+    <KillRepGain>2</KillRepGain>
+    <KillRepBonusMinGap>2</KillRepBonusMinGap>
+    <KillRepBonusMax>4</KillRepBonusMax>
+    <!-- END OF THE LORD'S BATTLE, granted whatever the outcome unless said otherwise:
+           each enemy lord you slew or knocked out: HeroKillLordReputation with the lord, HeroKillKingdomReputation with the kingdom.
+           every TeamKillsStep counting kills by your companions and your own troops: TeamKillsLordReputation, and TeamKillsKingdomReputation from KingdomReputationMinTier.
+           won, if you fought in it: BattleWonLordReputation, + BattleStrongerLordReputation if the enemy side was the stronger one.
+           a siege assault won with the lord attacking: SiegeWonKingdomReputation with the kingdom from KingdomReputationMinTier. -->
+    <HeroKillLordReputation>15</HeroKillLordReputation>
+    <HeroKillKingdomReputation>10</HeroKillKingdomReputation>
+    <TeamKillsStep>10</TeamKillsStep>
+    <TeamKillsLordReputation>2</TeamKillsLordReputation>
+    <TeamKillsKingdomReputation>1</TeamKillsKingdomReputation>
+    <BattleWonLordReputation>3</BattleWonLordReputation>
+    <BattleStrongerLordReputation>3</BattleStrongerLordReputation>
+    <SiegeWonKingdomReputation>10</SiegeWonKingdomReputation>
+    <!-- KILL PAY talk (from KillPayConversationMinKills kills, see WAGES): KillPayLordReputation for every full KillPayConversationMinKills kills.
+         If the lord cannot pay, the talk is still held: the gold is forgiven, he gives KillPayUnpaidReputationFactor x the reputation and + KillPayUnpaidRelation relation. -->
+    <KillPayLordReputation>5</KillPayLordReputation>
+    <KillPayUnpaidReputationFactor>2</KillPayUnpaidReputationFactor>
+    <KillPayUnpaidRelation>3</KillPayUnpaidRelation>
+    <!-- A term served (you re-enlist or retire): lord / kingdom (kingdom from KingdomReputationMinTier). -->
+    <TermLordReputation>25</TermLordReputation>
+    <TermKingdomReputation>10</TermKingdomReputation>
+    <!-- Promoted to OfficerTier: kingdom. -->
+    <OfficerPromotionKingdomReputation>25</OfficerPromotionKingdomReputation>
+    <!-- Retiring, on top of the term: lord / kingdom. -->
+    <RetireLordReputation>50</RetireLordReputation>
+    <RetireKingdomReputation>25</RetireKingdomReputation>
+    <!-- A tournament won while enlisted: kingdom, + lord if he is in that town. -->
+    <TournamentKingdomReputation>15</TournamentKingdomReputation>
+    <TournamentLordReputation>5</TournamentLordReputation>
+    <!-- Random events: a fight won (ambush, poachers, deserters, rival gang, town robber); a fight you left (event battle skip, see Settings.xml). -->
+    <EventWonLordReputation>5</EventWonLordReputation>
+    <EventRetreatLordReputation>-5</EventRetreatLordReputation>
+    <!-- Recruit training passed (see RANDOM EVENTS). -->
+    <TrainingLordReputation>10</TrainingLordReputation>
+    <!-- Each enemy lord you hand over to the lord as a prisoner (for gold or for XP): kingdom. -->
+    <NoblePrisonerKingdomReputation>5</NoblePrisonerKingdomReputation>
+    <!-- Deserting: caught and pardoned = DesertPardonLordReputation with the lord. Got away or jailed = lord reputation back to 0 and DesertKingdomReputation with the kingdom.
+         Defecting to the enemy: lord reputation back to 0, kingdom down to the start of the band below (Unknown: 0). -->
+    <DesertPardonLordReputation>-25</DesertPardonLordReputation>
+    <DesertKingdomReputation>-250</DesertKingdomReputation>
+
+    <!-- ═══ REFORM PARTY ══════════════════════════════════════════════════════
+         A lord you served before (not as a deserter) waits in a settlement without a party. With Trusted lord reputation you may talk him into raising
+         a party again (a persuasion talk) and enlist with him at your old rank. Greyed out while his clan has as many parties as it may lead.
+         Won: + ReformLordReputation with him (+ ReformKingdomReputation with the kingdom from KingdomReputationMinTier).
+         Lost: you cannot ask him again for ReformRefusedDays days. A blunder also costs ReformBlunderRelation relation. -->
+    <!-- Persuasion needed to win the talk (values and difficulty: see PERSUASION TALKS). -->
+    <ReformGoal>2</ReformGoal>
+    <!-- How hard each argument is. -->
+    <ReformDifficulty>Medium</ReformDifficulty>
+    <ReformRefusedDays>7</ReformRefusedDays>
+    <ReformBlunderRelation>-5</ReformBlunderRelation>
+    <ReformLordReputation>10</ReformLordReputation>
+    <ReformKingdomReputation>5</ReformKingdomReputation>
+
+    <!-- ═══ WANDERERS ═════════════════════════════════════════════════════════ -->
+    <!-- Hiring a wanderer while enlisted: he refuses if he is loyal, i.e. his relation with his own clan leader is at least this. Higher = fewer refuse. -->
+    <HireLoyalRelation>50</HireLoyalRelation>
+    <!-- He also refuses if his relation with you is this or lower. -->
+    <HireMinRelation>-10</HireMinRelation>
+    <!-- His price = (his level x HireCostPerLevelInParty if he is in a lord's party, or x HireCostPerLevelFree if not,
+                     + value of his battle gear x HireGearValueFactor)
+                    x (1 + his relation with his lord x HireLordRelationFactor, only if that relation is positive; 0.01 = +1 % per point)
+         Example with defaults: a level 10 free wanderer with gear worth 2000 and relation 0 = 3000 + 2000 = 5000 denars. Lower numbers = cheaper. -->
+    <HireCostPerLevelInParty>1000</HireCostPerLevelInParty>
+    <HireCostPerLevelFree>300</HireCostPerLevelFree>
+    <HireGearValueFactor>1</HireGearValueFactor>
+    <HireLordRelationFactor>0.01</HireLordRelationFactor>
+    <!-- A captive wanderer refuses if his relation with his clan leader is at least this and not lower than his relation with you. -->
+    <PrisonerHireLoyalRelation>50</PrisonerHireLoyalRelation>
+    <!-- Buying a wanderer drinks (lord in a town) gives +1 relation. Price: -->
+    <DrinksCost>100</DrinksCost>
+    <!-- He refuses at this relation or lower. -->
+    <DrinksMinRelation>-10</DrinksMinRelation>
+    <!-- Days before you can buy the same wanderer drinks again. -->
+    <DrinksCooldownDays>3</DrinksCooldownDays>
+    <!-- Surgeon duty, bandaging a wounded hero: Medicine XP for every HP healed. -->
+    <SurgeonMedicineXpPerHp>3</SurgeonMedicineXpPerHp>
+    <!-- A merciless patient whose relation with you is below this is rude about it. -->
+    <SurgeonRudeMaxRelation>10</SurgeonRudeMaxRelation>
+
+    <!-- ═══ PERKS ═════════════════════════════════════════════════════════════
+         What some normal game perks do in this mod while you are enlisted. The perk descriptions in the game show these numbers.
+         Battle perks count for you and your companions. Factor: 1.5 = +50 %, 2 = double. -->
+    <!-- Duelist: tournament win XP x this. -->
+    <PerkDuelistTournamentXpFactor>1.5</PerkDuelistTournamentXpFactor>
+    <!-- Trainer: damage counted for skill XP in "Train with the troops" x this. -->
+    <PerkTrainerDamageFactor>2</PerkTrainerDamageFactor>
+    <!-- Show of Strength: renown for knocking an enemy down with a two-handed weapon. -->
+    <PerkShowOfStrengthRenown>0.3</PerkShowOfStrengthRenown>
+    <!-- Baptised in Blood: renown for a melee kill while you are below PerkBaptisedInBloodHealthRatio of your max HP (0.5 = half). -->
+    <PerkBaptisedInBloodRenown>0.5</PerkBaptisedInBloodRenown>
+    <PerkBaptisedInBloodHealthRatio>0.5</PerkBaptisedInBloodHealthRatio>
+    <!-- Phalanx: renown for knocking an enemy back with a polearm thrust on foot. -->
+    <PerkPhalanxRenown>0.2</PerkPhalanxRenown>
+    <!-- Renowned Archer: renown for a bow kill. -->
+    <PerkRenownedArcherRenown>0.2</PerkRenownedArcherRenown>
+    <!-- Renowned Marksmen: renown for a crossbow kill. -->
+    <PerkRenownMarksmenRenown>0.2</PerkRenownMarksmenRenown>
+    <!-- Slinging Competitions: renown for a throwing-weapon kill in "Train with the troops". -->
+    <PerkSlingingCompetitionsRenown>0.2</PerkSlingingCompetitionsRenown>
+    <!-- Long Shots: crossbow hits from farther than this many meters give double skill XP. -->
+    <PerkLongShotsMinDistance>50</PerkLongShotsMinDistance>
+    <!-- Donkey's Swiftness: crossbow hits on an enemy moving faster than this many meters per second give double skill XP (walking is about 1.5, running about 4–5, horses more). -->
+    <PerkDonkeysSwiftnessMinTargetSpeed>3</PerkDonkeysSwiftnessMinTargetSpeed>
+    <!-- Perfect Technique: throwing-weapon hits from farther than this many meters give double skill XP. -->
+    <PerkPerfectTechniqueMinDistance>20</PerkPerfectTechniqueMinDistance>
+    <!-- Head Hunter: gold for each enemy hero killed with a throwing weapon (paid by the lord's clan). -->
+    <PerkHeadHunterGold>1000</PerkHeadHunterGold>
+    <!-- Your perks. Standard Bearer: your wage x this. -->
+    <PerkStandardBearerWageFactor>1.2</PerkStandardBearerWageFactor>
+    <!-- Camaraderie: lord reputation from your battle kills (yours, enemy lords slain, your men's) x this. -->
+    <PerkCamaraderieLordReputationFactor>2</PerkCamaraderieLordReputationFactor>
+    <!-- Long Reach: kill renown x this. -->
+    <PerkLongReachKillRenownFactor>1.2</PerkLongReachKillRenownFactor>
+    <!-- Corps-a-corps: service XP from your melee hits and kills on foot x this. -->
+    <PerkCorpsACorpsServiceXpFactor>1.2</PerkCorpsACorpsServiceXpFactor>
+    <!-- Peasant Leader: training progress from your side's hits and kills in the recruit training event x this. -->
+    <PerkPeasantLeaderTrainingProgressFactor>1.3</PerkPeasantLeaderTrainingProgressFactor>
+    <!-- Your perks, every day. Military Tradition: extra service XP. -->
+    <PerkMilitaryTraditionDailyXp>10</PerkMilitaryTraditionDailyXp>
+    <!-- Drill Sergeant: extra XP for each troop type in the lord's party, on Sergeant duty. -->
+    <PerkDrillSergeantTroopXp>25</PerkDrillSergeantTroopXp>
+    <!-- Seven Veterans: extra XP for each troop type of tier PerkSevenVeteransMinTier or higher in the lord's party, on Sergeant duty. -->
+    <PerkSevenVeteransTroopXp>35</PerkSevenVeteransTroopXp>
+    <PerkSevenVeteransMinTier>4</PerkSevenVeteransMinTier>
+    <!-- Combat Tips: XP for each troop type in the lord's party. -->
+    <PerkCombatTipsTroopXp>10</PerkCombatTipsTroopXp>
+    <!-- Raise the Meek: XP for each troop type in the lord's party up to tier PerkRaiseTheMeekMaxTier. -->
+    <PerkRaiseTheMeekTroopXp>20</PerkRaiseTheMeekTroopXp>
+    <PerkRaiseTheMeekMaxTier>2</PerkRaiseTheMeekMaxTier>
+    <!-- Parade: chance in percent of +1 relation with a random lord of the lord's army. -->
+    <PerkParadeChancePercent>10</PerkParadeChancePercent>
+    <!-- Young and Respectful: lord reputation x this with a lord of your gender. -->
+    <PerkYoungAndRespectfulReputationFactor>1.2</PerkYoungAndRespectfulReputationFactor>
+    <!-- In Bloom: lord reputation x this with a lord of the opposite gender. -->
+    <PerkInBloomReputationFactor>1.2</PerkInBloomReputationFactor>
+    <!-- Ransom Broker: gold for prisoners handed to the lord x this. -->
+    <PerkRansomBrokerGoldFactor>1.25</PerkRansomBrokerGoldFactor>
+    <!-- Know-How: after a won sortie, this percent of the value of the goods the beaten villagers / caravan carried (paid by the lord's clan). -->
+    <PerkKnowHowLootSharePercent>5</PerkKnowHowLootSharePercent>
+    <!-- Public Speaker: your arguments in the pay bargain, desertion plea and discharge plea are this many steps easier (1 = e.g. Hard becomes Normal). 0 = off. -->
+    <PerkPublicSpeakerArgumentSteps>1</PerkPublicSpeakerArgumentSteps>
+    <!-- In Best Light: relation with a village notable after you beat the deserters or the poachers there (deserters: added to EventExtortionPlayerRelation). -->
+    <PerkInBestLightNotableRelation>5</PerkInBestLightNotableRelation>
+    <!-- Carver: gold from the town robber and rival gang events and Roguery XP from the rival gang event x this. -->
+    <PerkCarverRewardFactor>1.25</PerkCarverRewardFactor>
+
+    <!-- ═══ RANDOM EVENTS (on/off switches and chances: Settings.xml) ══════════ -->
+    <!-- No event starts for this many hours after the lord's side takes a town or castle by assault. 0 = off. -->
+    <EventSiegeQuietHours>24</EventSiegeQuietHours>
+    <!-- Event reward = this many wage days, paid by someone real: the gang leader (rival gang), the shop owner (town robber), the village notable (deserters),
+         or the lord's clan (recruit training; bandit ambush and poachers, added to your kill pay). Nothing if the payer cannot afford it. -->
+    <EventRewardWageDays>20</EventRewardWageDays>
+    <!-- Knocked out in an event fight: your health is set to this part of your max HP when the event ends (0.25 = a quarter).
+         Recruits you control in recruit training do not count. -->
+    <EventKnockoutHealthRatio>0.25</EventKnockoutHealthRatio>
+    <!-- BANDIT AMBUSH (on the map): the lord's party needs more than EventAmbushMinHealthyTroops healthy men.
+         Bandits = the lord's healthy men x each factor: mounted ransackers, mounted pillagers, looters.
+         Example with defaults: 200 men = 50 ransackers + 50 pillagers + 150 looters. Lower factors = smaller ambush. -->
+    <EventAmbushMinHealthyTroops>50</EventAmbushMinHealthyTroops>
+    <EventAmbushRansackerFactor>0.25</EventAmbushRansackerFactor>
+    <EventAmbushPillagerFactor>0.25</EventAmbushPillagerFactor>
+    <EventAmbushLooterFactor>0.75</EventAmbushLooterFactor>
+    <!-- EXTORTION BY DESERTERS (village): the lord's party must be above EventExtortionMinPartySizeRatio of its size limit (0.8 = 80 %) and not in an army.
+         Deserters' strength = random EventExtortionStrengthMin to EventExtortionStrengthMax x the lord's party strength (0.6 to 0.8 = 60 % to 80 %).
+                  They give up if they have come no closer (by at least EventExtortionProgressDistance) for EventExtortionStuckHours hours in a row, e.g. no road to the village. Slow marches (winter, snow) keep going. EventExtortionMaxHours is the hard limit (168 = one week).
+         Afterwards the village notable gains EventExtortionNotableLordRelation relation with the lord, and you gain EventExtortionPlayerRelation with the notable. -->
+    <EventExtortionMinPartySizeRatio>0.8</EventExtortionMinPartySizeRatio>
+    <EventExtortionStrengthMin>0.6</EventExtortionStrengthMin>
+    <EventExtortionStrengthMax>0.8</EventExtortionStrengthMax>
+    <EventExtortionMaxHours>168</EventExtortionMaxHours>
+    <EventExtortionStuckHours>12</EventExtortionStuckHours>
+    <EventExtortionProgressDistance>0.1</EventExtortionProgressDistance>
+    <EventExtortionNotableLordRelation>20</EventExtortionNotableLordRelation>
+    <EventExtortionPlayerRelation>5</EventExtortionPlayerRelation>
+    <!-- ILLEGAL POACHERS (village): poachers = the lord's healthy men / EventPoachersPartyDivisor, at most EventPoachersMaxCount. -->
+    <EventPoachersPartyDivisor>2</EventPoachersPartyDivisor>
+    <EventPoachersMaxCount>50</EventPoachersMaxCount>
+    <!-- RIVAL GANG (town): you fight for a gang leader.
+           His bodyguards with you: random EventGangBodyguardsMin to (EventGangBodyguardsMax - 1). The rival gang: the same number + EventGangEnemyExtra.
+           Won:  your employer takes EventGangPowerChange power from the rival; you get EventGangWinRogueryXp Roguery XP,
+                 + EventGangRelationChange relation with your employer and - EventGangRelationChange with the rival.
+           Lost: the rival takes the power instead; you get EventGangLoseRogueryXp Roguery XP. -->
+    <EventGangBodyguardsMin>14</EventGangBodyguardsMin>
+    <EventGangBodyguardsMax>17</EventGangBodyguardsMax>
+    <EventGangEnemyExtra>3</EventGangEnemyExtra>
+    <EventGangPowerChange>20</EventGangPowerChange>
+    <EventGangWinRogueryXp>500</EventGangWinRogueryXp>
+    <EventGangLoseRogueryXp>200</EventGangLoseRogueryXp>
+    <EventGangRelationChange>10</EventGangRelationChange>
+    <!-- TOWN ROBBER (town): robbers = EventRobberBodyguardsBase + random 0 to (EventRobberBodyguardsRandom - 1). Defaults: 3 to 7.
+           Won:  the shop owner takes EventRobberPowerChange power from the gang leader; town security + EventRobberSecurityWin;
+                 relation + EventRobberRobbedRelationWin with the shop owner and EventRobberRobberRelation with the gang leader.
+                 Reward goods: how many = workshop capital / EventRobberRewardCapitalDivisor / item value (at least 1); Trade XP = their value / EventRobberTradeXpDivisor.
+           Lost: the gang leader takes the power instead; town security - EventRobberSecurityLose; relation + EventRobberRobbedRelationLose with the shop owner (for trying). -->
+    <EventRobberBodyguardsBase>3</EventRobberBodyguardsBase>
+    <EventRobberBodyguardsRandom>5</EventRobberBodyguardsRandom>
+    <EventRobberPowerChange>10</EventRobberPowerChange>
+    <EventRobberSecurityWin>10</EventRobberSecurityWin>
+    <EventRobberSecurityLose>2</EventRobberSecurityLose>
+    <EventRobberRobbedRelationWin>10</EventRobberRobbedRelationWin>
+    <EventRobberRobberRelation>-5</EventRobberRobberRelation>
+    <EventRobberRobbedRelationLose>5</EventRobberRobbedRelationLose>
+    <EventRobberRewardCapitalDivisor>100</EventRobberRewardCapitalDivisor>
+    <EventRobberTradeXpDivisor>4</EventRobberTradeXpDivisor>
+    <!-- Town robber, you refuse to help: EventRobberRefuseRelation relation with the shop owner, he loses EventRobberRefusePowerLoss power,
+         and the town loses EventRobberRefuseProsperityLoss prosperity. -->
+    <EventRobberRefuseRelation>-1</EventRobberRefuseRelation>
+    <EventRobberRefusePowerLoss>5</EventRobberRefusePowerLoss>
+    <EventRobberRefuseProsperityLoss>10</EventRobberRefuseProsperityLoss>
+    <!-- Town robber: trait XP (+ or - depending on your answer) when the shop owner thanks you.
+         For scale, in the normal game: feeding your party well = +20, raiding a village = -30, executing a lord = -1000 Honor. -->
+    <EventRobberTraitXp>50</EventRobberTraitXp>
+    <!-- RECRUIT TRAINING (town; a task from the lord): offered only when the lord's party has at least ArenaTrainingRecruits healthy recruits of his culture.
+         In the arena you control the recruits one at a time against the party's healthy soldiers, until progress reaches ArenaTrainingGoal.
+           each hit by your side:      + ArenaTrainingProgressPerHit progress, (ArenaTrainingHitLeadershipXp + your Leadership) Leadership XP
+           each knockout by your side: + ArenaTrainingProgressPerKill progress, (ArenaTrainingKillLeadershipXp + ArenaTrainingKillLeadershipSkillFactor x your Leadership) Leadership XP
+         EASIER: lower ArenaTrainingGoal, or raise the progress per hit / knockout.
+         Success: EventTrainingSuccessRelation relation with the lord, TrainingLordReputation reputation with him (see REPUTATION), and the event reward from his clan.
+         Failure: EventTrainingFailRelation relation. Refusing the task: EventTrainingRefuseRelation relation. -->
+    <ArenaTrainingRecruits>5</ArenaTrainingRecruits>
+    <ArenaTrainingGoal>1500</ArenaTrainingGoal>
+    <ArenaTrainingProgressPerHit>10</ArenaTrainingProgressPerHit>
+    <ArenaTrainingProgressPerKill>40</ArenaTrainingProgressPerKill>
+    <ArenaTrainingHitLeadershipXp>20</ArenaTrainingHitLeadershipXp>
+    <ArenaTrainingKillLeadershipXp>50</ArenaTrainingKillLeadershipXp>
+    <ArenaTrainingKillLeadershipSkillFactor>3</ArenaTrainingKillLeadershipSkillFactor>
+    <EventTrainingSuccessRelation>10</EventTrainingSuccessRelation>
+    <EventTrainingFailRelation>-5</EventTrainingFailRelation>
+    <EventTrainingRefuseRelation>-1</EventTrainingRefuseRelation>
+    <!-- ABANDONED ORPHAN (after a raid): chance in percent that the child is a girl. -->
+    <EventOrphanFemaleChancePercent>50</EventOrphanFemaleChancePercent>
+    <!-- Ages (the top number itself is never picked): child 0 to EventOrphanChildAgeMax, mother EventOrphanMotherAgeMin to EventOrphanMotherAgeMax,
+         father = the mother's age + 0 to EventOrphanFatherAgeGapMax. -->
+    <EventOrphanChildAgeMax>3</EventOrphanChildAgeMax>
+    <EventOrphanMotherAgeMin>20</EventOrphanMotherAgeMin>
+    <EventOrphanMotherAgeMax>30</EventOrphanMotherAgeMax>
+    <EventOrphanFatherAgeGapMax>3</EventOrphanFatherAgeGapMax>
+
+    <!-- ═══ INTERFACE (change only if another mod's screen covers these) ══════ -->
+    <!-- Layer priority of the gear-selection screen. -->
+    <UiLayerPriority>1001</UiLayerPriority>
+    <!-- Layer order of the arena training panels (below menus and pop-ups). -->
+    <UiTrainingHudLayerOrder>10</UiTrainingHudLayerOrder>
+</Balance>

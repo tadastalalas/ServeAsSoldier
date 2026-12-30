@@ -1,0 +1,93 @@
+<Prefab>
+	<Constants>
+		<!-- Encyclopedia.Frame default layer = StdAssets\standart_popup = 1500x960; all offsets below are frame pixels -->
+		<Constant Name="Encyclopedia.Frame.Width" BrushLayer="Default" BrushName="Encyclopedia.Frame" BrushValueType="Width" />
+		<Constant Name="Encyclopedia.Frame.Height" BrushLayer="Default" BrushName="Encyclopedia.Frame" BrushValueType="Height" />
+		<Constant Name="Content.Top" Value="196" />
+		<Constant Name="Content.Height" Value="704" />
+		<Constant Name="Left.X" Value="40" />
+		<Constant Name="Left.Width" Value="380" />
+		<Constant Name="Tableau.Height" Value="520" />
+		<Constant Name="Grid.X" Value="455" />
+		<Constant Name="Grid.Width" Value="960" />
+		<Constant Name="Grid.Cell.Width" Value="240" />
+		<Constant Name="Grid.Cell.Height" Value="500" />
+		<Constant Name="Scrollbar.X" Value="1425" />
+		<Constant Name="SideButton.Width" Value="300" />
+		<Constant Name="SideButton.Height" Value="60" />
+	</Constants>
+	<Window>
+		<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000CC">
+			<Children>
+				<BrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Encyclopedia.Frame.Width" SuggestedHeight="!Encyclopedia.Frame.Height" HorizontalAlignment="Center" VerticalAlignment="Center" MarginBottom="35" Brush="Encyclopedia.Frame">
+					<Children>
+
+						<!-- Title band -->
+						<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="720" SuggestedHeight="155" HorizontalAlignment="Center" VerticalAlignment="Top" PositionXOffset="6" PositionYOffset="-18" Sprite="StdAssets\tabbar_popup" IsDisabled="true">
+							<Children>
+								<RichTextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" PositionYOffset="-25" Brush="Recruitment.Popup.Title.Text" Brush.FontSize="46" IsDisabled="true" Text="@TitleText" />
+							</Children>
+						</Widget>
+
+						<!-- Left column: name, full-body preview, equipment-type icons, Switch / Copy -->
+						<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Left.Width" SuggestedHeight="!Content.Height" HorizontalAlignment="Left" VerticalAlignment="Top" MarginLeft="!Left.X" MarginTop="!Content.Top">
+							<Children>
+								<RichTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40" VerticalAlignment="Top" Brush="Recruitment.Popup.Title.Text" Brush.FontSize="32" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@Name" />
+
+								<CharacterTableauWidget DataSource="{UnitCharacter}" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="!Tableau.Height" VerticalAlignment="Top" MarginTop="40" BodyProperties="@BodyProperties" IsFemale="@IsFemale" EquipmentCode="@EquipmentCode" CharStringId="@CharStringId" StanceIndex="@StanceIndex" BannerCodeText="@BannerCodeText" MountCreationKey="@MountCreationKey" ArmorColor1="@ArmorColor1" ArmorColor2="@ArmorColor2" IsEnabled="false" />
+
+								<!-- Weapon slots on the left edge, armor slots on the right edge, centred on the figure -->
+								<NavigatableListPanel DataSource="{WeaponsList}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" HorizontalAlignment="Left" VerticalAlignment="Top" MarginLeft="6" MarginTop="220">
+									<ItemTemplate>
+										<EquipmentTypeVisualBrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="35" SuggestedHeight="35" MarginBottom="5" Brush="EquipmentType.Image" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" IsVisible="@HasItem" Type="@Type" />
+									</ItemTemplate>
+								</NavigatableListPanel>
+								<NavigatableListPanel DataSource="{ArmorsList}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" HorizontalAlignment="Right" VerticalAlignment="Top" MarginRight="6" MarginTop="200">
+									<ItemTemplate>
+										<EquipmentTypeVisualBrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="35" SuggestedHeight="35" MarginBottom="5" Brush="EquipmentType.Image" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" IsVisible="@HasItem" Type="@Type" />
+									</ItemTemplate>
+								</NavigatableListPanel>
+
+								<ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!SideButton.Width" SuggestedHeight="!SideButton.Height" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="574" Brush="ButtonBrush2" Command.Click="Switch">
+									<Children>
+										<RichTextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="OverlayPopup.ButtonText" Brush.FontSize="28" Text="@SwitchText" />
+									</Children>
+								</ButtonWidget>
+								<ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!SideButton.Width" SuggestedHeight="!SideButton.Height" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="644" Brush="ButtonBrush2" Command.Click="Copy">
+									<Children>
+										<RichTextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="OverlayPopup.ButtonText" Brush.FontSize="28" Text="@CopyText" />
+									</Children>
+								</ButtonWidget>
+							</Children>
+						</Widget>
+
+						<!-- Right column: 4-wide card grid -->
+						<ScrollablePanel WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Grid.Width" SuggestedHeight="!Content.Height" HorizontalAlignment="Left" VerticalAlignment="Top" MarginLeft="!Grid.X" MarginTop="!Content.Top" MouseScrollAxis="Vertical" ClipRect="ListClipRect" InnerPanel="ListClipRect\List" VerticalScrollbar="..\RightSideScrollbar" AutoHideScrollBars="false">
+							<Children>
+								<Widget Id="ListClipRect" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true">
+									<Children>
+										<GridWidget Id="List" DataSource="{Cards}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" ColumnCount="4" DefaultCellWidth="!Grid.Cell.Width" DefaultCellHeight="!Grid.Cell.Height">
+											<ItemTemplate>
+												<SaSEquipmentCard />
+											</ItemTemplate>
+										</GridWidget>
+									</Children>
+								</Widget>
+							</Children>
+						</ScrollablePanel>
+
+						<ScrollbarWidget Id="RightSideScrollbar" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="!Content.Height" HorizontalAlignment="Left" VerticalAlignment="Top" MarginLeft="!Scrollbar.X" MarginTop="!Content.Top" AlignmentAxis="Vertical" MinValue="0" MaxValue="100" Handle="RightSideScrollbarHandle" UpdateChildrenStates="true">
+							<Children>
+								<ImageWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Center" Brush="Encyclopedia.Scrollbar.Flat.Bed" />
+								<ImageWidget Id="RightSideScrollbarHandle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="8" SuggestedHeight="50" VerticalAlignment="Top" Brush="Encyclopedia.Scrollbar.Flat.Handle" />
+							</Children>
+						</ScrollbarWidget>
+
+						<!-- Close, anchored to the frame's top-right corner -->
+						<ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="100" SuggestedHeight="100" HorizontalAlignment="Right" VerticalAlignment="Top" PositionXOffset="35" PositionYOffset="-35" Brush="Popup.CloseButton" Command.Click="Close" />
+					</Children>
+				</BrushWidget>
+			</Children>
+		</Widget>
+	</Window>
+</Prefab>
