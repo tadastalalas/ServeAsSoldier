@@ -19,7 +19,7 @@
 		<string id="FLT0000012" text="那我就告辞了。" />
 		<string id="FLT0000013" text="弟兄们对你赞誉有加，我的军士们也一样。你已赢得在队伍中更高的地位。去找我的铸剑师和铠甲匠领取你的新装备吧。" />
 		<string id="FLT0000014" text="这是我的荣幸，大人。" />
-		<string id="FLT0000015" text="我想以士兵身分在您的战团中效力。" />
+		<string id="FLT0000015" text="我想以士兵身份在您的战团中效力。" />
 		<string id="FLT0000016" text="我绝不会让你这种通缉犯加入我的队伍。" />
 		<string id="FLT0000017" text="我不要你待在我的战团里。你我合不来。" />
 		<string id="FLT0000018" text="关于您先前提出的领主之位……" />
@@ -30,7 +30,7 @@
 		<string id="FLT0000023" text="赐予你作为私人封地，以奖赏你的效力。" />
 		<string id="FLT0000024" text="我将赏赐你{AMOUNT}{COIN}，以奖赏你的效力。" />
 		<string id="FLT0000025" text="" />
-		<string id="FLT0000026" text="由于在{FACTION}中声望崇高，{HERO}以第{TIER}阶的身分从军" />
+		<string id="FLT0000026" text="由于在{FACTION}中声望崇高，{HERO}以第{TIER}阶的身份从军" />
 		<string id="FLT0000027" text="拜访武器匠" />
 		<string id="FLT0000028" text="与部队一同训练" />
 		<string id="FLT0000029" text="领主部队中人手不足或未受伤者不足" />
@@ -38,7 +38,7 @@
 		<string id="FLT0000031" text="战斗中将喊出所有编队的号令{newline}点击切换" />
 		<string id="FLT0000032" text="战斗号令：仅限玩家编队" />
 		<string id="FLT0000033" text="战斗中只喊出玩家所在编队的号令{newline}点击切换" />
-		<string id="FLT0000034" text="参加比武大会" />
+		<string id="FLT0000034" text="参加竞技大赛" />
 		<string id="FLT0000035" text="" />
 		<string id="FLT0000036" text="向指挥官请假" />
 		<string id="FLT0000037" text="请求调换职务" />
@@ -125,7 +125,7 @@
 		<string id="FLT0000119" text="参谋：你整天待在指挥官的营帐里筹划战事。{newline}每日经验：战术，外加领主获得的战术经验。" />
 		<string id="FLT0000120" text="无职务：你与弟兄们喝酒、赌博、闲聊，打发空闲时光。" />
 		<string id="FLT0000121" text="我是来教你们这群可悲的蛆虫怎么打仗的，所以给我仔细听好，照我说的每一句话去做！" />
-		<string id="FLT0000122" text="指挥新兵，透过对练取得足够经验以升级他们，完成任务。" />
+		<string id="FLT0000122" text="指挥新兵，通过对练取得足够经验以升级他们，完成任务。" />
 		<string id="FLT0000123" text="若所有新兵在取得足够经验之前全被击倒，任务即告失败。" />
 		<string id="FLT0000124" text="剩余新兵" />
 		<string id="FLT0000125" text="训练完成" />
@@ -208,25 +208,25 @@
 		<string id="FLT0000202" text="体能：" />
 		<string id="FLT0000203" text="选择要加入你的同伴" />
 		<string id="FLT0000204" text="投掷" />
-		<string id="FLT0000205" text="小兵之路：从军期间赢得比武大会，晋升所需经验获得量增加{PERCENT}%。" />
+		<string id="FLT0000205" text="小兵之路：从军期间赢得竞技大赛，晋升所需经验获得量增加{PERCENT}%。" />
 		<string id="FLT0000206" text="小兵之路：训练中计算技能经验时，伤害乘以{FACTOR}。" />
 		<string id="FLT0000207" text="小兵之路：战斗中以双手武器击倒敌人可获得{RENOWN}点声望。" />
 		<string id="FLT0000208" text="小兵之路：战斗中生命值低于{PERCENT}%时以近战击杀敌人可获得{RENOWN}点声望。" />
-		<string id="FLT0000209" text="小兵之路：战斗中徒步以长柄武器刺击击退敌人可获得{RENOWN}点声望。" />
+		<string id="FLT0000209" text="小兵之路：战斗中徒步以长杆武器刺击击退敌人可获得{RENOWN}点声望。" />
 		<string id="FLT0000210" text="小兵之路：所得薪饷增加{PERCENT}%。" />
 		<string id="FLT0000211" text="小兵之路：战斗中以弓击杀敌人可获得{RENOWN}点声望。" />
 		<string id="FLT0000212" text="小兵之路：战斗中以弓爆头可获得双倍技能经验。" />
-		<string id="FLT0000213" text="小兵之路：战斗中弩箭命中{DISTANCE}公尺以外的目标可获得双倍技能经验。" />
+		<string id="FLT0000213" text="小兵之路：战斗中弩箭命中{DISTANCE}米以外的目标可获得双倍技能经验。" />
 		<string id="FLT0000214" text="小兵之路：战斗中骑乘时以弩命中可获得双倍技能经验。" />
-		<string id="FLT0000215" text="小兵之路：战斗中以投掷武器击杀敌方英雄，可从你领主的家族获得{GOLD}金币赏金。" />
+		<string id="FLT0000215" text="小兵之路：战斗中以投掷武器击杀敌方英雄，可从你领主的家族获得{GOLD}第纳尔赏金。" />
 		<string id="FLT0000216" text="小兵之路：训练中以投掷武器击杀可获得{RENOWN}点声望。" />
-		<string id="FLT0000217" text="透过训练，{SKILL}获得1点专注点。" />
-		<string id="FLT0000218" text="透过训练，{ATTRIBUTE}获得1点属性点数。" />
+		<string id="FLT0000217" text="通过训练，{SKILL}获得1点专注点。" />
+		<string id="FLT0000218" text="通过训练，{ATTRIBUTE}获得1点属性点数。" />
 		<string id="FLT0000219" text="在后备队待命" />
 		<string id="FLT0000220" text="你正在后备队待命" />
 		<string id="FLT0000222" text="重返战斗" />
-		<string id="FLT0000223" text="透过每日职务，{SKILL}获得1点专注点" />
-		<string id="FLT0000224" text="透过每日职务，{ATTRIBUTE}获得1点属性点数" />
+		<string id="FLT0000223" text="通过每日职务，{SKILL}获得1点专注点" />
+		<string id="FLT0000224" text="通过每日职务，{ATTRIBUTE}获得1点属性点数" />
 		<string id="FLT0000225" text="按U切换角色" />
 		<string id="FLT0000226" text="正在操控{CHARACTER}" />
 		<string id="FLT0000227" text="按H切换自动训练" />
@@ -239,7 +239,7 @@
 		<string id="FLT0000234" text="我的亲随正需要你这样的人。" />
 		<string id="FLT0000235" text="抱歉，我很满意为{LORD}大人效力。" />
 		<string id="FLT0000236" text="抱歉，你我就是合不来。" />
-		<string id="FLT0000237" text="可以，但我可不便宜。我需要足够的金币来解除与{LORD}的从军誓约，还想自己留一点。总共需要{GOLD}{COIN}。" />
+		<string id="FLT0000237" text="可以，但我可不便宜。我需要足够的第纳尔来解除与{LORD}的从军誓约，还想自己留一点。总共需要{GOLD}{COIN}。" />
 		<string id="FLT0000238" text="可以，但我可不便宜。总共需要{GOLD}{COIN}。" />
 		<string id="FLT0000239" text="我们去酒馆喝一轮吧！我请客！" />
 		<string id="FLT0000240" text="你到底在打什么主意？想在我的酒里下毒，还是等我醉倒后偷我的钱袋？我看得出你不怀好意。如果你没别的话要说，就给我滚开。" />
@@ -275,7 +275,7 @@
 		<string id="FLT0000270" text="离开竞技场？" />
 		<string id="FLT0000271" text="在训练完成前离开将导致任务失败。{newline}离开竞技场？" />
 		<string id="FLT0000272" text="指挥官决定对这座城镇网开一面" />
-		<string id="FLT0000273" text="不准杀人，但你仍可借由夺取财物赚到不少金币。{newline}加入劫掠会影响你的名声与特质。" />
+		<string id="FLT0000273" text="不准杀人，但你仍可借由夺取财物赚到不少第纳尔。{newline}加入劫掠会影响你的名声与特质。" />
 		<string id="FLT0000274" text="我能和你部队里的其他人谈谈吗？" />
 		<string id="FLT0000275" text="改为替我效力如何？也许这袋{GOLD}{COIN}能说服你？" />
 		<string id="FLT0000276" text="如此慷慨的提议，我怎能拒绝。成交！" />
@@ -284,7 +284,7 @@
 		<string id="FLT0000279" text="官方配发的纯种马" />
 		<string id="FLT0000280" text="移交俘虏" />
 		<string id="FLT0000281" text="{HERO}，你俘虏敌人干得好！这当然值得奖赏。你想要什么？" />
-		<string id="FLT0000282" text="请给我金币{COIN}。" />
+		<string id="FLT0000282" text="请给我第纳尔{COIN}。" />
 		<string id="FLT0000283" text="能晋升就好了。" />
 		<string id="FLT0000284" text="获得{AMOUNT}点从军经验" />
 		<string id="FLT0000285" text="效忠" />
@@ -292,7 +292,7 @@
 		<string id="FLT0000287" text="你为{LEADER}及{KINGDOM}的领主们效力作战" />
 		<string id="FLT0000288" text="经验" />
 		<string id="FLT0000289" text="你在战斗中崭露头角，晋升至以下阶级：" />
-		<string id="FLT0000290" text="你的技能将提升如下：单手：{ONEHANDED}，双手：{TWOHANDED}，长柄：{POLEARM}，弓：{BOW}，弩：{CROSSBOW}，投掷：{THROWING}，骑术：{RIDING}，体能：{ATHLETICS}。你也能立即以第{TIER}阶的身分加入所选王国的军队" />
+		<string id="FLT0000290" text="你的技能将提升如下：单手：{ONEHANDED}，双手：{TWOHANDED}，长柄：{POLEARM}，弓：{BOW}，弩：{CROSSBOW}，投掷：{THROWING}，骑术：{RIDING}，体能：{ATHLETICS}。你也能立即以第{TIER}阶的身份加入所选王国的军队" />
 		<string id="FLT0000291" text="【训练】我想和铁匠们一起工作。" />
 		<string id="FLT0000292" text="【训练】我想确保弟兄们不缺任何东西。" />
 		<string id="FLT0000293" text="【训练】我想代表领主发言。" />
@@ -326,13 +326,13 @@
 		<string id="FLT0000322" text="胜算如何，等尘埃落定后再说吧。" />
 		<string id="FLT0000323" text="希望这些货物没在打斗中受损。" />
 		<string id="FLT0000324" text="这足以弥补我冒的风险了。" />
-		<string id="FLT0000325" text="金币不足……" />
-		<string id="FLT0000326" text="金币足够" />
+		<string id="FLT0000325" text="第纳尔不足……" />
+		<string id="FLT0000326" text="第纳尔足够" />
 		<string id="FLT0000327" text="带路吧！" />
 		<string id="FLT0000328" text="{LORD}的骑兵不够强：战力{STRENGTH}，需要{NEED}。" />
 		<string id="FLT0000329" text="这位贵族没有可加入的部队。" />
 		<string id="FLT0000330" text="这位贵族并未率领部队。" />
-		<string id="FLT0000331" text="无法加入佣兵家族的部队。" />
+		<string id="FLT0000331" text="无法加入雇佣兵家族的部队。" />
 		<string id="FLT0000332" text="这位贵族不属于任何王国。" />
 		<string id="FLT0000333" text="你无法从这场战斗中撤退。" />
 		<string id="FLT0000334" text="{ENEMY_KINGDOM}已向{SERVING_KINGDOM}宣战。" />
@@ -386,7 +386,7 @@
 		<string id="FLT0000382" text="小兵之路：领主的部队身处军队中时，每天有{PERCENT}%几率与该军队中一位随机领主的关系+1。" />
 		<string id="FLT0000383" text="小兵之路：从军期间与同性别领主获得的好感增加{PERCENT}%。" />
 		<string id="FLT0000384" text="小兵之路：从军期间与异性别领主获得的好感增加{PERCENT}%。" />
-		<string id="FLT0000385" text="小兵之路：将敌方英雄俘虏移交给领主所得的金币增加{PERCENT}%。" />
+		<string id="FLT0000385" text="小兵之路：将敌方英雄俘虏移交给领主所得的第纳尔增加{PERCENT}%。" />
 		<string id="FLT0000386" text="小兵之路：在骑兵出击中击败村民或商队，可获得其携带财物价值的{PERCENT}%。" />
 		<string id="FLT0000387" text="又来一个新兵。拿合身的，别弄丢了。你需要什么？" />
 		<string id="FLT0000388" text="看来你还是全身而退。你的装备用得有点旧了。你需要什么？" />
@@ -445,12 +445,12 @@
 		<string id="FLT0000442" text="帮我们规划航线。我想在天气变坏前登岸。" />
 		<string id="FLT0000443" text="【职位】我想管理船只和船员。" />
 		<string id="FLT0000444" text="【职位】我想在海上规划航线。" />
-		<string id="FLT0000445" text="实际效果：领主的部队会使用你的侦察技能与侦察兵专精来行军、发现敌人及判读踪迹。" />
-		<string id="FLT0000446" text="实际效果：领主的部队会使用你的管理技能与军需官专精来计算粮食消耗、部队薪饷与战斗士气。" />
-		<string id="FLT0000447" text="实际效果：领主的部队会使用你的医术技能与外科医生专精，使更多士兵只是负伤而非阵亡。" />
-		<string id="FLT0000448" text="实际效果：领主的部队会使用你的工程技能与工程师专精来建造攻城器械及进行围城。" />
-		<string id="FLT0000449" text="实际效果：领主的船只会使用你的水手长技能与大副专精。水手长经验来自船只损伤与修理。" />
-		<string id="FLT0000450" text="实际效果：领主的部队在海上会使用你的船长技能与领航员专精。航行时获得船长经验。" />
+		<string id="FLT0000445" text="实际效果：领主的部队会使用你的侦察技能与侦察兵特长来行军、发现敌人及判读踪迹。" />
+		<string id="FLT0000446" text="实际效果：领主的部队会使用你的管理技能与军需官特长来计算粮食消耗、部队薪饷与战斗士气。" />
+		<string id="FLT0000447" text="实际效果：领主的部队会使用你的医术技能与外科医生特长，使更多士兵只是负伤而非阵亡。" />
+		<string id="FLT0000448" text="实际效果：领主的部队会使用你的工程技能与工程师特长来建造攻城器械及进行围城。" />
+		<string id="FLT0000449" text="实际效果：领主的船只会使用你的水手长技能与大副特长。水手长经验来自船只损伤与修理。" />
+		<string id="FLT0000450" text="实际效果：领主的部队在海上会使用你的船长技能与领航员特长。航行时获得船长经验。" />
 		<string id="FLT0000451" text="实际效果：领主的部队每天从你的操练中获得经验。你每天获得统御经验。" />
 		<string id="FLT0000452" text="仅供训练，对部队无效果：每日获得{SKILL}经验。" />
 		<string id="FLT0000453" text="你的{SKILL}：{PLAYER_SKILL}。{LORD}：{LORD_SKILL}。" />
@@ -509,7 +509,7 @@
 		<string id="FLT0000506" text="你也可以再多带一名同伴在身边，跟以前一样由你自掏腰包。" />
 		<string id="FLT0000507" text="你现在可以向领主请求军士职务了：操练新兵。你需要有力的嗓门和领主的信任，不过新兵们正需要你这样的人。" />
 		<string id="FLT0000508" text="你现在可以向我请求军士职务，操练新兵。让我看看你能带领他们，我就把这差事交给你。" />
-		<string id="FLT0000509" text="如果你的战术头脑够好，领主现在甚至可能想让你以参谋身分待在作战桌旁。" />
+		<string id="FLT0000509" text="如果你的战术头脑够好，领主现在甚至可能想让你以参谋身份待在作战桌旁。" />
 		<string id="FLT0000510" text="如果你有战术头脑，现在可以请求担任我的参谋之一。" />
 		<string id="FLT0000511" text="又多一张要吃饭的嘴。你会走在队伍最后面、挖茅坑、听令行事。活得够久的话，说不定还能学到点东西。" />
 		<string id="FLT0000512" text="我听说过你。能守住阵线的士兵值得这口饭。我用得上你。" />
@@ -549,14 +549,14 @@
 		<string id="FLT0000546" text="谢谢您，大人。我这就走。" />
 		<string id="FLT0000547" text="仔细想想，我还是留下来吧。" />
 		<string id="FLT0000548" text="你没有{AMOUNT}{COIN}。" />
-		<string id="FLT0000549" text="服役纪录" />
+		<string id="FLT0000549" text="服役记录" />
 		<string id="FLT0000550" text="下一军阶：{RANK}，还需{XP}点经验" />
 		<string id="FLT0000551" text="已达最高军阶" />
 		<string id="FLT0000552" text="服役期：剩余{DAYS}天" />
 		<string id="FLT0000553" text="服役期：已期满" />
 		<string id="FLT0000554" text="名声" />
 		<string id="FLT0000555" text="其他王国" />
-		<string id="FLT0000556" text="若你再次投效这位领主，将从你上次在他麾下担任的军阶起步；若你在王国中的名声足够，还能更高。以逃兵身分离开会降一级军阶。" />
+		<string id="FLT0000556" text="若你再次投效这位领主，将从你上次在他麾下担任的军阶起步；若你在王国中的名声足够，还能更高。以逃兵身份离开会降一级军阶。" />
 		<string id="FLT0000557" text="达到最高军阶，并在{KINGDOM}获得“{VALUED}”名声、在{LORD}处获得“{FAVOURED}”名声时，该王国的统治者将邀你成为封臣。" />
 		<string id="FLT0000558" text="在海上无处可逃。" />
 		<string id="FLT0000559" text="悄悄溜出{LORD}的营地。不被发现而逃脱的几率：{CHANCE}%。无论是否被抓，{FACTION}都会将你视为逃兵。" />
@@ -769,7 +769,7 @@
 		<string id="FLT0000766" text="{PERK} ({HERO})" />
 		<string id="FLT0000767" text="{PERK} ×{COUNT}" />
 		<string id="FLT0000768" text="{PERK}：+{AMOUNT}声望" />
-		<string id="FLT0000769" text="{PERK}：+{AMOUNT}金币" />
+		<string id="FLT0000769" text="{PERK}：+{AMOUNT}第纳尔" />
 		<string id="FLT0000770" text="{PERK}：+{AMOUNT}从军经验" />
 		<string id="FLT0000771" text="{PERK}：与{LORD}的好感+{AMOUNT}" />
 		<string id="FLT0000772" text="{PERK}：与{LORD}的关系+{AMOUNT}" />
@@ -778,11 +778,11 @@
 		<string id="FLT0000775" text="小兵之路：在战斗中徒步进行的近战命中和击杀获得的服役经验增加{PERCENT}%。" />
 		<string id="FLT0000776" text="小兵之路：战斗中以弩命中移动速度超过每秒{SPEED}米的敌人可获得双倍技能经验。" />
 		<string id="FLT0000777" text="小兵之路：在新兵训练事件中，你方的命中和击杀获得的训练进度增加{PERCENT}%。" />
-		<string id="FLT0000778" text="小兵之路：战斗中以投掷武器命中{DISTANCE}公尺以外的目标可获得双倍技能经验。" />
+		<string id="FLT0000778" text="小兵之路：战斗中以投掷武器命中{DISTANCE}米以外的目标可获得双倍技能经验。" />
 		<string id="FLT0000779" text="小兵之路：在军饷谈判、逃兵求情和退役求情中，你的论点更容易成功。" />
 		<string id="FLT0000780" text="小兵之路：担任军士职务时，领主部队中第{TIER}阶及以上的士兵每天多获得{XP}点经验。" />
 		<string id="FLT0000781" text="小兵之路：在村庄击败逃兵或偷猎者后，与当地一位名人的关系+{RELATION}。" />
-		<string id="FLT0000782" text="小兵之路：城镇劫匪和敌对帮派事件的金币，以及敌对帮派事件的流氓经验增加{PERCENT}%。" />
+		<string id="FLT0000782" text="小兵之路：城镇劫匪和敌对帮派事件的第纳尔，以及敌对帮派事件的流氓经验增加{PERCENT}%。" />
 		<string id="FLT0000783" text="{PERK}：+{AMOUNT}{SKILL}经验" />
 		<string id="FLT0000784" text="{PERK}：训练进度+{AMOUNT}" />
 		<string id="FLT0000785" text="{PERK}：你的论点更容易成功" />
@@ -802,7 +802,7 @@
 		<string id="FLT0000802" text="他们携带的财物价值" />
 		<string id="FLT0000803" text="你的份额" />
 		<string id="FLT0000804" text="战利品归{LORD}所有。" />
-		<string id="FLT0000805" text="掠夺的金币、货物、俘虏和解救的部队全部归{LORD}的部队所有。" />
+		<string id="FLT0000805" text="掠夺的第纳尔、货物、俘虏和解救的部队全部归{LORD}的部队所有。" />
 		<string id="FLT0000806" text="你的部下" />
 		<string id="FLT0000807" text="我想从辎重队取回我的随身物品。" />
 		<string id="FLT0000808" text="军官的特权。这是你在辎重车上的所有东西。" />
@@ -827,8 +827,8 @@
 		<string id="FLT0000827" text="我明白。时局艰难。" />
 		<string id="FLT0000828" text="你的人会编入我的队伍。军阶未到军官之前，你不能统领自己的部队。" />
 		<string id="FLT0000829" text="军阶未到军官之前，你不能统领自己的部队：你的人现在编入{LORD}的部队服役。" />
-		<string id="FLT0000830" text="{HERO}以第{TIER}阶的身分从军，即上次在{LORD}麾下担任的军阶。" />
-		<string id="FLT0000831" text="{HERO}以第{TIER}阶的身分从军，比上次在{LORD}麾下担任的军阶低一级：上次离开的方式未被遗忘。" />
+		<string id="FLT0000830" text="{HERO}以第{TIER}阶的身份从军，即上次在{LORD}麾下担任的军阶。" />
+		<string id="FLT0000831" text="{HERO}以第{TIER}阶的身份从军，比上次在{LORD}麾下担任的军阶低一级：上次离开的方式未被遗忘。" />
 		<string id="FLT0000832" text="三轮辩论。若获胜，他会组建新部队，你随他从军。若失败，他{DAYS}天内不会再听这件事；失言还会使关系{BLUNDER}。" />
 		<string id="FLT0000833" text="他没有忘记你上次在他麾下服役是如何结束的。" />
 		<string id="FLT0000834" text="他只会为信任的人押上一支新部队：在他那里的名声需达到“{BAND}”（{NEEDED}）。你的：{AMOUNT}。" />
@@ -836,7 +836,7 @@
 		<string id="FLT0000836" text="{CLAN}统领的部队已达上限（{LIMIT}）。" />
 		<string id="FLT0000837" text="他目前无法统领部队。" />
 		<string id="FLT0000838" text="不行。光凭几句话，我不会组建部队。[if:convo_grave]" />
-		<string id="FLT0000839" text="够了！你忘了自己的身分。退下。[if:convo_stern]" />
+		<string id="FLT0000839" text="够了！你忘了自己的身份。退下。[if:convo_stern]" />
 		<string id="FLT0000840" text="你竟敢就我自己的旗帜来教训我？[if:convo_stern]" />
 		<string id="FLT0000841" text="我上一次出征以惨败告终，跟随我的人为此付出了代价。我凭什么还要再领兵？" />
 		<string id="FLT0000842" text="言语换不回死者。" />
@@ -858,8 +858,8 @@
 		<string id="FLT0000858" text="你逃离了战场。{FACTION}会记住你是个逃兵。" />
 		<string id="FLT0000859" text="出城突击后，城门已在身后关闭。除了杀穿敌阵，别无出路。" />
 		<string id="FLT0000860" text="{SAS_PATRON.NAME}{?SAS_PATRON.GENDER}夫人{?}大人{\?}正为你的剑付钱。要多少钱才能买断你的契约？" />
-		<string id="FLT0000861" text="比武大会只在白天举行。" />
-		<string id="FLT0000862" text="{HERO}以第{TIER}阶的身分从军，凭借在{OLD_LORD}麾下的服役经历。" />
+		<string id="FLT0000861" text="竞技大赛只在白天举行。" />
+		<string id="FLT0000862" text="{HERO}以第{TIER}阶的身份从军，凭借在{OLD_LORD}麾下的服役经历。" />
 		<string id="FLT0000863" text="你的服役期从中断处继续：还剩{DAYS}天，薪饷每天{WAGE}{COIN}。" />
 		<string id="FLT0000864" text="我们分开之前你的服役期就已届满，之后再谈接下来的事。在那之前，每天{WAGE}{COIN}。" />
 		<string id="FLT0000865" text="{HERO}回到了{LORD}麾下。服役期从中断处继续，离开的日子不计在内。" />

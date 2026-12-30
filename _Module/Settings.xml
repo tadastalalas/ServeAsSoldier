@@ -20,6 +20,11 @@
 	<Level5XP>14780</Level5XP>
 	<Level6XP>20940</Level6XP>
 	<Level7XP>27310</Level7XP>
+
+	<!-- VASSALAGE
+	     VassalageOfferEnabled : true = at the highest rank, Valued by the kingdom and Favoured by your lord, the ruler offers you vassalage.
+	     false = he never makes the offer and you can serve on as long as you like. An offer he already made stays open. -->
+	<VassalageOfferEnabled>true</VassalageOfferEnabled>
 	
 	<!-- Allow retreat from random event battles -->
 	<AllowEventBattleSkip>true</AllowEventBattleSkip>

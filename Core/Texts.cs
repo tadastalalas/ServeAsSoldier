@@ -1353,7 +1353,7 @@ internal static class Texts
         public const string CardClass = "{=8cad4a279770f269c4bb0dc7a357ee1e}Class: ";
         public const string CardWeaponTier = "{=weaponTier}Weapon Tier: ";
         public const string CardSwingSpeed = "{=345a87fcc69f626ae3916939ef2fc135}Swing Speed: ";
-        public const string CardLength = "{=c6e4c8588ca9e42f6e1b47b11f0f367b}Length: ";
+        public const string CardLength = "{=XUtiwiYP}Length: ";
         public const string CardHandling = "{=ca8b1e8956057b831dfc665f54bae4b0}Handling: ";
         public const string CardWeaponLength = "{=5fa36d2798479803b4518a64beb4d732}Weapon Length: ";
         public const string CardAmmoLimit = "{=6adabc1f82216992571c3e22abc164d7}Ammo Limit: ";

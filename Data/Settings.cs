@@ -23,6 +23,10 @@ public class Settings
     public int Level6XP = 20940;
     public int Level7XP = 27310;
 
+    // ── Vassalage ──────────────────────────────────────────────────────────
+    // The ruler's offer at the highest rank (EnlistmentBehavior.Ticks.cs). false = never made; one already made stays open.
+    public bool VassalageOfferEnabled = true;
+
     // ── Random events ──────────────────────────────────────────────────────
     public bool AllowEventBattleSkip = true;
 

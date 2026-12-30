@@ -38,7 +38,7 @@
 		<string id="FLT0000031" text="戰鬥中將喊出所有編隊的號令{newline}點擊切換" />
 		<string id="FLT0000032" text="戰鬥號令：僅限玩家編隊" />
 		<string id="FLT0000033" text="戰鬥中只喊出玩家所在編隊的號令{newline}點擊切換" />
-		<string id="FLT0000034" text="參加比武大會" />
+		<string id="FLT0000034" text="參加競技大賽" />
 		<string id="FLT0000035" text="" />
 		<string id="FLT0000036" text="向指揮官請假" />
 		<string id="FLT0000037" text="請求調換職務" />
@@ -208,7 +208,7 @@
 		<string id="FLT0000202" text="體能：" />
 		<string id="FLT0000203" text="選擇要加入你的同伴" />
 		<string id="FLT0000204" text="投擲" />
-		<string id="FLT0000205" text="小兵之路：從軍期間贏得比武大會，晉升所需經驗獲得量增加{PERCENT}%。" />
+		<string id="FLT0000205" text="小兵之路：從軍期間贏得競技大賽，晉升所需經驗獲得量增加{PERCENT}%。" />
 		<string id="FLT0000206" text="小兵之路：訓練中計算技能經驗時，傷害乘以{FACTOR}。" />
 		<string id="FLT0000207" text="小兵之路：戰鬥中以雙手武器擊倒敵人可獲得{RENOWN}點聲望。" />
 		<string id="FLT0000208" text="小兵之路：戰鬥中生命值低於{PERCENT}%時以近戰擊殺敵人可獲得{RENOWN}點聲望。" />
@@ -858,7 +858,7 @@
 		<string id="FLT0000858" text="你逃離了戰場。{FACTION}會記住你是個逃兵。" />
 		<string id="FLT0000859" text="出城突擊後，城門已在身後關閉。除了殺穿敵陣，別無出路。" />
 		<string id="FLT0000860" text="{SAS_PATRON.NAME}{?SAS_PATRON.GENDER}夫人{?}大人{\?}正為你的劍付錢。要多少錢才能買斷你的契約？" />
-		<string id="FLT0000861" text="比武大會只在白天舉行。" />
+		<string id="FLT0000861" text="競技大賽只在白天舉行。" />
 		<string id="FLT0000862" text="{HERO}以第{TIER}階的身分從軍，憑藉在{OLD_LORD}麾下的服役經歷。" />
 		<string id="FLT0000863" text="你的服役期從中斷處繼續：還剩{DAYS}天，薪餉每天{WAGE}{COIN}。" />
 		<string id="FLT0000864" text="我們分開之前你的服役期就已屆滿，之後再談接下來的事。在那之前，每天{WAGE}{COIN}。" />

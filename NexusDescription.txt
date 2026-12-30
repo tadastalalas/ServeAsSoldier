@@ -2,7 +2,7 @@
 [size=4]Rise from [color=#93c47d]Private[/color] to [color=#93c47d]Champion[/color]. Earn your pay, your gear and your lord's trust.[/size]
 [size=4]Retire with honour, become a [color=#93c47d]vassal[/color] - or [color=#93c47d]desert[/color] and hope you are not caught.[/size]
 
-[color=#93c47d][size=3]Supported game versions: 1.5.7. And legacy 1.4.8, 1.3.15, 1.2.12.[/size][/color]
+[color=#93c47d][size=3]Supported game versions: 1.5.8. And legacy 1.4.8, 1.3.15, 1.2.12.[/size][/color]
 
 [img]https://i.ibb.co/Xfc7wWpG/Nexus-Description-Logo.jpg[/img]
 
@@ -32,14 +32,17 @@
 [color=#6fa8dc]   What happens to my own troops? [/color]Below officer rank [color=#e06666]your regular troops join the lord's party for good[/color], you don't get them back. Your companions and family stay with you.
 [color=#6fa8dc]   What happens to my own gear? [/color]Your inventory waits for you in the baggage train, and what you wore stays with you. [color=#e06666]If you desert or lose your lord, the baggage is lost.[/color]
 
-[color=#ffff00][size=4]What's new in v1.5.7.10 (since v1.5.7.9)[/size][/color]
-[color=#ffd966]   New setting: turn off the kingdom and troop screens at the end of character creation.[/color]
-[color=#93c47d]   This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files".[/color]
-[color=#ffd966]   Harmony 2.4.3 or newer is now required.[/color]
-[color=#93c47d]   Fixed: the illegal poachers battle crashed with Procedural Scenes.[/color]
+[color=#ffff00][size=4]What's new in v1.5.8.0 (since v1.5.7.10)[/size][/color]
+[color=#ffd966]   Updated for game version 1.5.8 (War Sails 1.3.8).[/color]
+[color=#93c47d]   Added a setting to turn off the vassalage offer: VassalageOfferEnabled in Settings.xml (default on).[/color]
+[color=#ffd966]   The camp menu now tells you when you have enough XP for officer rank and only your lord's trust is missing.[/color]
+[color=#93c47d]   While you serve, the game's own random events for party leaders no longer come up, except those about your own workshops and fiefs.[/color]
+[color=#ffd966]   Fixed: a crash after winning a naval battle as a soldier, and "Length" on the equipment card always being in English.[/color]
+[color=#93c47d]   Tournaments now have the game's own name in Chinese. Thanks to Cartoonist57.[/color]
+[color=#ffd966]   Improved the Simplified Chinese translation: it now uses the game's own words. Thanks to Cartoonist57.[/color]
 
 [color=#ffff00][size=4]Features[/size][/color]
-   Everything below is part of the mod from the start. Under Settings you can [color=#e06666]turn off[/color] the Allegiance and Experience screens at the end of character creation, each random event and the training of your own troops.
+   Everything below is part of the mod from the start. Under Settings you can [color=#e06666]turn off[/color] the Allegiance and Experience screens at the end of character creation, the vassalage offer, each random event and the training of your own troops.
 
 [color=#6fa8dc][size=3]Enlist with a lord[/size][/color]
 [color=#ffd966]   He greets you by the rank you would join at and offers you pay for a term.[/color]
@@ -161,6 +164,7 @@ Want to translate or fix a translation? [color=#93c47d]You have the permission[/
 [color=#6fa8dc]Ranks[/color]
 [color=#ffd966]   Daily XP[/color] - default [color=#93c47d]32[/color]
 [color=#ffd966]   XP needed for each rank[/color] - default [color=#93c47d]1840 / 3750 / 6230 / 9870 / 14780 / 20940 / 27310[/color]
+[color=#ffd966]   Vassalage offer[/color] - default [color=#6aa84f]on[/color] (off = the ruler never offers you a place among his lords)
 
 [color=#6fa8dc]Random events[/color]
 [color=#ffd966]   Bandit ambush[/color] - default [color=#6aa84f]on[/color], chance [color=#93c47d]1 in 2500[/color] every hour
@@ -186,7 +190,7 @@ Want to translate or fix a translation? [color=#93c47d]You have the permission[/
 [color=#6fa8dc]   Updating:[/color] keep a copy of the files you edited, the new version brings its own.
 
 [color=#ffff00][size=4]Game versions[/size][/color]
-[color=#93c47d]   1.5.7[/color]. For 1.4.8, use the last version for it under "Old files". Also legacy downloads: 1.3.15, 1.2.12.
+[color=#93c47d]   1.5.8[/color]. For 1.4.8, use the last version for it under "Old files". Also legacy downloads: 1.3.15, 1.2.12.
    War Sails is optional.
 
 [color=#ffff00][size=4]Compatibility[/size][/color]

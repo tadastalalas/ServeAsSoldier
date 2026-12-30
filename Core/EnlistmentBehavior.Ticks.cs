@@ -536,7 +536,7 @@ public partial class EnlistmentBehavior
         // Promotion first; vassalage / retirement only on a day without a rank-up.
         if (leveledUp)
             OfferPromotion(lord, fromTier);
-        else if (!EnlistmentState.KingVassalOffered.Contains(faction) && IsVassalReputationMet(lord))
+        else if (SubModule.Settings.VassalageOfferEnabled && !EnlistmentState.KingVassalOffered.Contains(faction) && IsVassalReputationMet(lord))
             OfferVassalage(lord, faction);
         else if (EnlistRules.IsRetirementOfferDue)
             OfferRetirement(lord);

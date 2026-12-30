@@ -252,6 +252,9 @@ public partial class EnlistmentBehavior
         AppendStatusLine(_rankLabel, RankTitle(EnlistmentState.Tier, true));
         AppendStatusLine(_formationLabel, FormationText().ToString());
         AppendStatusLine(_xpLabel, EnlistRules.IsMaxTier ? EnlistmentState.Xp.ToString() : EnlistmentState.Xp + " / " + EnlistmentState.NextLevelXp[EnlistmentState.Tier]);
+        // XP reached, only the lord's trust holds the officer rank back: without this line "15779 / 14780" looks like a bug.
+        if (IsOnlyTrustMissing())
+            _statusText.Append(NextRankLine(EnlistmentState.Tier + 1, true)).Append('\n');
         AppendStatusLine(_dutyLabel, GetDutyDescription(EnlistmentState.Duty));
         return _statusText.ToString();
     }
@@ -888,7 +891,19 @@ public partial class EnlistmentBehavior
         if (EnlistRules.IsMaxTier)
             return _highestRankText.ToString();
         int nextTier = EnlistmentState.Tier + 1;
-        bool trustNeeded = IsOfficerGateClosed(nextTier);
+        TextObject line = NextRankLine(nextTier, IsOfficerGateClosed(nextTier));
+        if (SaSApiHooks.PromotionVetoReason(nextTier) is { } held)
+            line = TwoSentences(line, held);
+        return line.ToString();
+    }
+
+    // Same XP check as the daily rank-up (Ticks.cs).
+    private static bool IsOnlyTrustMissing() =>
+        !EnlistRules.IsMaxTier && EnlistmentState.Xp > EnlistmentState.NextLevelXp[EnlistmentState.Tier] && IsOfficerGateClosed(EnlistmentState.Tier + 1);
+
+    // Without PromotionVeto: the camp menu asks for this line on every tick, and other mods' handlers must not run that often.
+    private static TextObject NextRankLine(int nextTier, bool trustNeeded)
+    {
         TextObject line = new(trustNeeded ? Texts.Ids.NextRankXPAndTrust : Texts.Ids.NextRankXPToGo);
         line.SetTextVariable("RANK", RankTitle(nextTier, false));
         line.SetTextVariable("XP", Math.Max(0, EnlistmentState.NextLevelXp[EnlistmentState.Tier] - EnlistmentState.Xp + 1));
@@ -897,9 +912,7 @@ public partial class EnlistmentBehavior
             line.SetTextVariable("LORD", lord.Name);
             line.SetTextVariable("BAND", BandName(ReputationBand.Trusted));
         }
-        if (SaSApiHooks.PromotionVetoReason(nextTier) is { } held)
-            line = TwoSentences(line, held);
-        return line.ToString();
+        return line;
     }
 
     private static string TermText()
@@ -911,7 +924,7 @@ public partial class EnlistmentBehavior
         return line.ToString();
     }
 
-    // Lord and his kingdom with their bands (+ the vassalage requirements until offered), re-enlist note, then other kingdoms above 0.
+    // Lord and his kingdom with their bands (+ the vassalage requirements until offered, not with VassalageOfferEnabled off), re-enlist note, then other kingdoms above 0.
     private static void AppendReputation(StringBuilder text)
     {
         text.Append(Bold(_reputationHeader)).Append('\n');
@@ -920,7 +933,7 @@ public partial class EnlistmentBehavior
         IFaction faction = lord.MapFaction;
         AppendReputationLine(text, lord.Name, GetLordReputation(lord));
         AppendReputationLine(text, faction.Name, GetKingdomReputation(faction));
-        if (faction is Kingdom && EnlistmentState.KingVassalOffered?.Contains(faction) != true)
+        if (SubModule.Settings.VassalageOfferEnabled && faction is Kingdom && EnlistmentState.KingVassalOffered?.Contains(faction) != true)
         {
             TextObject vassal = new(Texts.Ids.AtReputationWithItsRuler);
             vassal.SetTextVariable("KINGDOM", faction.Name);
