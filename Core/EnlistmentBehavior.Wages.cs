@@ -1,4 +1,5 @@
 ﻿using System;
+using ServeAsSoldier.Diagnostics;
 using TaleWorlds.Library;
 using TaleWorlds.CampaignSystem;
 using TaleWorlds.CampaignSystem.Actions;
@@ -8,7 +9,7 @@ using TaleWorlds.Localization;
 
 namespace ServeAsSoldier.Core;
 
-// SaS-FEATURE: Daily soldier's wage = tier × Balance.WagePerTier (× Balance.PerkStandardBearerWageFactor with Standard Bearer), paid by the lord's clan (SaSClanFinanceModel) plus a negotiated raise for the term (pay bargaining), nothing on days his clan cannot afford it; every other SaS payment moves gold out of a real purse (TryPay), nothing when the payer cannot cover all of it; kill pay for the player's own kills in the lord's battles (yellow chat line per kill; paid after a win, from 10 kills handed over in a conversation by his best soldier / from OfficerTier the lord, with lord reputation per 10 kills; a purse that cannot cover it: the talk still comes with an apology, the gold is forgiven for more lord reputation and relation); random-event pay = Balance.EventRewardWageDays × wage (EventReward), ambush / poachers wins add it to the kill pay | gate: IsEnlisted
+// SaS-FEATURE: Daily soldier's wage = tier × Balance.WagePerTier (× Balance.PerkStandardBearerWageFactor with Standard Bearer), paid by the lord's clan (SaSClanFinanceModel) plus a negotiated raise for the term (pay bargaining), nothing on days his clan cannot afford it or his own troops get no pay at all (vanilla's MobileParty.HasUnpaidWages); days without pay in a row are counted and from Balance.LeaveUnpaidDays open a free discharge (Enlist.cs); every other SaS payment moves gold out of a real purse (TryPay), nothing when the payer cannot cover all of it; kill pay for the player's own kills in the lord's battles (yellow chat line per kill; paid after a win, from 10 kills handed over in a conversation by his best soldier / from OfficerTier the lord, with lord reputation per 10 kills; a purse that cannot cover it: the talk still comes with an apology, the gold is forgiven for more lord reputation and relation); random-event pay = Balance.EventRewardWageDays × wage (EventReward), ambush / poachers wins add it to the kill pay | gate: IsEnlisted
 public partial class EnlistmentBehavior
 {
     // Recomputes today's soldier's wage into EnlistmentState.DailyWage and returns it.
@@ -28,9 +29,33 @@ public partial class EnlistmentBehavior
     internal static int WageRaise(int tier, int percent) =>
         percent <= 0 ? 0 : Math.Max((int)Math.Round(TierWage(tier) * percent / (double)PercentScale), Math.Min(tier, SubModule.Balance.BargainRaiseMinGold));
 
-    // The lord's clan holds enough gold for today's wage and negotiated raise; otherwise nothing is paid. Refreshes DailyWage.
-    internal static bool LordCanPay() =>
-        EnlistRules.Lord?.Clan is Clan clan && clan.Gold >= UpdateDailyWage() + WageRaise();
+    // The lord's clan holds enough gold for today's wage and negotiated raise, and the lord's own troops are paid too; otherwise nothing is paid. Refreshes DailyWage.
+    internal static bool LordCanPay()
+    {
+        int wage = UpdateDailyWage() + WageRaise();
+        return EnlistRules.Lord?.Clan is Clan clan && clan.Gold >= wage && !EnlistRules.AreLordTroopsUnpaid;
+    }
+
+    // The player clan's daily pay-out (SaSClanFinanceModel; the wage lines are in its result already). Paid: the same gold leaves the lord's clan and the count ends.
+    // Unpaid: counted and told to the player, with the free discharge once it is open.
+    internal static void SettleWageDay(bool paid)
+    {
+        if (EnlistRules.Lord is not { } lord)
+            return;
+        if (paid)
+        {
+            if (LordPayer is { } payer)
+                GiveGoldAction.ApplyBetweenCharacters(payer, null, EnlistmentState.DailyWage + WageRaise(), true);
+            EnlistmentState.UnpaidDays = 0;
+            return;
+        }
+        EnlistmentState.UnpaidDays++;
+        SaSLogger.Debug($"No wage today: {lord.Name}'s clan has {lord.Clan?.Gold} gold, his troops' unpaid share {EnlistRules.LordParty?.HasUnpaidWages}; days without pay {EnlistmentState.UnpaidDays}.");
+        TextObject text = new(EnlistRules.IsUnpaidLeaveOpen ? Texts.Ids.UnpaidMayLeave : Texts.Ids.ClanCannotPayYourWages);
+        text.SetTextVariable("LORD", lord.Name);
+        text.SetTextVariable("DAYS", EnlistmentState.UnpaidDays);
+        MBInformationManager.AddQuickInformation(text, 0, lord.CharacterObject, null, "");
+    }
 
     // Purse of the lord's clan (a clan's gold is its leader's).
     internal static Hero? LordPayer => EnlistRules.Lord?.Clan?.Leader;

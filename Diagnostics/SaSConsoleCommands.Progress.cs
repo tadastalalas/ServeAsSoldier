@@ -22,7 +22,7 @@ internal static partial class SaSConsoleCommands
         return Done("add_xp", $"Adding {xp} service XP on the next tick (XP {EnlistmentState.Xp} -> {EnlistmentState.Xp + xp}); rank-ups come with the next daily tick (sas.daily).");
     }
 
-    // sas.daily: the SaS daily tick once (vanilla's does not run): daily XP, duty XP, rank-up → promotion dialog, else vassal / retirement offer, wage.
+    // sas.daily: the SaS daily tick once (vanilla's does not run): daily XP, duty XP, rank-up → promotion dialog, else vassal / retirement offer. The wage comes with the game's own day.
     [CommandLineFunctionality.CommandLineArgumentFunction("daily", Group)]
     private static string Daily(List<string> args)
     {
@@ -30,6 +30,18 @@ internal static partial class SaSConsoleCommands
             return Fail("daily", error);
         QueueIfReady("daily", _ => SubModule.Enlistment.DailyTick());
         return Done("daily", "Running the SaS daily tick on the next tick.");
+    }
+
+    // sas.unpaid <n>: days in a row without pay, as if the lord's clan had been broke (EnlistRules.IsUnpaidLeaveOpen); the next paid day clears it.
+    [CommandLineFunctionality.CommandLineArgumentFunction("unpaid", Group)]
+    private static string Unpaid(List<string> args)
+    {
+        if (ReadyError() is { } error)
+            return Fail("unpaid", error);
+        if (!int.TryParse(JoinArgs(args), out int days) || days < 0 || days > SubModule.Balance.RetireTermDays)
+            return Fail("unpaid", $"Usage: sas.unpaid <0-{SubModule.Balance.RetireTermDays}>.");
+        QueueIfReady("unpaid", _ => EnlistmentState.UnpaidDays = days);
+        return Done("unpaid", $"Setting days without pay {EnlistmentState.UnpaidDays} -> {days} on the next tick (free to leave from {SubModule.Balance.LeaveUnpaidDays}).");
     }
 
     // sas.promote: the XP the next tier still needs, then the daily tick → the normal promotion dialog.

@@ -864,5 +864,8 @@
 		<string id="FLT0000864" text="Deine Dienstzeit war schon abgeleistet, bevor wir getrennt wurden, also reden wir darüber, wie es weitergeht. Bis dahin {WAGE}{COIN} pro Tag." />
 		<string id="FLT0000865" text="{HERO} ist wieder im Dienst von {LORD}. Die Dienstzeit geht weiter, wo sie aufgehört hat; die Tage der Abwesenheit zählen nicht." />
 		<string id="FLT0000866" text="Nicht, solange die Stadt belagert wird." />
+		<string id="FLT0000867" text="Meine Schatztruhe ist leer, und du hast keinen Sold bekommen. Ich kann dich nicht an deinen Eid binden, wenn ich mein eigenes Wort nicht gehalten habe. Geh, wenn du willst. Du schuldest mir nichts.[if:convo_grave]" />
+		<string id="FLT0000868" text="Tage ohne Sold vom Clan von {LORD}: {DAYS}. Du kannst jetzt gehen, ohne zu zahlen und ohne Beziehung zu verlieren." />
+		<string id="FLT0000869" text="Der Clan von {LORD} kann deinen Sold noch immer nicht bezahlen. Bitte um Urlaub, und du kannst frei gehen." />
 	</strings>
 </base>

@@ -864,5 +864,8 @@
 		<string id="FLT0000864" text="Hizmet dönemin biz ayrılmadan önce zaten dolmuştu, sonrasını konuşuruz. O zamana kadar günde {WAGE}{COIN}." />
 		<string id="FLT0000865" text="{HERO}, yeniden {LORD} hizmetinde. Dönem kaldığı yerden devam ediyor; uzakta geçen günler sayılmaz." />
 		<string id="FLT0000866" text="Şehir kuşatma altındayken olmaz." />
+		<string id="FLT0000867" text="Hazinem boş ve sen maaşını alamadın. Ben kendi sözümü tutmamışken seni yeminine bağlı tutamam. İstersen git. Bana hiçbir borcun yok.[if:convo_grave]" />
+		<string id="FLT0000868" text="{LORD} klanından maaş alamadığın gün sayısı: {DAYS}. Artık ödeme yapmadan ve ilişki kaybetmeden ayrılabilirsin." />
+		<string id="FLT0000869" text="{LORD} klanı maaşını hâlâ ödeyemiyor. İzin istersen serbestçe ayrılabilirsin." />
 	</strings>
 </base>

@@ -121,6 +121,7 @@ public partial class EnlistmentBehavior
                 {
                     RefreshVisitOption();
                     RefreshTournamentOption();
+                    RefreshAskLeaveOption();
                 }
             }
             ApplyMissedTownEntry(lordParty);
@@ -541,13 +542,8 @@ public partial class EnlistmentBehavior
         else if (EnlistRules.IsRetirementOfferDue)
             OfferRetirement(lord);
 
-        // After the rank-up so today's pay uses the new tier.
-        if (!LordCanPay())
-        {
-            TextObject unpaid = new(Texts.Ids.ClanCannotPayYourWages);
-            unpaid.SetTextVariable("LORD", lord.Name);
-            MBInformationManager.AddQuickInformation(unpaid, 0, lord.CharacterObject, null, "");
-        }
+        // After the rank-up: the wage shown is the new tier's. Paid with the clans' daily finances (SaSClanFinanceModel, SettleWageDay).
+        UpdateDailyWage();
     }
 
     private void OfferPromotion(Hero lord, int fromTier)

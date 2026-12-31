@@ -864,5 +864,8 @@
 		<string id="FLT0000864" text="La tua ferma era già compiuta quando ci siamo separati, quindi parleremo di cosa viene dopo. Fino ad allora, {WAGE}{COIN} al giorno." />
 		<string id="FLT0000865" text="{HERO} è di nuovo al servizio di {LORD}. La ferma riprende da dove si era fermata; i giorni di assenza non contano." />
 		<string id="FLT0000866" text="Non finché la città è sotto assedio." />
+		<string id="FLT0000867" text="I miei forzieri sono vuoti, e tu non hai ricevuto la tua paga. Non posso vincolarti al tuo giuramento se io non ho mantenuto la mia parola. Va', se lo desideri. Non mi devi nulla.[if:convo_grave]" />
+		<string id="FLT0000868" text="Giorni senza paga dal clan di {LORD}: {DAYS}. Puoi andartene ora senza pagare e senza perdere relazione." />
+		<string id="FLT0000869" text="Il clan di {LORD} non può ancora pagarti la paga. Chiedi licenza e potrai andartene liberamente." />
 	</strings>
 </base>

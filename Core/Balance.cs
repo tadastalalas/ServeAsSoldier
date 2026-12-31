@@ -200,6 +200,8 @@ public class Balance
     public int LeaveMinServiceDays = 14;
     public int LeaveBuyoutWagePercent = 50;
     public int LeaveOfficerRelationPenalty = -10;
+    // Days in a row without the soldier's wage after which the lord lets him go for free (no MinServiceDays, buy-out or relation loss); 0 = never.
+    public int LeaveUnpaidDays = 3;
     // Discharge plea (persuasion talk, once per term): won = leave without buy-out / relation loss; a blunder costs BlunderRelation and bars asking for LockDays.
     public float LeavePleaGoal = 2f;
     public PersuasionDifficulty LeavePleaDifficulty = PersuasionDifficulty.MediumHard;

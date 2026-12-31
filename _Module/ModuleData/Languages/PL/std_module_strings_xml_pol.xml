@@ -864,5 +864,8 @@
 		<string id="FLT0000864" text="Twój okres służby minął, zanim nas rozdzielono, więc porozmawiamy o tym, co dalej. Do tego czasu {WAGE}{COIN} dziennie." />
 		<string id="FLT0000865" text="{HERO} wraca do służby u lorda {LORD}. Okres służby trwa dalej od miejsca, w którym go przerwano; dni nieobecności się nie liczą." />
 		<string id="FLT0000866" text="Nie, dopóki miasto jest oblężone." />
+		<string id="FLT0000867" text="Mój skarbiec jest pusty, a twój żołd nie został wypłacony. Nie mogę wymagać od ciebie dotrzymania przysięgi, skoro moje własne słowo nie zostało dotrzymane. Odejdź, jeśli chcesz. Nie masz wobec mnie żadnego długu.[if:convo_grave]" />
+		<string id="FLT0000868" text="Dni bez żołdu od klanu lorda {LORD}: {DAYS}. Możesz teraz odejść bez płacenia i bez utraty relacji." />
+		<string id="FLT0000869" text="Klan lorda {LORD} nadal nie może wypłacić ci żołdu. Poproś o przepustkę, a możesz swobodnie odejść." />
 	</strings>
 </base>

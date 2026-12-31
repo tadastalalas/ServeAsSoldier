@@ -864,5 +864,8 @@
 		<string id="FLT0000864" text="Ton engagement était déjà accompli quand nous avons été séparés, alors nous parlerons de la suite. D'ici là, {WAGE}{COIN} par jour." />
 		<string id="FLT0000865" text="{HERO} est de retour au service de {LORD}. L'engagement reprend là où il s'était arrêté ; les jours d'absence ne comptent pas." />
 		<string id="FLT0000866" text="Pas tant que la ville est assiégée." />
+		<string id="FLT0000867" text="Mes coffres sont vides, et tu n'as pas touché ta solde. Je ne peux pas exiger que tu tiennes ton serment quand je n'ai pas tenu ma propre parole. Pars, si tu le souhaites. Tu ne me dois rien.[if:convo_grave]" />
+		<string id="FLT0000868" text="Jours sans solde de la part du clan de {LORD} : {DAYS}. Vous pouvez partir maintenant sans payer et sans perdre de relation." />
+		<string id="FLT0000869" text="Le clan de {LORD} ne peut toujours pas payer votre solde. Demandez une permission et vous pourrez partir librement." />
 	</strings>
 </base>

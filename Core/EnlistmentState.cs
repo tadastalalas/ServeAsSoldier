@@ -24,6 +24,8 @@ internal static class EnlistmentState
 	internal static int DailyWage;
 	// Negotiated raise for the current term, percent of the tier's base wage (EnlistmentBehavior.WageRaise); 0 = standard pay. Saved.
 	internal static int WageRaisePercent;
+	// Days in a row without the soldier's wage (EnlistmentBehavior.SettleWageDay); EnlistRules.IsUnpaidLeaveOpen. Saved.
+	internal static int UnpaidDays;
 	// Kill pay (EnlistmentBehavior.Wages.cs): this battle's kills / gold, then the won amount waiting to be handed over. Saved.
 	internal static int BattleKills;
 	internal static int BattleKillGold;
@@ -156,6 +158,7 @@ internal static class EnlistmentState
 		Xp = 0;
 		DailyWage = 0;
 		WageRaisePercent = 0;
+		UnpaidDays = 0;
 		BattleKills = BattleKillGold = KillPayKills = KillPayGold = 0;
 		BattleRepKills = BattleOwnKillRep = BattleHeroKills = BattleTeamKills = RelationCarry = 0;
 		BattleFought = false;

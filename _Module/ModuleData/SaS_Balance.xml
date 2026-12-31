@@ -84,7 +84,8 @@
     <StartRenownPerTier>50</StartRenownPerTier>
 
     <!-- ═══ PAY ═══════════════════════════════════════════════════════════════ -->
-    <!-- Daily wage = your rank x this. Defaults: rank 1 = 12, rank 7 = 84 denars. Paid by the lord's clan; nothing on days it cannot pay.
+    <!-- Daily wage = your rank x this. Defaults: rank 1 = 12, rank 7 = 84 denars. Paid by the lord's clan; nothing on days it cannot pay
+         or the lord's own troops get no pay (the game stops paying them when his clan is short of gold).
          The wage is also the unit for most rewards and fines in this file ("wage days"), so raising it raises those too. -->
     <WagePerTier>12</WagePerTier>
     <!-- KILL PAY: gold for every enemy you kill or knock out yourself in the lord's battles.
@@ -364,6 +365,9 @@
     <LeaveBuyoutWagePercent>50</LeaveBuyoutWagePercent>
     <!-- Officers leave without paying but lose this much relation with the lord. -->
     <LeaveOfficerRelationPenalty>-10</LeaveOfficerRelationPenalty>
+    <!-- After this many days in a row without your wage, the lord lets you go at once: nothing to pay, no relation loss, no matter how long you served.
+         One paid day starts the count again. 0 = never. -->
+    <LeaveUnpaidDays>3</LeaveUnpaidDays>
     <!-- DISCHARGE PLEA ("Hear me out" in the ask-for-leave talk, once per term): a persuasion talk of three rounds (see PERSUASION TALKS).
          Won: you leave without the buy-out (officers: without the relation loss). Lost: the normal terms stand. -->
     <!-- Progress needed to win. Higher = harder. -->

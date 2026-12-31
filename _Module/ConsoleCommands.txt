@@ -19,7 +19,7 @@ WHEN THEY WORK
 
 SERVICE STATE
 sas.status
-    Shows your service: lord, kingdom, days served, tier, XP and the XP the next tier needs, duty, daily wage,
+    Shows your service: lord, kingdom, days served, tier, XP and the XP the next tier needs, duty, daily wage, days without pay,
     reputation with your lord and his kingdom, your term, your past service with this lord, whether a random event
     can start now, what your lord's party and yours are doing, and any order given with the commands below.
 sas.api
@@ -66,7 +66,10 @@ sas.remove_xp <n>
     Removes up to n service XP, never below the start of your current tier (use sas.demote for that).
 sas.daily
     Runs the mod's daily update once: daily and duty XP, the promotion talk if you have the XP for it (otherwise the
-    vassalage or retirement offer when due), and your wage. The game's own day does not pass.
+    vassalage or retirement offer when due). The game's own day does not pass, so no wage is paid.
+sas.unpaid <days>
+    Sets how many days in a row you went without pay. From 3 days (LeaveUnpaidDays in SaS_Balance.xml) your lord
+    lets you go for free when you ask for leave. The next day you are paid sets it back to 0.
 sas.promote
     Adds the XP the next tier still needs and runs the daily update, so you get the normal promotion talk.
     The officer ranks (tier 6 and up) also need Trusted reputation with your lord; the error tells the value.

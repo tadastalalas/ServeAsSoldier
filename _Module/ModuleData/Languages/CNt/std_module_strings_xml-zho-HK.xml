@@ -864,5 +864,8 @@
 		<string id="FLT0000864" text="我們分開之前你的服役期就已屆滿，之後再談接下來的事。在那之前，每天{WAGE}{COIN}。" />
 		<string id="FLT0000865" text="{HERO}回到了{LORD}麾下。服役期從中斷處繼續，離開的日子不計在內。" />
 		<string id="FLT0000866" text="城鎮被圍期間不行。" />
+		<string id="FLT0000867" text="我的金庫空了，你也沒能領到薪餉。我自己都沒有守住諾言，也就沒法要求你守住誓言。想走就走吧。你什麼也不欠我。[if:convo_grave]" />
+		<string id="FLT0000868" text="{LORD}的家族未支付薪餉的天數：{DAYS}。你現在可以離開，無需付錢，也不會損失關係。" />
+		<string id="FLT0000869" text="{LORD}的家族仍無法支付你的薪餉。只要請假，你就可以自由離開。" />
 	</strings>
 </base>

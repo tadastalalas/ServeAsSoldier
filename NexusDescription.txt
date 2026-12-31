@@ -32,14 +32,10 @@
 [color=#6fa8dc]   What happens to my own troops? [/color]Below officer rank [color=#e06666]your regular troops join the lord's party for good[/color], you don't get them back. Your companions and family stay with you.
 [color=#6fa8dc]   What happens to my own gear? [/color]Your inventory waits for you in the baggage train, and what you wore stays with you. [color=#e06666]If you desert or lose your lord, the baggage is lost.[/color]
 
-[color=#ffff00][size=4]What's new in v1.5.8.0 (since v1.5.7.10)[/size][/color]
-[color=#ffd966]   Updated for game version 1.5.8 (War Sails 1.3.8).[/color]
-[color=#93c47d]   Added a setting to turn off the vassalage offer: VassalageOfferEnabled in Settings.xml (default on).[/color]
-[color=#ffd966]   The camp menu now tells you when you have enough XP for officer rank and only your lord's trust is missing.[/color]
-[color=#93c47d]   While you serve, the game's own random events for party leaders no longer come up, except those about your own workshops and fiefs.[/color]
-[color=#ffd966]   Fixed: a crash after winning a naval battle as a soldier, and "Length" on the equipment card always being in English.[/color]
-[color=#93c47d]   Tournaments now have the game's own name in Chinese. Thanks to Cartoonist57.[/color]
-[color=#ffd966]   Improved the Simplified Chinese translation: it now uses the game's own words. Thanks to Cartoonist57.[/color]
+[color=#ffff00][size=4]What's new in v1.5.8.1 (since v1.5.8.0)[/size][/color]
+[color=#ffd966]   Your lord cannot pay you for 3 days in a row? Ask for leave and he lets you go for free. Thanks to hoodsmoke for the idea.[/color]
+[color=#93c47d]   When your lord is too short of gold to pay his own troops, you get no wage either.[/color]
+[color=#ffd966]   Fixed: when your lord's clan was nearly out of gold, your wage could get lost on the way.[/color]
 
 [color=#ffff00][size=4]Features[/size][/color]
    Everything below is part of the mod from the start. Under Settings you can [color=#e06666]turn off[/color] the Allegiance and Experience screens at the end of character creation, the vassalage offer, each random event and the training of your own troops.
@@ -70,7 +66,7 @@
 [color=#6fa8dc][size=3]Earn your pay[/size][/color]
 [color=#ffd966]   Your wage is 12 gold a day for each rank, paid by the lord's clan. He feeds you and your men, too.[/color]
 [color=#93c47d]   Every enemy you knock down earns gold, more for each further kill and for heroes. [color=#e06666]You get it only if your side wins.[/color][/color]
-[color=#ffd966]   If his clan is broke, [color=#e06666]nobody pays you[/color].[/color]
+[color=#ffd966]   If his clan is short of gold and his own troops go unpaid, [color=#e06666]you get nothing either[/color].[/color]
 
 [color=#6fa8dc][size=3]Get your gear from the weaponsmith[/size][/color]
 [color=#ffd966]   When you enlist, you get the kit of a troop of your rank.[/color]
@@ -123,6 +119,7 @@
 [color=#ffd966]   A term lasts 84 days. After that, stay for a bonus, retire with your gear, or take your time to decide.[/color]
 [color=#93c47d]   You want to go earlier? After 14 days you can ask for leave. Soldiers buy out the rest of their term, officers lose some relation.[/color]
 [color=#ffd966]   Once per term you can try to talk your way out.[/color]
+[color=#93c47d]   No pay for 3 days in a row? Then he lets you go at once, for free.[/color]
 
 [color=#6fa8dc][size=3]Desert[/size][/color]
 [color=#ffd966]   Your chance to escape depends on Roguery, Scouting, Riding and the night.[/color]
@@ -247,6 +244,7 @@ Want to translate or fix a translation? [color=#93c47d]You have the permission[/
 [i]   "All of the code in this mod was written by me. None of the code from the 1.6.0 Freelancer was used, as that mod's author wished. Serve as Soldier is a separate mod with its own features, even though the idea of serving as a soldier is the same." (LL Muse) - [color=#6fa8dc]since then, the code has been completely refactored[/color].[/i]
    Thanks to Taragoth for [url=https://www.nexusmods.com/mbwarband/mods/3520]Freelancer 1.5[/url] for Warband, and to [url=https://www.nexusmods.com/mountandblade2bannerlord/users/43085797]BlocTheWorker[/url] for [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2831]Freelancer[/url] for Bannerlord. They pioneered the idea.
    Thanks to [url=https://www.nexusmods.com/profile/Cartoonist57]Cartoonist57[/url] for the Simplified and Traditional Chinese translations.
+   Thanks to [url=https://www.nexusmods.com/profile/hoodsmoke]hoodsmoke[/url] for the idea of leaving a lord who cannot pay.
    Thanks to [url=https://next.nexusmods.com/profile/LesserScholar]Lesser Scholar[/url], who made the extensive [url=https://www.youtube.com/watch?v=tOziMRXJ7tM&list=PLzebdAxJeltRwfJ8jzsNolgHkRvLjoCRC]Artisan Workshop Mod Tutorial[/url].
    Thanks to [url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
    Thanks to the Mount & Blade Modding community and its [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].

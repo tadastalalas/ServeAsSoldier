@@ -163,7 +163,7 @@ public partial class EnlistmentBehavior : CampaignBehaviorBase
         //       sas_past_service_xp sas_interrupted_lord sas_interrupted_kingdom sas_interrupted_resumable sas_interrupted_tier sas_interrupted_xp
         //       sas_interrupted_time sas_interrupted_enlist_time sas_interrupted_term_end sas_interrupted_retirement_ask_time sas_interrupted_wage_raise_percent
         //       sas_interrupted_leave_plea_used sas_interrupted_leave_ask_blocked_until sas_interrupted_probation sas_interrupted_desertions_caught
-        //       sas_interrupted_free_hours sas_interrupted_lord_free_hours
+        //       sas_interrupted_free_hours sas_interrupted_lord_free_hours sas_unpaid_days
         //       read only (legacy, converted): sas_faction_reputation sas_lord_reputation
         dataStore.SyncData("sas_lord", ref EnlistmentState.Lord);
         dataStore.SyncData("sas_duty", ref EnlistmentState.Duty);
@@ -231,6 +231,8 @@ public partial class EnlistmentBehavior : CampaignBehaviorBase
         dataStore.SyncData("sas_interrupted_desertions_caught", ref EnlistmentState.InterruptedDesertionsCaught);
         dataStore.SyncData("sas_interrupted_free_hours", ref EnlistmentState.InterruptedFreeHours);
         dataStore.SyncData("sas_interrupted_lord_free_hours", ref EnlistmentState.InterruptedLordFreeHours);
+        // Added in 1.5.8.1; missing in older saves (keeps its Reset() default 0).
+        dataStore.SyncData("sas_unpaid_days", ref EnlistmentState.UnpaidDays);
         // Bait run target only, so a run saved mid-way frees the bandits' AI after loading (BaitRun.cs).
         dataStore.SyncData("sas_bait_target", ref _baitTarget);
         // Cavalry sortie detachment only, so riders saved mid-sortie rejoin the lord after loading (Cavalry.cs).

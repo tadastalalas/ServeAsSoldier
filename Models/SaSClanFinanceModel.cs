@@ -8,7 +8,7 @@ using TaleWorlds.CampaignSystem.Settlements.Workshops;
 
 namespace ServeAsSoldier.Models;
 
-// SaS-FEATURE: Soldier's wage, Standard Bearer's share of it and negotiated pay added to the player clan's income and paid out of the lord's clan, only on days the lord's clan can pay | gate: IsEnlisted | Wrapper: wraps the active ClanFinanceModel (Default or War Sails); SaS lines come after the base model's lines
+// SaS-FEATURE: Soldier's wage, Standard Bearer's share of it and negotiated pay added to the player clan's income and paid out of the lord's clan, only on days the lord's clan can pay and his own troops are not left without any pay; the real daily pay-out is settled once, with the player's clan (EnlistmentBehavior.SettleWageDay): the gold leaves the lord's clan there and days without pay are counted | gate: IsEnlisted | Wrapper: wraps the active ClanFinanceModel (Default or War Sails); SaS lines come after the base model's lines
 internal class SaSClanFinanceModel : ClanFinanceModel
 {
     public override int PartyGoldLowerThreshold => BaseModel.PartyGoldLowerThreshold;
@@ -17,7 +17,12 @@ internal class SaSClanFinanceModel : ClanFinanceModel
     {
         ExplainedNumber result = BaseModel.CalculateClanGoldChange(clan, includeDescriptions, applyWithdrawals, includeDetails);
         AddWageIncome(clan, ref result);
-        AddWageExpense(clan, ref result);
+        // applyWithdrawals = the real daily pay-out (ClanVariablesCampaignBehavior.DailyTickClan); every other call is a forecast (tooltips, clan screen).
+        // The clans are paid at different times of the day, and the lord's gold changes in between: one check decides for both, so no gold is lost or made.
+        if (!applyWithdrawals)
+            AddWageExpense(clan, ref result);
+        else if (clan != null && clan == Clan.PlayerClan && EnlistRules.IsEnlisted)
+            EnlistmentBehavior.SettleWageDay(EnlistmentBehavior.LordCanPay());
         return result;
     }
 

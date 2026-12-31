@@ -864,5 +864,8 @@
     <string id="FLT0000864" text="Your term was served before we were parted, so we will speak of what comes next. Until then, {WAGE}{COIN} a day." />
     <string id="FLT0000865" text="{HERO} is back in {LORD}'s service. The term goes on where it stopped; the days away do not count." />
     <string id="FLT0000866" text="Not while the town is under siege." />
+		<string id="FLT0000867" text="My coffers are empty, and you have gone without your pay. I cannot hold you to your oath when I have not kept my own word. Go, if you wish. You owe me nothing.[if:convo_grave]" />
+		<string id="FLT0000868" text="Days without pay from {LORD}'s clan: {DAYS}. You may leave now without a payment or a loss of relation." />
+		<string id="FLT0000869" text="{LORD}'s clan still cannot pay your wages. Ask for leave, and you may go freely." />
   </strings>
 </base>

@@ -197,6 +197,8 @@ public partial class EnlistmentBehavior
         // The betrayed lord remembers it (Return.cs); the new lord took no one back on probation.
         RecordPastService(lord, PastServiceEnd.Defected, EnlistmentState.Tier, TierXpEarned(), CampaignDay);
         EnlistmentState.Probation = false;
+        // The old lord's debt, not the new one's.
+        EnlistmentState.UnpaidDays = 0;
         EnlistmentState.Lord = enemyLord;
         EnlistmentState.ServedKingdom = enemyLord.Clan?.Kingdom;
     }
@@ -625,12 +627,23 @@ public partial class EnlistmentBehavior
     private static bool sas_party_wait_talk_to_on_condition(MenuCallbackArgs args) => AlwaysShown(args, GameMenuOption.LeaveType.Conversation);
     private static void sas_party_wait_talk_to_on_consequence(MenuCallbackArgs args) => GameMenu.SwitchToMenu(TalkToMenu);
 
-    // A served term has the honourable exit (retirement offer), as for abandon. Greyed for Balance.LeavePleaLockDays after a blundered discharge plea.
+    // A served term has the honourable exit (retirement offer), as for abandon. Greyed for Balance.LeavePleaLockDays after a blundered discharge plea,
+    // but not while the lord owes the player his wages (EnlistRules.IsUnpaidLeaveOpen).
     private static bool sas_party_wait_ask_leave_on_condition(MenuCallbackArgs args)
     {
+        _askLeaveOptionDays = FreeLeaveDays;
         if (!AlwaysShown(args, GameMenuOption.LeaveType.LeaveTroopsAndFlee) || EnlistRules.IsTermServed)
             return false;
-        if (EnlistmentState.LeaveAskBlockedUntil.IsFuture && EnlistRules.Lord is { } lord)
+        if (EnlistRules.Lord is not { } lord)
+            return true;
+        if (EnlistRules.IsUnpaidLeaveOpen)
+        {
+            TextObject unpaid = new(Texts.Ids.UnpaidLeaveHint);
+            unpaid.SetTextVariable("LORD", lord.Name);
+            unpaid.SetTextVariable("DAYS", EnlistmentState.UnpaidDays);
+            args.Tooltip = unpaid;
+        }
+        else if (EnlistmentState.LeaveAskBlockedUntil.IsFuture)
         {
             TextObject reason = new(Texts.Ids.WillNotHearAnotherRequest);
             reason.SetTextVariable("LORD", lord.Name);
@@ -638,6 +651,20 @@ public partial class EnlistmentBehavior
             Disable(args, reason);
         }
         return true;
+    }
+
+    // Days without pay named in the option's tooltip; 0 = the free leave is not open.
+    private static int FreeLeaveDays => EnlistRules.IsUnpaidLeaveOpen ? EnlistmentState.UnpaidDays : 0;
+    // FreeLeaveDays the shown option was built for.
+    private static int _askLeaveOptionDays;
+
+    // Every frame from FollowLord while party_wait is open: vanilla builds options and tooltips only with the menu, and the unpaid days pass while it is open.
+    private static void RefreshAskLeaveOption()
+    {
+        if (FreeLeaveDays == _askLeaveOptionDays || Campaign.Current.ConversationManager.IsConversationInProgress)
+            return;
+        _askLeaveOptionDays = FreeLeaveDays;
+        Campaign.Current.CurrentMenuContext?.Refresh();
     }
 
     private static void sas_party_wait_ask_leave_on_consequence(MenuCallbackArgs args)

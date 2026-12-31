@@ -24,6 +24,7 @@ internal static class Texts
     public static readonly TextObject YourBelongingsGoToThe = new(Ids.YourBelongingsGoToThe);
     public static readonly TextObject TheBelongingsYouLeftWith = new(Ids.TheBelongingsYouLeftWith);
     public static readonly TextObject MyLordIAskTo = new(Ids.MyLordIAskTo);
+    public static readonly TextObject AskLeaveUnpaid = new(Ids.AskLeaveUnpaid);
     public static readonly TextObject VeryWellGoWithMy = new(Ids.VeryWellGoWithMy);
     public static readonly TextObject VeryWellYouHaveServed = new(Ids.VeryWellYouHaveServed);
     public static readonly TextObject AnOathIsAnOath = new(Ids.AnOathIsAnOath);
@@ -536,6 +537,7 @@ internal static class Texts
         public const string YouSworeToServeUntil = "{=FLT0000542}You swore to serve until your term is up, {DAYS} more days. If you want out early, pay back what your keep and training have cost me: {AMOUNT}{COIN}.";
         public const string ICanIllSpareAn = "{=FLT0000543}I can ill spare an officer with {DAYS} days of the term still to serve. You have earned the right to ask, so go if you must, but I will not forget it.";
         public const string MyLordIAskTo = "{=FLT0000540}My lord, I ask to be released from your service.";
+        public const string AskLeaveUnpaid = "{=FLT0000867}My coffers are empty, and you have gone without your pay. I cannot hold you to your oath when I have not kept my own word. Go, if you wish. You owe me nothing.[if:convo_grave]";
         public const string AskLeavePay = "{=FLT0000544}Here is the coin. Release me.";
         public const string AskLeaveGo = "{=FLT0000546}Thank you, my lord. I will go.";
         public const string AskLeavePlea = "{=FLT0000631}Hear me out, my lord. There is a better way to part.";
@@ -803,6 +805,7 @@ internal static class Texts
         public const string PartyWaitLeave = "{=FLT0000044}Abandon Party";
         public const string NotEnoughMenOrUninjured = "{=FLT0000029}Not enough men or uninjured men in lord's party";
         public const string LeaveCampTierTooLow = "{=FLT0000428}Only soldiers of tier {TIER} or higher may leave the camp.";
+        public const string UnpaidLeaveHint = "{=FLT0000868}Days without pay from {LORD}'s clan: {DAYS}. You may leave now without a payment or a loss of relation.";
         public const string WillNotHearAnotherRequest = "{=FLT0000676}{LORD} will not hear another request to leave for {DAYS} more days.";
         public const string YouNeedToBeMounted = "{=FLT0000040}You need to be mounted to do this";
         public const string YouAreWounded = "{=FLT0000041}You are wounded";
@@ -834,6 +837,7 @@ internal static class Texts
         public const string EnlistmentCancelledDueToLord = "{=FLT0000692}Enlistment cancelled due to lord's clan abandoning kingdom";
         public const string YouAreBackToGrunt = "{=FLT0000438}{REASON} You are back to grunt work.";
         public const string ClanCannotPayYourWages = "{=FLT0000459}{LORD}'s clan cannot pay your wages.";
+        public const string UnpaidMayLeave = "{=FLT0000869}{LORD}'s clan still cannot pay your wages. Ask for leave, and you may go freely.";
         public const string HasBeenPromotedToTier = "{=FLT0000000}{HERO} has been promoted to tier {TIER}";
         #endregion
 

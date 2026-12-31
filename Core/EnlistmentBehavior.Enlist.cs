@@ -16,7 +16,7 @@ using TaleWorlds.MountAndBlade;
 
 namespace ServeAsSoldier.Core;
 
-// SaS-FEATURE: enlist / leave service — mid-term leave by conversation with the lord (refused before Balance.LeaveMinServiceDays; below OfficerTier only by buying out the rest of the term; officers at a relation cost; once per term a plea (persuasion talk) to leave without either, a blunder bars asking for Balance.LeavePleaLockDays; hidden once the term is served; kit handed in, baggage returned), troops folded into the lord's party below officer rank (the lord says so; an officer keeps his own), inventory stored as baggage, own gear moved to the inventory, joining rank from the past service with the lord, the kingdom's reputation band or a transfer after an interrupted service (JoiningTier), with the XP earned within that rank before (JoiningXp; Resume.cs: an interrupted term with the same lord goes on), kit of the joining tier issued, main party hidden, diplomacy synced; retirement offer at the end of each term (re-enlist for a bonus and a new term at standard pay or after one pay bargain talk — gear untouched, retire keeping the kit with extra reputation, or be asked again later; both give the term's reputation); every ending goes through LeaveLordPartyAction with its ServiceEnd | gate: always
+// SaS-FEATURE: enlist / leave service — mid-term leave by conversation with the lord (refused before Balance.LeaveMinServiceDays; below OfficerTier only by buying out the rest of the term; officers at a relation cost; once per term a plea (persuasion talk) to leave without either, a blunder bars asking for Balance.LeavePleaLockDays; free at once after Balance.LeaveUnpaidDays days in a row without pay; hidden once the term is served; kit handed in, baggage returned), troops folded into the lord's party below officer rank (the lord says so; an officer keeps his own), inventory stored as baggage, own gear moved to the inventory, joining rank from the past service with the lord, the kingdom's reputation band or a transfer after an interrupted service (JoiningTier), with the XP earned within that rank before (JoiningXp; Resume.cs: an interrupted term with the same lord goes on), kit of the joining tier issued, main party hidden, diplomacy synced; retirement offer at the end of each term (re-enlist for a bonus and a new term at standard pay or after one pay bargain talk — gear untouched, retire keeping the kit with extra reputation, or be asked again later; both give the term's reputation); every ending goes through LeaveLordPartyAction with its ServiceEnd | gate: always
 public partial class EnlistmentBehavior
 {
     // ---------- enlist (lord dialog / reform-party talk / sas.enlist) ----------
@@ -222,7 +222,8 @@ public partial class EnlistmentBehavior
     private static bool IsLeaveTooEarly => ServedDays < SubModule.Balance.LeaveMinServiceDays;
 
     // Mid-term discharge is the lord's call: refused before Balance.LeaveMinServiceDays; below OfficerTier only by buying out the rest of the term; officers at a relation cost. Kit handed in, baggage returned either way.
-    // Either offer leads to AskLeaveTermsToken (Enlist.cs lines): accept, decline, or plead once per term for better terms (persuasion talk).
+    // Unpaid for Balance.LeaveUnpaidDays days in a row (EnlistRules.IsUnpaidLeaveOpen): free, whatever the days served or the rank.
+    // Each offer leads to AskLeaveTermsToken (Enlist.cs lines): accept, decline, or (not when it is free) plead once per term for better terms (persuasion talk).
     private static DialogFlow CreateAskLeaveDialog()
     {
         TextObject intro = new(Texts.Ids.YouWishedToSpeakWith);
@@ -235,8 +236,10 @@ public partial class EnlistmentBehavior
             .Consequence(ClearConversation)
             .PlayerLine(Texts.MyLordIAskTo, null)
             // The closing CloseDialog() below re-points the flow's last line to close_window (DialogFlow.GotoDialogState writes the last added line),
-            // so the reply that closes anyway goes last; the two that lead to the terms must not be the last line.
+            // so the reply that closes anyway goes last; those that lead to the terms must not be the last line.
             .BeginNpcOptions()
+                .NpcOption(Texts.AskLeaveUnpaid, () => EnlistRules.IsUnpaidLeaveOpen)
+                .GotoDialogState(AskLeaveTermsToken)
                 .NpcOption(buyout, () => AskLeaveBuyoutOnCondition(buyout))
                 .GotoDialogState(AskLeaveTermsToken)
                 .NpcOption(officer, () => AskLeaveOfficerOnCondition(officer))
@@ -249,11 +252,13 @@ public partial class EnlistmentBehavior
 
     private const string AskLeaveTermsToken = "sas_ask_leave_terms";
 
-    // The lord's terms (buy-out / officer's leave) and the plea's exits.
+    // The lord's terms (buy-out / officer's leave / free when unpaid) and the plea's exits.
     private void AddDischargeLines(CampaignGameStarter starter)
     {
         starter.AddPlayerLine("sas_ask_leave_pay", AskLeaveTermsToken, "close_window", Texts.Ids.AskLeavePay, sas_ask_leave_soldier_on_condition, BuyOutOfService, 100, CanPayLeaveBuyout);
         starter.AddPlayerLine("sas_ask_leave_go", AskLeaveTermsToken, "close_window", Texts.Ids.AskLeaveGo, sas_ask_leave_officer_on_condition, ReleaseOfficer);
+        starter.AddPlayerLine("sas_ask_leave_unpaid_go", AskLeaveTermsToken, "close_window", Texts.Ids.AskLeaveGo, sas_ask_leave_unpaid_on_condition, ReleaseUnpaid);
+        starter.AddPlayerLine("sas_ask_leave_unpaid_stay", AskLeaveTermsToken, "close_window", Texts.Ids.AskLeaveStay, sas_ask_leave_unpaid_on_condition, null);
         starter.AddPlayerLine("sas_ask_leave_plea", AskLeaveTermsToken, PersuasionRoundToken, Texts.Ids.AskLeavePlea, sas_ask_leave_plea_on_condition, sas_ask_leave_plea_on_consequence, 100, sas_ask_leave_plea_on_clickable_condition);
         starter.AddPlayerLine("sas_ask_leave_serve", AskLeaveTermsToken, "close_window", Texts.Ids.AskLeaveServe, sas_ask_leave_soldier_on_condition, null);
         starter.AddPlayerLine("sas_ask_leave_stay", AskLeaveTermsToken, "close_window", Texts.Ids.AskLeaveStay, sas_ask_leave_officer_on_condition, null);
@@ -262,11 +267,12 @@ public partial class EnlistmentBehavior
         starter.AddDialogLine("sas_discharge_plea_blunder", PersuasionRoundToken, "close_window", Texts.Ids.DischargePleaBlunder, sas_discharge_plea_blunder_on_condition, sas_discharge_plea_blunder_on_consequence);
     }
 
-    private static bool sas_ask_leave_soldier_on_condition() => EnlistRules.IsEnlisted && !EnlistRules.IsOfficer;
-    private static bool sas_ask_leave_officer_on_condition() => EnlistRules.IsOfficer;
+    private static bool sas_ask_leave_soldier_on_condition() => EnlistRules.IsEnlisted && !EnlistRules.IsOfficer && !EnlistRules.IsUnpaidLeaveOpen;
+    private static bool sas_ask_leave_officer_on_condition() => EnlistRules.IsOfficer && !EnlistRules.IsUnpaidLeaveOpen;
+    private static bool sas_ask_leave_unpaid_on_condition() => EnlistRules.IsUnpaidLeaveOpen;
 
     // Once per term (EnlistmentState.LeavePleaUsed); hidden after it was used.
-    private static bool sas_ask_leave_plea_on_condition() => EnlistRules.IsEnlisted && !EnlistmentState.LeavePleaUsed;
+    private static bool sas_ask_leave_plea_on_condition() => EnlistRules.IsEnlisted && !EnlistmentState.LeavePleaUsed && !EnlistRules.IsUnpaidLeaveOpen;
 
     private static bool sas_ask_leave_plea_on_clickable_condition(out TextObject? explanation)
     {
@@ -361,12 +367,12 @@ public partial class EnlistmentBehavior
     private static bool AskLeaveTooEarlyOnCondition(TextObject line)
     {
         line.SetTextVariable("TERM", SubModule.Balance.RetireTermDays);
-        return IsLeaveTooEarly;
+        return IsLeaveTooEarly && !EnlistRules.IsUnpaidLeaveOpen;
     }
 
     private static bool AskLeaveBuyoutOnCondition(TextObject line)
     {
-        if (IsLeaveTooEarly || EnlistRules.IsOfficer)
+        if (IsLeaveTooEarly || EnlistRules.IsOfficer || EnlistRules.IsUnpaidLeaveOpen)
             return false;
         _leaveBuyout = TermDaysLeft * UpdateDailyWage() * SubModule.Balance.LeaveBuyoutWagePercent / 100;
         line.SetTextVariable("DAYS", TermDaysLeft);
@@ -378,8 +384,11 @@ public partial class EnlistmentBehavior
     private static bool AskLeaveOfficerOnCondition(TextObject line)
     {
         line.SetTextVariable("DAYS", TermDaysLeft);
-        return !IsLeaveTooEarly && EnlistRules.IsOfficer;
+        return !IsLeaveTooEarly && EnlistRules.IsOfficer && !EnlistRules.IsUnpaidLeaveOpen;
     }
+
+    // The lord broke his side of the bargain: no buy-out, no relation loss.
+    private static void ReleaseUnpaid() => LeaveService(ServiceEnd.KitReturned, SaSApiPublisher.EndReleased);
 
     private static bool CanPayLeaveBuyout(out TextObject explanation)
     {

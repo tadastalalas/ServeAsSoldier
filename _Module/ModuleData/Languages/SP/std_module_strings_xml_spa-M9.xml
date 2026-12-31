@@ -864,5 +864,8 @@
 		<string id="FLT0000864" text="Tu periodo ya estaba cumplido antes de que nos separáramos, así que hablaremos de lo que viene. Hasta entonces, {WAGE}{COIN} al día." />
 		<string id="FLT0000865" text="{HERO} vuelve a estar al servicio de {LORD}. El periodo sigue donde se quedó; los días fuera no cuentan." />
 		<string id="FLT0000866" text="No mientras la ciudad esté bajo asedio." />
+		<string id="FLT0000867" text="Mis arcas están vacías, y te has quedado sin tu paga. No puedo exigirte que cumplas tu juramento cuando yo no he cumplido mi propia palabra. Vete, si lo deseas. No me debes nada.[if:convo_grave]" />
+		<string id="FLT0000868" text="Días sin paga del clan de {LORD}: {DAYS}. Ahora puedes irte sin pagar y sin perder relación." />
+		<string id="FLT0000869" text="El clan de {LORD} todavía no puede pagar tu paga. Pide permiso y podrás irte libremente." />
 	</strings>
 </base>

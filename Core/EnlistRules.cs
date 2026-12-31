@@ -27,6 +27,11 @@ internal static class EnlistRules
     internal static bool IsTermServed => IsEnlisted && EnlistmentState.TermEndTime != CampaignTime.Zero && EnlistmentState.TermEndTime.IsPast;
     // Term served and no "Let me think on it" wait running.
     internal static bool IsRetirementOfferDue => IsTermServed && !EnlistmentState.RetirementAskTime.IsFuture;
+    // Vanilla left the lord's own troops without any pay at the last pay-out (1 = nothing paid; he or his clan is short of gold): the player gets none either.
+    internal static bool AreLordTroopsUnpaid => LordParty is { HasUnpaidWages: >= 1f };
+    // No wage for Balance.LeaveUnpaidDays days in a row (0 = never): the lord lets him go for free (ask for leave). A served term has the retirement offer.
+    internal static bool IsUnpaidLeaveOpen =>
+        IsEnlisted && !IsTermServed && SubModule.Balance.LeaveUnpaidDays > 0 && EnlistmentState.UnpaidDays >= SubModule.Balance.LeaveUnpaidDays;
     internal static Hero? Lord => EnlistmentState.Lord;
     internal static MobileParty? LordParty => EnlistmentState.Lord?.PartyBelongedTo;
     internal static bool IsLordInBattle => LordParty?.MapEvent != null;
