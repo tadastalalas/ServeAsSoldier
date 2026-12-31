@@ -49,7 +49,23 @@ internal static class EnlistmentState
 	// Taken back by a lord the player deserted or betrayed (EnlistmentBehavior.Return.cs): caught deserting, jail without a plea. For the first term only
 	// (cleared by Reset, Reenlist, and a defection: the new lord took no one back). Saved.
 	internal static bool Probation;
-	internal static readonly int[] NextLevelXp = [0, 600, 1700, 3400, 6000, 9400, 14000, 20000];
+	// Service XP to pass for the next tier (index = current tier). Filled from the settings on every read: with MCM the player can change them in the middle of a game.
+	// The last tier has no next one. One shared array, never keep or change it.
+	internal static int[] NextLevelXp
+	{
+		get
+		{
+			_nextLevelXp[1] = ModSettings.Level1XP;
+			_nextLevelXp[2] = ModSettings.Level2XP;
+			_nextLevelXp[3] = ModSettings.Level3XP;
+			_nextLevelXp[4] = ModSettings.Level4XP;
+			_nextLevelXp[5] = ModSettings.Level5XP;
+			_nextLevelXp[6] = ModSettings.Level6XP;
+			return _nextLevelXp;
+		}
+	}
+
+	private static readonly int[] _nextLevelXp = [0, 0, 0, 0, 0, 0, 0, int.MaxValue];
 	internal static Duty Duty;
 	internal static string Conversation = SaSConversation.None;
 	// Regular bringing the current promotion and his conversation pose (CharacterHelperPatch). Not saved; cleared when the conversation ends.

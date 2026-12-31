@@ -60,7 +60,7 @@ internal class TownRobberEvent : CampaignBehaviorBase
         private void OnSettlementEntered(MobileParty party, Settlement settlement, Hero hero)
     {
         if (EnlistRules.Lord is not { } lord || hero != lord || StartError(lord, settlement) != null
-            || MBRandom.RandomInt(100) >= SubModule.Settings.TownRobberChance)
+            || MBRandom.RandomInt(100) >= ModSettings.TownRobberChance)
             return;
         if (Prepare(settlement) == null)
             Start();
@@ -69,8 +69,8 @@ internal class TownRobberEvent : CampaignBehaviorBase
     // Everything but the chance roll (shared with sas.event): the setting; a town of the lord's own faction whose culture has gang bodyguards (the thugs); the player is fit and an event may start (EnlistRules.IsEventAllowed).
     internal static string? StartError(Hero lord, Settlement settlement)
     {
-        if (!SubModule.Settings.TownRobberEnabled)
-            return "TownRobberEnabled is off in Settings.xml.";
+        if (!ModSettings.TownRobberEnabled)
+            return "TownRobberEnabled is off in the mod's settings.";
         if (RivalGangEvent.EncounterSettlementAuxProperty is not { CanWrite: true })
             return "PlayerEncounter.EncounterSettlementAux setter not found, event off (see the SaS log).";
         if (!EnlistRules.IsEventAllowed)

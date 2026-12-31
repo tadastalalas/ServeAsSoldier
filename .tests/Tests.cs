@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using ServeAsSoldier;
 using ServeAsSoldier.Core;
@@ -262,6 +263,42 @@ static class Tests
             EnlistmentState.ResetCampaign(); Load(save); Is(EnlistRules.Lord == Leader && EnlistmentState.UnpaidDays == 0 && !EnlistRules.IsUnpaidLeaveOpen, "loads with 0");
         });
         Case("21 SaS_Balance.xml", () => { Is(BalanceFromXml().LeaveUnpaidDays == 3 && new Balance().LeaveUnpaidDays == 3, "3 in the file and as default"); });
+
+        // ---------- the player's own balance numbers (MyBalance.xml in Documents) ----------
+        string shipped = File.ReadAllText(Path.Combine(Program.ModFiles, "ModuleData", "SaS_Balance.xml"));
+        string All(Balance b) => string.Join(";", typeof(Balance).GetFields().Select(f => f.Name + "=" + f.GetValue(b)));
+        string normal = All(BalanceFromXml());
+        Case("22 MyBalance.xml as the mod creates it changes nothing", () =>
+        {
+            Balance b = BalanceFromXml(); Is(PersonalBalance.Apply(b, PersonalBalance.Explanation).Count == 0 && All(b) == normal, "all numbers as in SaS_Balance.xml");
+        });
+        Case("23 only the numbers in MyBalance.xml change", () =>
+        {
+            Balance b = BalanceFromXml(); int officer = b.OfficerTier;
+            Is(PersonalBalance.Apply(b, "<MyBalance><VisitSettlementMinTier>2</VisitSettlementMinTier><EnlistMaxCrimeRating> 12.5 </EnlistMaxCrimeRating><ReformDifficulty>Hard</ReformDifficulty></MyBalance>").Count == 3, "3 changes for the log");
+            Is(b.VisitSettlementMinTier == 2 && b.EnlistMaxCrimeRating == 12.5f && b.ReformDifficulty.ToString() == "Hard" && b.OfficerTier == officer, "whole number, decimal, word; the rest stays");
+        });
+        Case("24 wrong lines in MyBalance.xml are left out, the others count", () =>
+        {
+            Balance b = BalanceFromXml(); float crime = b.EnlistMaxCrimeRating;
+            Is(PersonalBalance.Apply(b, "<MyBalance><NoSuchNumber>1</NoSuchNumber><MaxTier>abc</MaxTier><EnlistMaxCrimeRating>0,25</EnlistMaxCrimeRating><ReformDifficulty>99</ReformDifficulty><DailyXP/><CompanionsPerTier/><VisitSettlementMinTier>1</VisitSettlementMinTier></MyBalance>").Count == 1, "1 change");
+            Is(b.VisitSettlementMinTier == 1 && b.MaxTier == 7 && b.EnlistMaxCrimeRating == crime && b.CompanionsPerTier == 1, "the good line counts, the bad ones do not");
+        });
+        Case("25 a broken or empty MyBalance.xml changes nothing", () =>
+        {
+            foreach (string text in new[] { "", "<MyBalance><MaxTier>5</MaxTier>", "no xml" }) { Balance b = BalanceFromXml(); Is(PersonalBalance.Apply(b, text).Count == 0 && All(b) == normal, $"\"{text}\""); }
+        });
+        Case("26 a whole copy of SaS_Balance.xml works too", () => { Balance b = new(); PersonalBalance.Apply(b, shipped); Is(All(b) == normal, "every number is found and read the same way"); });
+
+        // ---------- XP for each rank ----------
+        Case("27 rank XP comes from the settings at once", () =>
+        {
+            Is(EnlistmentState.NextLevelXp.SequenceEqual(new[] { 0, 1840, 3750, 6230, 9870, 14780, 20940, int.MaxValue }), "defaults");
+            ServeAsSoldier.Data.ModConfiguration old = ModSettings._xml;
+            ModSettings._xml = new(); ModSettings._xml.Ranks.Level2XP = 5000; Is(EnlistmentBehavior.TierStartXp(3) == 5001, "changed in the middle of a game");
+            Enlist(Leader); EnlistmentState.Tier = 3; EnlistmentState.Xp = 4000; EnlistmentBehavior.RemoveServiceXp(100); Is(EnlistmentState.Xp == 4000, $"taking XP away never adds some, {EnlistmentState.Xp}");
+            ModSettings._xml = old; EnlistmentBehavior.RemoveServiceXp(100); Is(EnlistmentState.Xp == 3900, "normal"); EnlistmentBehavior.RemoveServiceXp(5000); Is(EnlistmentState.Xp == 3751, "not below the rank's start");
+        });
 
         Console.WriteLine($"{_ok} checks passed, {_bad} failed");
         return _bad == 0 ? 0 : 1;

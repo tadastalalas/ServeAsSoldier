@@ -175,7 +175,7 @@ public partial class EnlistmentBehavior
         Balance b = SubModule.Balance;
         if (won)
             GainServiceReputation(lord, b.EventWonLordReputation);
-        else if (canRetreat && SubModule.Settings.AllowEventBattleSkip && !EnlistmentState.EventKnockedOut && PlayerEncounter.CampaignBattleResult?.PlayerDefeat != true)
+        else if (canRetreat && ModSettings.AllowEventBattleSkip && !EnlistmentState.EventKnockedOut && PlayerEncounter.CampaignBattleResult?.PlayerDefeat != true)
         {
             ChangeLordReputation(lord, b.EventRetreatLordReputation);
             SaSLogger.Debug($"Reputation: {lord.Name} {b.EventRetreatLordReputation} (left an event battle) = {GetLordReputation(lord)}.");

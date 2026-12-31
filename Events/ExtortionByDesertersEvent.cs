@@ -56,7 +56,7 @@ internal class ExtortionByDesertersEvent : CampaignBehaviorBase
         private void OnSettlementEntered(MobileParty party, Settlement settlement, Hero hero)
     {
         if (EnlistRules.Lord is not { PartyBelongedTo: { } lordParty } lord || hero != lord
-            || StartError(lord, lordParty, settlement) != null || MBRandom.RandomInt(100) >= SubModule.Settings.ExtortionByDesertersChance)
+            || StartError(lord, lordParty, settlement) != null || MBRandom.RandomInt(100) >= ModSettings.ExtortionByDesertersChance)
             return;
         Start(lord, settlement);
     }
@@ -64,8 +64,8 @@ internal class ExtortionByDesertersEvent : CampaignBehaviorBase
     // Everything but the chance roll (shared with sas.event): the setting; a peaceful village of the lord's own faction with notables; his party on its own (no army) and near full strength; the player is fit and an event may start (EnlistRules.IsEventAllowed).
     internal static string? StartError(Hero lord, MobileParty lordParty, Settlement settlement)
     {
-        if (!SubModule.Settings.ExtortionByDesertersEnabled)
-            return "ExtortionByDesertersEnabled is off in Settings.xml.";
+        if (!ModSettings.ExtortionByDesertersEnabled)
+            return "ExtortionByDesertersEnabled is off in the mod's settings.";
         if (!EnlistRules.IsEventAllowed)
             return EnlistRules.EventOnHoldReason;
         if (Hero.MainHero.IsWounded)

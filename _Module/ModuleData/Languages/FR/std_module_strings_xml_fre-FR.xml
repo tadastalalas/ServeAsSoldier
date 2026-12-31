@@ -867,5 +867,74 @@
 		<string id="FLT0000867" text="Mes coffres sont vides, et tu n'as pas touché ta solde. Je ne peux pas exiger que tu tiennes ton serment quand je n'ai pas tenu ma propre parole. Pars, si tu le souhaites. Tu ne me dois rien.[if:convo_grave]" />
 		<string id="FLT0000868" text="Jours sans solde de la part du clan de {LORD} : {DAYS}. Vous pouvez partir maintenant sans payer et sans perdre de relation." />
 		<string id="FLT0000869" text="Le clan de {LORD} ne peut toujours pas payer votre solde. Demandez une permission et vous pourrez partir librement." />
+		<string id="FLT0000870" text="Servir comme soldat" />
+		<string id="FLT0000871" text="Nouvelle partie" />
+		<string id="FLT0000872" text="Écrans Allégeance et Expérience" />
+		<string id="FLT0000873" text="La création du personnage se termine par deux écrans supplémentaires : choisissez un royaume et l'une de ses troupes pour commencer avec les compétences, la réputation et la renommée correspondantes. Vous n'êtes pas encore enrôlé, parlez à un seigneur pour vous enrôler. Désactivé = vous commencez comme dans le jeu de base. [Par défaut : activé]" />
+		<string id="FLT0000874" text="Rangs" />
+		<string id="FLT0000875" text="XP quotidienne" />
+		<string id="FLT0000876" text="XP de service que vous recevez chaque jour tant que vous servez. L'XP de service augmente votre rang. [Par défaut : 32]" />
+		<string id="FLT0000877" text="XP pour le rang 2" />
+		<string id="FLT0000878" text="Vous atteignez le rang 2 dès que votre XP de service dépasse cette valeur. Gardez-la supérieure à celle du rang précédent. [Par défaut : 1840]" />
+		<string id="FLT0000879" text="XP pour le rang 3" />
+		<string id="FLT0000880" text="Vous atteignez le rang 3 dès que votre XP de service dépasse cette valeur. Gardez-la supérieure à celle du rang précédent. [Par défaut : 3750]" />
+		<string id="FLT0000881" text="XP pour le rang 4" />
+		<string id="FLT0000882" text="Vous atteignez le rang 4 dès que votre XP de service dépasse cette valeur. Gardez-la supérieure à celle du rang précédent. [Par défaut : 6230]" />
+		<string id="FLT0000883" text="XP pour le rang 5" />
+		<string id="FLT0000884" text="Vous atteignez le rang 5 dès que votre XP de service dépasse cette valeur. Gardez-la supérieure à celle du rang précédent. [Par défaut : 9870]" />
+		<string id="FLT0000885" text="XP pour le rang 6" />
+		<string id="FLT0000886" text="Vous atteignez le rang 6 dès que votre XP de service dépasse cette valeur. Gardez-la supérieure à celle du rang précédent. [Par défaut : 14780]" />
+		<string id="FLT0000887" text="XP pour le rang 7" />
+		<string id="FLT0000888" text="Vous atteignez le rang 7 dès que votre XP de service dépasse cette valeur. Gardez-la supérieure à celle du rang précédent. [Par défaut : 20940]" />
+		<string id="FLT0000889" text="Offre de vassalité" />
+		<string id="FLT0000890" text="Au rang le plus élevé, estimé par le royaume et favori de votre seigneur, le souverain vous propose de devenir son vassal. Désactivé = le souverain ne fait jamais cette offre et vous pouvez continuer à servir aussi longtemps que vous voulez. Une offre déjà faite reste valable. [Par défaut : activé]" />
+		<string id="FLT0000891" text="Événements aléatoires" />
+		<string id="FLT0000892" text="Embuscade de bandits" />
+		<string id="FLT0000893" text="Des bandits peuvent tendre une embuscade au groupe de votre seigneur pendant la marche. [Par défaut : activé]" />
+		<string id="FLT0000894" text="Embuscade de bandits : 1 sur N par heure" />
+		<string id="FLT0000895" text="Chance à chaque heure pendant que votre seigneur est en marche. 2500 = 1 sur 2500. Un nombre plus élevé rend l'événement plus rare. [Par défaut : 2500]" />
+		<string id="FLT0000896" text="Bande rivale" />
+		<string id="FLT0000897" text="Quand votre seigneur entre dans une ville, un chef de bande peut vous demander de l'aide contre une bande rivale. [Par défaut : activé]" />
+		<string id="FLT0000898" text="Bande rivale : chance (%)" />
+		<string id="FLT0000899" text="Chance à chaque fois que votre seigneur entre dans une ville. [Par défaut : 5]" />
+		<string id="FLT0000900" text="Voleur en ville" />
+		<string id="FLT0000901" text="Quand votre seigneur entre dans une ville, un boutiquier peut appeler à l'aide contre les brutes d'un chef de bande. [Par défaut : activé]" />
+		<string id="FLT0000902" text="Voleur en ville : chance (%)" />
+		<string id="FLT0000903" text="Chance à chaque fois que votre seigneur entre dans une ville. [Par défaut : 5]" />
+		<string id="FLT0000904" text="Racket des déserteurs" />
+		<string id="FLT0000905" text="Des déserteurs peuvent menacer un village où entre votre seigneur. Le groupe de votre seigneur les y attend et vous combattez dans ses rangs. [Par défaut : activé]" />
+		<string id="FLT0000906" text="Racket des déserteurs : chance (%)" />
+		<string id="FLT0000907" text="Chance à chaque fois que votre seigneur entre dans un village. [Par défaut : 5]" />
+		<string id="FLT0000908" text="Braconniers" />
+		<string id="FLT0000909" text="Des braconniers peuvent surgir dans un village où entre votre seigneur, et vous les combattez aux côtés de ses hommes. [Par défaut : activé]" />
+		<string id="FLT0000910" text="Braconniers : chance (%)" />
+		<string id="FLT0000911" text="Chance à chaque fois que votre seigneur entre dans un village. [Par défaut : 2]" />
+		<string id="FLT0000912" text="Entraîner les recrues" />
+		<string id="FLT0000913" text="Quand votre seigneur entre dans une ville, on peut vous ordonner d'entraîner les recrues. [Par défaut : activé]" />
+		<string id="FLT0000914" text="Entraîner les recrues : chance (%)" />
+		<string id="FLT0000915" text="Chance à chaque fois que votre seigneur entre dans une ville avec assez de recrues valides dans le groupe. [Par défaut : 5]" />
+		<string id="FLT0000916" text="Orphelin abandonné" />
+		<string id="FLT0000917" text="Vous pouvez trouver un orphelin après que le camp de votre seigneur a pillé un village. [Par défaut : activé]" />
+		<string id="FLT0000918" text="Orphelin abandonné : chance (%)" />
+		<string id="FLT0000919" text="Chance à chaque fois que le camp de votre seigneur achève le pillage d'un village. [Par défaut : 10]" />
+		<string id="FLT0000920" text="Retraite des combats d'événements aléatoires" />
+		<string id="FLT0000921" text="Vous pouvez battre en retraite lors des combats d'événements aléatoires. [Par défaut : activé]" />
+		<string id="FLT0000922" text="Batailles et équipement" />
+		<string id="FLT0000923" text="Renommée et influence des batailles de votre seigneur" />
+		<string id="FLT0000924" text="Vous recevez aussi la renommée et l'influence que le jeu de base accorde pour une bataille gagnée de votre seigneur. La renommée que le mod accorde pour vos victimes vous revient toujours. [Par défaut : désactivé]" />
+		<string id="FLT0000925" text="Renommée et influence de vos propres combats" />
+		<string id="FLT0000926" text="La même chose pour vos propres combats : les sorties de cavalerie et les combats de certains événements aléatoires (voleur en ville, bande rivale, braconniers). [Par défaut : désactivé]" />
+		<string id="FLT0000927" text="Plusieurs boucliers chez le forgeron d'armes" />
+		<string id="FLT0000928" text="Vous pouvez prendre un bouclier pour chaque emplacement d'arme. Désactivé = un bouclier par personnage comme dans le jeu de base, un nouveau bouclier remplace celui qui est porté. [Par défaut : désactivé]" />
+		<string id="FLT0000929" text="Autres" />
+		<string id="FLT0000930" text="Entraîner vos troupes (hors enrôlement)" />
+		<string id="FLT0000931" text="Le menu de l'arène des villes propose « Entraîner vos troupes » : vos propres troupes s'exercent contre vous moyennant des frais versés au maître de l'arène. [Par défaut : activé]" />
+		<string id="FLT0000932" text="Messages d'atouts" />
+		<string id="FLT0000933" text="Une ligne de discussion nomme l'atout chaque fois que l'un de ses effets Serve As Soldier s'applique. Les effets fréquents en combat sont regroupés en une ligne par atout à la fin de la bataille. [Par défaut : activé]" />
+		<string id="FLT0000934" text="Paramètres techniques" />
+		<string id="FLT0000935" text="Journal de suivi du temps" />
+		<string id="FLT0000936" text="Inscrit dans le fichier journal chaque changement de temps, menu et fin de bataille pendant l'enrôlement. Journal volumineux, uniquement pour signaler des problèmes de temps ou de pause (anglais uniquement). [Par défaut : désactivé]" />
+		<string id="FLT0000937" text="Journalisation pour le débogage" />
+		<string id="FLT0000938" text="Journalisation pour le débogage (anglais uniquement). Activez-la avant de reproduire un problème que vous voulez signaler. [Par défaut : désactivé]" />
 	</strings>
 </base>

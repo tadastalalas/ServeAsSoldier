@@ -33,7 +33,7 @@ public class OwnTroopsTrainingBehavior : CampaignBehaviorBase
     private static bool sas_town_arena_train_troops_on_condition(MenuCallbackArgs args)
     {
         args.optionLeaveType = GameMenuOption.LeaveType.HostileAction;
-        if (!SubModule.Settings.OwnTroopsTrainingEnabled || EnlistRules.IsEnlisted || Settlement.CurrentSettlement is not { IsTown: true })
+        if (!ModSettings.OwnTroopsTrainingEnabled || EnlistRules.IsEnlisted || Settlement.CurrentSettlement is not { IsTown: true })
             return false;
         int men = HealthyRegulars(MobileParty.MainParty.MemberRoster);
         int fee = Fee(men);

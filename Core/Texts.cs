@@ -7,6 +7,10 @@ namespace ServeAsSoldier.Core;
 // {=!} carriers have no translation: the shown text is set through their variable.
 internal static class Texts
 {
+    #region Settings (MCM)
+    public static readonly TextObject ModName = new(Ids.ModName);
+    #endregion
+
     #region Shared
     public static readonly TextObject TheMenHaveTrainedToday = new(Ids.TheMenHaveTrainedToday);
     public static readonly TextObject YouAreTooBadlyHurt = new(Ids.YouAreTooBadlyHurt);
@@ -507,6 +511,78 @@ internal static class Texts
 
     internal static class Ids
     {
+        #region Settings (MCM)
+        public const string ModName = "{=FLT0000870}Serve as Soldier";
+        public const string GroupNewGame = "{=FLT0000871}New game";
+        public const string AllegianceAndExperienceScreensEnabledSetting = "{=FLT0000872}Allegiance and Experience screens";
+        public const string AllegianceAndExperienceScreensEnabledHint = "{=FLT0000873}Character creation ends with two more screens: pick a kingdom and one of its troops to start with matching skills, reputation and renown. You are not enlisted yet, talk to a lord to enlist. Off = you start as in the base game. [Default: enabled]";
+        public const string GroupRanks = "{=FLT0000874}Ranks";
+        public const string DailyXPSetting = "{=FLT0000875}Daily XP";
+        public const string DailyXPHint = "{=FLT0000876}Service XP you get every day while you serve. Service XP raises your rank. [Default: 32]";
+        public const string Level1XPSetting = "{=FLT0000877}XP for rank 2";
+        public const string Level1XPHint = "{=FLT0000878}You reach rank 2 once you have more service XP than this. Keep it higher than the number for the rank before. [Default: 1840]";
+        public const string Level2XPSetting = "{=FLT0000879}XP for rank 3";
+        public const string Level2XPHint = "{=FLT0000880}You reach rank 3 once you have more service XP than this. Keep it higher than the number for the rank before. [Default: 3750]";
+        public const string Level3XPSetting = "{=FLT0000881}XP for rank 4";
+        public const string Level3XPHint = "{=FLT0000882}You reach rank 4 once you have more service XP than this. Keep it higher than the number for the rank before. [Default: 6230]";
+        public const string Level4XPSetting = "{=FLT0000883}XP for rank 5";
+        public const string Level4XPHint = "{=FLT0000884}You reach rank 5 once you have more service XP than this. Keep it higher than the number for the rank before. [Default: 9870]";
+        public const string Level5XPSetting = "{=FLT0000885}XP for rank 6";
+        public const string Level5XPHint = "{=FLT0000886}You reach rank 6 once you have more service XP than this. Keep it higher than the number for the rank before. [Default: 14780]";
+        public const string Level6XPSetting = "{=FLT0000887}XP for rank 7";
+        public const string Level6XPHint = "{=FLT0000888}You reach rank 7 once you have more service XP than this. Keep it higher than the number for the rank before. [Default: 20940]";
+        public const string VassalageOfferEnabledSetting = "{=FLT0000889}Vassalage offer";
+        public const string VassalageOfferEnabledHint = "{=FLT0000890}At the highest rank, valued by the kingdom and favoured by your lord, the ruler offers you vassalage. Off = the ruler never makes the offer and you can serve on as long as you like. An offer already made stays open. [Default: enabled]";
+        public const string GroupRandomEvents = "{=FLT0000891}Random events";
+        public const string BanditAmbushEnabledSetting = "{=FLT0000892}Bandit ambush";
+        public const string BanditAmbushEnabledHint = "{=FLT0000893}Bandits can ambush your lord's party on the march. [Default: enabled]";
+        public const string BanditAmbushChanceSetting = "{=FLT0000894}Bandit ambush: 1 in N per hour";
+        public const string BanditAmbushChanceHint = "{=FLT0000895}Chance every hour while your lord is on the march. 2500 = 1 in 2500. A higher number makes it rarer. [Default: 2500]";
+        public const string RivalGangEnabledSetting = "{=FLT0000896}Rival gang";
+        public const string RivalGangEnabledHint = "{=FLT0000897}A gang leader can ask for your help against a rival gang when your lord enters a town. [Default: enabled]";
+        public const string RivalGangChanceSetting = "{=FLT0000898}Rival gang: chance (%)";
+        public const string RivalGangChanceHint = "{=FLT0000899}Chance each time your lord enters a town. [Default: 5]";
+        public const string TownRobberEnabledSetting = "{=FLT0000900}Town robber";
+        public const string TownRobberEnabledHint = "{=FLT0000901}A shop owner can call for help against a gang leader's thugs when your lord enters a town. [Default: enabled]";
+        public const string TownRobberChanceSetting = "{=FLT0000902}Town robber: chance (%)";
+        public const string TownRobberChanceHint = "{=FLT0000903}Chance each time your lord enters a town. [Default: 5]";
+        public const string ExtortionByDesertersEnabledSetting = "{=FLT0000904}Extortion by deserters";
+        public const string ExtortionByDesertersEnabledHint = "{=FLT0000905}Deserters can threaten a village your lord enters. Your lord's party waits for them there, and you fight in its ranks. [Default: enabled]";
+        public const string ExtortionByDesertersChanceSetting = "{=FLT0000906}Extortion by deserters: chance (%)";
+        public const string ExtortionByDesertersChanceHint = "{=FLT0000907}Chance each time your lord enters a village. [Default: 5]";
+        public const string IllegalPoachersEnabledSetting = "{=FLT0000908}Illegal poachers";
+        public const string IllegalPoachersEnabledHint = "{=FLT0000909}Poachers can turn up in a village your lord enters, and you fight them beside your lord's men. [Default: enabled]";
+        public const string IllegalPoachersChanceSetting = "{=FLT0000910}Illegal poachers: chance (%)";
+        public const string IllegalPoachersChanceHint = "{=FLT0000911}Chance each time your lord enters a village. [Default: 2]";
+        public const string TrainTroopsEnabledSetting = "{=FLT0000912}Train the recruits";
+        public const string TrainTroopsEnabledHint = "{=FLT0000913}You can be told to train the recruits when your lord enters a town. [Default: enabled]";
+        public const string TrainTroopsChanceSetting = "{=FLT0000914}Train the recruits: chance (%)";
+        public const string TrainTroopsChanceHint = "{=FLT0000915}Chance each time your lord enters a town with enough healthy recruits in the party. [Default: 5]";
+        public const string AbandonedOrphanEnabledSetting = "{=FLT0000916}Abandoned orphan";
+        public const string AbandonedOrphanEnabledHint = "{=FLT0000917}You can find an orphan after your lord's side has raided a village. [Default: enabled]";
+        public const string AbandonedOrphanChanceSetting = "{=FLT0000918}Abandoned orphan: chance (%)";
+        public const string AbandonedOrphanChanceHint = "{=FLT0000919}Chance each time your lord's side completes a raid on a village. [Default: 10]";
+        public const string AllowEventBattleSkipSetting = "{=FLT0000920}Retreat from random event battles";
+        public const string AllowEventBattleSkipHint = "{=FLT0000921}You can retreat from the battles of random events. [Default: enabled]";
+        public const string GroupBattlesAndGear = "{=FLT0000922}Battles and gear";
+        public const string LordBattleRenownEnabledSetting = "{=FLT0000923}Renown and influence from your lord's battles";
+        public const string LordBattleRenownEnabledHint = "{=FLT0000924}You also get the renown and influence the base game gives for a won battle of your lord. The mod's own renown for your kills is always yours. [Default: disabled]";
+        public const string EventBattleRenownEnabledSetting = "{=FLT0000925}Renown and influence from your own fights";
+        public const string EventBattleRenownEnabledHint = "{=FLT0000926}The same for your own fights: cavalry raids and the fights of some random events (town robber, rival gang, illegal poachers). [Default: disabled]";
+        public const string AllowMultipleShieldsSetting = "{=FLT0000927}Several shields from the weaponsmith";
+        public const string AllowMultipleShieldsHint = "{=FLT0000928}You can take a shield for every weapon slot. Off = one shield per character as in the base game, a new shield replaces the one worn. [Default: disabled]";
+        public const string GroupOther = "{=FLT0000929}Other";
+        public const string OwnTroopsTrainingEnabledSetting = "{=FLT0000930}Train your troops (while not enlisted)";
+        public const string OwnTroopsTrainingEnabledHint = "{=FLT0000931}The arena menu of towns has \"Train your troops\": your own troops spar with you for a fee to the arena master. [Default: enabled]";
+        public const string ShowPerkMessagesSetting = "{=FLT0000932}Perk messages";
+        public const string ShowPerkMessagesHint = "{=FLT0000933}A chat line names the perk each time one of its Serve as Soldier effects is applied. Frequent battle effects are added up into one line per perk when the battle ends. [Default: enabled]";
+        public const string GroupTechnicalSettings = "{=FLT0000934}Technical settings";
+        public const string TimeTraceLogSetting = "{=FLT0000935}Time trace log";
+        public const string TimeTraceLogHint = "{=FLT0000936}Writes every time change, menu and battle end while enlisted to the log file. Large log, only for reports about time or pause problems (English only). [Default: disabled]";
+        public const string LoggingEnabledSetting = "{=FLT0000937}Logging for debugging";
+        public const string LoggingEnabledHint = "{=FLT0000938}Logging for debugging (English only). Turn it on before you repeat a problem you want to report. [Default: disabled]";
+        #endregion
+
         #region Shared
         public const string TheMenHaveTrainedToday = "{=FLT0000469}The men have trained today already. Come back tomorrow.";
         public const string YouAreTooBadlyHurt = "{=FLT0000470}You are too badly hurt to train.";

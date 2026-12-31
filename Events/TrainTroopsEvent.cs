@@ -45,7 +45,7 @@ internal class TrainTroopsEvent : CampaignBehaviorBase
     private void OnSettlementEntered(MobileParty mobileParty, Settlement settlement, Hero hero)
     {
         if (EnlistRules.Lord is not { PartyBelongedTo: { } lordParty } lord || hero != lord || StartError(lord, lordParty, settlement) != null
-            || MBRandom.RandomInt(100) >= SubModule.Settings.TrainTroopsChance)
+            || MBRandom.RandomInt(100) >= ModSettings.TrainTroopsChance)
             return;
         Start(lord);
     }
@@ -53,8 +53,8 @@ internal class TrainTroopsEvent : CampaignBehaviorBase
     // Everything but the chance roll (shared with sas.event): the setting; a town; the player fit; an event allowed (EnlistRules.IsEventAllowed); enough healthy recruits.
     internal static string? StartError(Hero lord, MobileParty lordParty, Settlement settlement)
     {
-        if (!SubModule.Settings.TrainTroopsEnabled)
-            return "TrainTroopsEnabled is off in Settings.xml.";
+        if (!ModSettings.TrainTroopsEnabled)
+            return "TrainTroopsEnabled is off in the mod's settings.";
         if (!settlement.IsTown)
             return "The lord's party is not in a town.";
         if (Hero.MainHero.IsWounded)

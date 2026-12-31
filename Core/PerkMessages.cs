@@ -35,7 +35,7 @@ internal static class PerkMessages
     private static readonly List<Tally> _tallies = [];
     private static bool _flushQueued;
 
-    private static bool Enabled => SubModule.Settings.ShowPerkMessages;
+    private static bool Enabled => ModSettings.ShowPerkMessages;
 
     internal static void ShowRenown(Hero owner, PerkObject perk, float amount)
     {

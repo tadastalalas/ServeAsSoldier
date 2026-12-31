@@ -202,7 +202,6 @@ static class World
         Wages[LeaderParty] = Wages[VassalParty] = 300;
 
         _finances = new ClanVariablesCampaignBehavior();
-        SubModule.Settings = new ServeAsSoldier.Data.Settings();
         SubModule.Balance = BalanceFromXml();
         SubModule.Enlistment = new EnlistmentBehavior();
         SubModule.Enlistment.AddDischargeLines(starter);

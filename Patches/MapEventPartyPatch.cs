@@ -46,7 +46,7 @@ internal class MapEventPartySetRenownInfluencePatch
         if (!EnlistRules.IsEnlisted || __instance?.Party != PartyBase.MainParty)
             return;
         bool ownFight = EnlistRules.IsOwnFight;
-        if (ownFight ? SubModule.Settings.EventBattleRenownEnabled : SubModule.Settings.LordBattleRenownEnabled)
+        if (ownFight ? ModSettings.EventBattleRenownEnabled : ModSettings.LordBattleRenownEnabled)
             return;
         if (SaSLogger.IsDebugEnabled)
             SaSLogger.Debug($"Base-game battle reward blocked ({(ownFight ? "own fight" : "lord's battle")}): renown {renown.ResultNumber:0.##}, influence {influence.ResultNumber:0.##}.");

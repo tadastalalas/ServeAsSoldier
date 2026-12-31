@@ -960,7 +960,7 @@ public partial class EnlistmentBehavior
         IFaction faction = lord.MapFaction;
         AppendReputationLine(text, lord.Name, GetLordReputation(lord));
         AppendReputationLine(text, faction.Name, GetKingdomReputation(faction));
-        if (SubModule.Settings.VassalageOfferEnabled && faction is Kingdom && EnlistmentState.KingVassalOffered?.Contains(faction) != true)
+        if (ModSettings.VassalageOfferEnabled && faction is Kingdom && EnlistmentState.KingVassalOffered?.Contains(faction) != true)
         {
             TextObject vassal = new(Texts.Ids.AtReputationWithItsRuler);
             vassal.SetTextVariable("KINGDOM", faction.Name);

@@ -4,12 +4,14 @@
         SERVE AS SOLDIER: GAMEPLAY BALANCE
 
         HOW TO EDIT
-          - Edit the copy in <game>\Modules\ServeAsSoldier\ModuleData\SaS_Balance.xml.
-          - Updating the mod replaces this file: keep a copy of your changes.
+          - Do not change this file: updating the mod replaces it. Put the lines you want to change into
+            Documents\Mount and Blade II Bannerlord\Configs\ServeAsSoldier\MyBalance.xml. That file stays when you update.
+            The mod makes it when the game starts, with an explanation in it.
+          - Back to normal: delete the line there, or the whole MyBalance.xml. Reinstalling the mod does not reset it.
           - Changes count from the next time you load a save or start a campaign (no need to restart the game).
-          - Delete a line to get its default back (the value shipped here).
           - Decimals take a dot: 0.25, not 0,25.
-          - On/off switches, random-event chances and the rank XP table (Level1XP to Level7XP) are in Settings.xml.
+          - On/off switches, random-event chances and the XP for each rank are in the Mod Configuration Menu (MCM),
+            or in Modules\ServeAsSoldier\ModConfiguration.xml if you do not use MCM.
 
         HOW TO READ THE NUMBERS
           "1 in N" chance   N = 100 is 1 %, N = 250 is 0.4 %, N = 1000 is 0.1 %.  Bigger N = rarer.  Smaller N = more often.
@@ -145,7 +147,7 @@
     <PersuasionCriticalXpFactor>2</PersuasionCriticalXpFactor>
 
     <!-- ═══ SERVICE XP & REPUTATION ════════════════════════════════════════════
-         Service XP raises your rank. The XP you get every day is DailyXP in Settings.xml. -->
+         Service XP raises your rank. The XP you get every day is the setting Daily XP (DailyXP in ModConfiguration.xml). -->
     <!-- XP FROM YOUR OWN HITS AND KILLS in battle (your companions' count too):
            enemy points = enemy level / MissionXpLevelDivisor (at least 1), + MissionXpHeroBonus if he is a lord or wanderer
            a hit gives:  enemy points x (damage / enemy's max health)
@@ -506,7 +508,7 @@
     <!-- A tournament won while enlisted: kingdom, + lord if he is in that town. -->
     <TournamentKingdomReputation>15</TournamentKingdomReputation>
     <TournamentLordReputation>5</TournamentLordReputation>
-    <!-- Random events: a fight won (ambush, poachers, deserters, rival gang, town robber); a fight you left (event battle skip, see Settings.xml). -->
+    <!-- Random events: a fight won (ambush, poachers, deserters, rival gang, town robber); a fight you left (setting "Retreat from random event battles"). -->
     <EventWonLordReputation>5</EventWonLordReputation>
     <EventRetreatLordReputation>-5</EventRetreatLordReputation>
     <!-- Recruit training passed (see RANDOM EVENTS). -->
@@ -625,7 +627,7 @@
     <!-- Carver: gold from the town robber and rival gang events and Roguery XP from the rival gang event x this. -->
     <PerkCarverRewardFactor>1.25</PerkCarverRewardFactor>
 
-    <!-- ═══ RANDOM EVENTS (on/off switches and chances: Settings.xml) ══════════ -->
+    <!-- ═══ RANDOM EVENTS (on/off switches and chances: see the settings) ══════════ -->
     <!-- No event starts for this many hours after the lord's side takes a town or castle by assault. 0 = off. -->
     <EventSiegeQuietHours>24</EventSiegeQuietHours>
     <!-- Event reward = this many wage days, paid by someone real: the gang leader (rival gang), the shop owner (town robber), the village notable (deserters),
@@ -722,4 +724,6 @@
     <UiLayerPriority>1001</UiLayerPriority>
     <!-- Layer order of the arena training panels (below menus and pop-ups). -->
     <UiTrainingHudLayerOrder>10</UiTrainingHudLayerOrder>
+    <!-- Most service XP the console commands sas.add_xp and sas.remove_xp take at once. -->
+    <ConsoleMaxXp>27310</ConsoleMaxXp>
 </Balance>

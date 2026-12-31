@@ -60,7 +60,7 @@ internal class BanditAmbushEvent : CampaignBehaviorBase
         private void HourlyTick()
     {
         if (EnlistRules.LordParty is not { } lordParty || StartError(lordParty) != null
-            || MBRandom.RandomInt(SubModule.Settings.BanditAmbushChance) != 0)
+            || MBRandom.RandomInt(ModSettings.BanditAmbushChance) != 0)
             return;
         if (Prepare() == null)
             Start(lordParty);
@@ -69,8 +69,8 @@ internal class BanditAmbushEvent : CampaignBehaviorBase
     // Everything but the chance roll (shared with sas.event; constant reasons, nothing allocated on the hourly path): the setting; on the march — out of armies, settlements and off the sea — with enough healthy men; the player is fit and an event may start (EnlistRules.IsEventAllowed).
     internal static string? StartError(MobileParty lordParty)
     {
-        if (!SubModule.Settings.BanditAmbushEnabled)
-            return "BanditAmbushEnabled is off in Settings.xml.";
+        if (!ModSettings.BanditAmbushEnabled)
+            return "BanditAmbushEnabled is off in the mod's settings.";
         if (!EnlistRules.IsEventAllowed)
             return EnlistRules.EventOnHoldReason;
         if (Hero.MainHero.IsWounded)

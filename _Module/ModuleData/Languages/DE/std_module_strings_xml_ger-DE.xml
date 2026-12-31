@@ -867,5 +867,74 @@
 		<string id="FLT0000867" text="Meine Schatztruhe ist leer, und du hast keinen Sold bekommen. Ich kann dich nicht an deinen Eid binden, wenn ich mein eigenes Wort nicht gehalten habe. Geh, wenn du willst. Du schuldest mir nichts.[if:convo_grave]" />
 		<string id="FLT0000868" text="Tage ohne Sold vom Clan von {LORD}: {DAYS}. Du kannst jetzt gehen, ohne zu zahlen und ohne Beziehung zu verlieren." />
 		<string id="FLT0000869" text="Der Clan von {LORD} kann deinen Sold noch immer nicht bezahlen. Bitte um Urlaub, und du kannst frei gehen." />
+		<string id="FLT0000870" text="Als Soldat dienen" />
+		<string id="FLT0000871" text="Neues Spiel" />
+		<string id="FLT0000872" text="Bildschirme „Gefolgschaft“ und „Erfahrung“" />
+		<string id="FLT0000873" text="Die Charaktererstellung endet mit zwei weiteren Bildschirmen: Wähle ein Königreich und eine seiner Truppen, um mit passenden Fertigkeiten, passendem Ruf und Ansehen zu beginnen. Du bist noch nicht angeworben, sprich dafür mit einem Fürsten. Aus = du beginnst wie im Grundspiel. [Standard: aktiviert]" />
+		<string id="FLT0000874" text="Dienstgrade" />
+		<string id="FLT0000875" text="Tägliche EP" />
+		<string id="FLT0000876" text="Dienst-EP, die du während deines Dienstes jeden Tag erhältst. Dienst-EP erhöhen deinen Dienstgrad. [Standard: 32]" />
+		<string id="FLT0000877" text="EP für Dienstgrad 2" />
+		<string id="FLT0000878" text="Du erreichst Dienstgrad 2, sobald du mehr Dienst-EP als diesen Wert hast. Halte ihn höher als den Wert des vorherigen Dienstgrads. [Standard: 1840]" />
+		<string id="FLT0000879" text="EP für Dienstgrad 3" />
+		<string id="FLT0000880" text="Du erreichst Dienstgrad 3, sobald du mehr Dienst-EP als diesen Wert hast. Halte ihn höher als den Wert des vorherigen Dienstgrads. [Standard: 3750]" />
+		<string id="FLT0000881" text="EP für Dienstgrad 4" />
+		<string id="FLT0000882" text="Du erreichst Dienstgrad 4, sobald du mehr Dienst-EP als diesen Wert hast. Halte ihn höher als den Wert des vorherigen Dienstgrads. [Standard: 6230]" />
+		<string id="FLT0000883" text="EP für Dienstgrad 5" />
+		<string id="FLT0000884" text="Du erreichst Dienstgrad 5, sobald du mehr Dienst-EP als diesen Wert hast. Halte ihn höher als den Wert des vorherigen Dienstgrads. [Standard: 9870]" />
+		<string id="FLT0000885" text="EP für Dienstgrad 6" />
+		<string id="FLT0000886" text="Du erreichst Dienstgrad 6, sobald du mehr Dienst-EP als diesen Wert hast. Halte ihn höher als den Wert des vorherigen Dienstgrads. [Standard: 14780]" />
+		<string id="FLT0000887" text="EP für Dienstgrad 7" />
+		<string id="FLT0000888" text="Du erreichst Dienstgrad 7, sobald du mehr Dienst-EP als diesen Wert hast. Halte ihn höher als den Wert des vorherigen Dienstgrads. [Standard: 20940]" />
+		<string id="FLT0000889" text="Angebot der Vasallenschaft" />
+		<string id="FLT0000890" text="Auf dem höchsten Dienstgrad, beim Königreich geschätzt und von deinem Fürsten begünstigt, bietet dir der Herrscher die Vasallenschaft an. Aus = der Herrscher macht das Angebot nie, und du kannst so lange weiterdienen, wie du willst. Ein bereits gemachtes Angebot bleibt bestehen. [Standard: aktiviert]" />
+		<string id="FLT0000891" text="Zufallsereignisse" />
+		<string id="FLT0000892" text="Banditen-Hinterhalt" />
+		<string id="FLT0000893" text="Banditen können der Gruppe deines Fürsten auf dem Marsch auflauern. [Standard: aktiviert]" />
+		<string id="FLT0000894" text="Banditen-Hinterhalt: 1 zu N pro Stunde" />
+		<string id="FLT0000895" text="Chance in jeder Stunde, in der dein Fürst marschiert. 2500 = 1 zu 2500. Eine höhere Zahl macht es seltener. [Standard: 2500]" />
+		<string id="FLT0000896" text="Rivalisierende Bande" />
+		<string id="FLT0000897" text="Wenn dein Fürst eine Stadt betritt, kann dich ein Bandenführer um Hilfe gegen eine rivalisierende Bande bitten. [Standard: aktiviert]" />
+		<string id="FLT0000898" text="Rivalisierende Bande: Chance (%)" />
+		<string id="FLT0000899" text="Chance jedes Mal, wenn dein Fürst eine Stadt betritt. [Standard: 5]" />
+		<string id="FLT0000900" text="Räuber in der Stadt" />
+		<string id="FLT0000901" text="Wenn dein Fürst eine Stadt betritt, kann ein Ladenbesitzer um Hilfe gegen die Schläger eines Bandenführers rufen. [Standard: aktiviert]" />
+		<string id="FLT0000902" text="Räuber in der Stadt: Chance (%)" />
+		<string id="FLT0000903" text="Chance jedes Mal, wenn dein Fürst eine Stadt betritt. [Standard: 5]" />
+		<string id="FLT0000904" text="Erpressung durch Deserteure" />
+		<string id="FLT0000905" text="Deserteure können ein Dorf bedrohen, das dein Fürst betritt. Die Gruppe deines Fürsten erwartet sie dort, und du kämpfst in ihren Reihen. [Standard: aktiviert]" />
+		<string id="FLT0000906" text="Erpressung durch Deserteure: Chance (%)" />
+		<string id="FLT0000907" text="Chance jedes Mal, wenn dein Fürst ein Dorf betritt. [Standard: 5]" />
+		<string id="FLT0000908" text="Wilderer" />
+		<string id="FLT0000909" text="In einem Dorf, das dein Fürst betritt, können Wilderer auftauchen, und du bekämpfst sie an der Seite der Männer deines Fürsten. [Standard: aktiviert]" />
+		<string id="FLT0000910" text="Wilderer: Chance (%)" />
+		<string id="FLT0000911" text="Chance jedes Mal, wenn dein Fürst ein Dorf betritt. [Standard: 2]" />
+		<string id="FLT0000912" text="Die Rekruten ausbilden" />
+		<string id="FLT0000913" text="Wenn dein Fürst eine Stadt betritt, kann dir befohlen werden, die Rekruten auszubilden. [Standard: aktiviert]" />
+		<string id="FLT0000914" text="Die Rekruten ausbilden: Chance (%)" />
+		<string id="FLT0000915" text="Chance jedes Mal, wenn dein Fürst eine Stadt betritt und genügend gesunde Rekruten in der Gruppe sind. [Standard: 5]" />
+		<string id="FLT0000916" text="Verlassenes Waisenkind" />
+		<string id="FLT0000917" text="Nachdem die Seite deines Fürsten ein Dorf geplündert hat, kannst du ein Waisenkind finden. [Standard: aktiviert]" />
+		<string id="FLT0000918" text="Verlassenes Waisenkind: Chance (%)" />
+		<string id="FLT0000919" text="Chance jedes Mal, wenn die Seite deines Fürsten die Plünderung eines Dorfes abschließt. [Standard: 10]" />
+		<string id="FLT0000920" text="Rückzug aus Kämpfen bei Zufallsereignissen" />
+		<string id="FLT0000921" text="Du kannst dich aus den Kämpfen von Zufallsereignissen zurückziehen. [Standard: aktiviert]" />
+		<string id="FLT0000922" text="Schlachten und Ausrüstung" />
+		<string id="FLT0000923" text="Ansehen und Einfluss aus den Schlachten deines Fürsten" />
+		<string id="FLT0000924" text="Du erhältst auch das Ansehen und den Einfluss, die das Grundspiel für eine gewonnene Schlacht deines Fürsten vergibt. Das Ansehen, das der Mod selbst für deine Tötungen gibt, erhältst du immer. [Standard: deaktiviert]" />
+		<string id="FLT0000925" text="Ansehen und Einfluss aus deinen eigenen Kämpfen" />
+		<string id="FLT0000926" text="Dasselbe für deine eigenen Kämpfe: Kavallerieausfälle und die Kämpfe mancher Zufallsereignisse (Räuber in der Stadt, rivalisierende Bande, Wilderer). [Standard: deaktiviert]" />
+		<string id="FLT0000927" text="Mehrere Schilde vom Waffenschmied" />
+		<string id="FLT0000928" text="Du kannst für jeden Waffenplatz einen Schild nehmen. Aus = ein Schild pro Charakter wie im Grundspiel, ein neuer Schild ersetzt den getragenen. [Standard: deaktiviert]" />
+		<string id="FLT0000929" text="Sonstiges" />
+		<string id="FLT0000930" text="Deine Truppen ausbilden (wenn nicht angeworben)" />
+		<string id="FLT0000931" text="Das Arenamenü der Städte enthält „Deine Truppen ausbilden“: Deine eigenen Truppen üben gegen Gebühr an den Arenameister mit dir den Kampf. [Standard: aktiviert]" />
+		<string id="FLT0000932" text="Meldungen zu Vorteilen" />
+		<string id="FLT0000933" text="Eine Chatzeile nennt den Vorteil jedes Mal, wenn einer seiner Serve-As-Soldier-Effekte angewendet wird. Häufige Effekte im Kampf werden am Ende der Schlacht zu einer Zeile pro Vorteil zusammengefasst. [Standard: aktiviert]" />
+		<string id="FLT0000934" text="Technische Einstellungen" />
+		<string id="FLT0000935" text="Zeitverlaufsprotokoll" />
+		<string id="FLT0000936" text="Schreibt während des Dienstes jede Zeitänderung, jedes Menü und jedes Schlachtende in die Protokolldatei. Großes Protokoll, nur für Meldungen zu Zeit- oder Pausenproblemen (nur Englisch). [Standard: deaktiviert]" />
+		<string id="FLT0000937" text="Protokollierung für Debugging" />
+		<string id="FLT0000938" text="Protokollierung für Debugging (nur Englisch). Schalte sie ein, bevor du ein Problem wiederholst, das du melden willst. [Standard: deaktiviert]" />
 	</strings>
 </base>

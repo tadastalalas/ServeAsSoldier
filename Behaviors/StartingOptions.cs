@@ -94,7 +94,7 @@ internal class StartingOptions : CampaignBehaviorBase, ICharacterCreationContent
     // Setting off: no screens, so nothing is picked; ApplyStartingChoice then changes nothing and still raises StartingChoiceMade (null, null), as the public API promises.
     private void OnCharacterCreationInitialized(CharacterCreationManager manager)
     {
-        if (!SubModule.Settings.AllegianceAndExperienceScreensEnabled)
+        if (!ModSettings.AllegianceAndExperienceScreensEnabled)
             return;
         for (int i = 0; i < HandlerPriorityTries; i++)
         {

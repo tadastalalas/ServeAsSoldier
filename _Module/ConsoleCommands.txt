@@ -135,7 +135,7 @@ sas.perk <perk id>
 
 RANDOM EVENTS
 sas.event ambush | robber | gang | deserters | poachers | train | orphan
-    Starts that random event now. Only the chance roll is skipped: the event must be switched on in Settings.xml
+    Starts that random event now. Only the chance roll is skipped: the event must be switched on in the settings
     and its usual conditions met. ambush needs your lord's party on the march, outside settlements; robber, gang
     and train need it in a town, deserters and poachers in a village (sas.goto town / village takes it there);
     orphan uses the village nearest to it.

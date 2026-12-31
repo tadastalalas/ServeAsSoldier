@@ -62,7 +62,7 @@ internal class RivalGangEvent : CampaignBehaviorBase
         private void OnSettlementEntered(MobileParty party, Settlement settlement, Hero hero)
     {
         if (EnlistRules.Lord is not { } lord || hero != lord || StartError(settlement) != null
-            || MBRandom.RandomInt(100) >= SubModule.Settings.RivalGangChance)
+            || MBRandom.RandomInt(100) >= ModSettings.RivalGangChance)
             return;
         if (Prepare(settlement) == null)
             Start();
@@ -71,8 +71,8 @@ internal class RivalGangEvent : CampaignBehaviorBase
     // Everything but the chance roll (shared with sas.event): the setting; a town whose culture has gang bodyguards; the player is fit and an event may start (EnlistRules.IsEventAllowed).
     internal static string? StartError(Settlement settlement)
     {
-        if (!SubModule.Settings.RivalGangEnabled)
-            return "RivalGangEnabled is off in Settings.xml.";
+        if (!ModSettings.RivalGangEnabled)
+            return "RivalGangEnabled is off in the mod's settings.";
         if (EncounterSettlementAuxProperty is not { CanWrite: true })
             return "PlayerEncounter.EncounterSettlementAux setter not found, event off (see the SaS log).";
         if (!EnlistRules.IsEventAllowed)

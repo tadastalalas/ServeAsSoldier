@@ -15,7 +15,7 @@ internal class BasicMissionHandlerPatch
 {
     private static bool Prefix()
     {
-        if (!EnlistRules.IsEnlisted || !EnlistmentState.NoRetreat || SubModule.Settings.AllowEventBattleSkip)
+        if (!EnlistRules.IsEnlisted || !EnlistmentState.NoRetreat || ModSettings.AllowEventBattleSkip)
             return true;
 
         InformationManager.DisplayMessage(new InformationMessage(Texts.YouCannotRetreatFromThis.ToString()));

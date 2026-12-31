@@ -867,5 +867,74 @@
 		<string id="FLT0000867" text="Meus cofres estão vazios, e você ficou sem o seu soldo. Não posso cobrar o seu juramento quando não cumpri a minha própria palavra. Vá, se quiser. Você não me deve nada.[if:convo_grave]" />
 		<string id="FLT0000868" text="Dias sem soldo do clã de {LORD}: {DAYS}. Você pode partir agora sem pagar nada e sem perder relação." />
 		<string id="FLT0000869" text="O clã de {LORD} ainda não pode pagar seu soldo. Peça licença, e você poderá partir livremente." />
+		<string id="FLT0000870" text="Servir como Soldado" />
+		<string id="FLT0000871" text="Novo jogo" />
+		<string id="FLT0000872" text="Telas de Lealdade e Experiência" />
+		<string id="FLT0000873" text="A criação de personagem termina com mais duas telas: escolha um reino e uma de suas tropas para começar com perícias, reputação e renome correspondentes. Você ainda não está alistado; fale com um senhor para se alistar. Desativado = você começa como no jogo base. [Padrão: ativado]" />
+		<string id="FLT0000874" text="Patentes" />
+		<string id="FLT0000875" text="XP diário" />
+		<string id="FLT0000876" text="XP de serviço que você recebe a cada dia enquanto serve. O XP de serviço aumenta sua patente. [Padrão: 32]" />
+		<string id="FLT0000877" text="XP para a patente 2" />
+		<string id="FLT0000878" text="Você alcança a patente 2 quando tiver mais XP de serviço do que este valor. Mantenha-o acima do número da patente anterior. [Padrão: 1840]" />
+		<string id="FLT0000879" text="XP para a patente 3" />
+		<string id="FLT0000880" text="Você alcança a patente 3 quando tiver mais XP de serviço do que este valor. Mantenha-o acima do número da patente anterior. [Padrão: 3750]" />
+		<string id="FLT0000881" text="XP para a patente 4" />
+		<string id="FLT0000882" text="Você alcança a patente 4 quando tiver mais XP de serviço do que este valor. Mantenha-o acima do número da patente anterior. [Padrão: 6230]" />
+		<string id="FLT0000883" text="XP para a patente 5" />
+		<string id="FLT0000884" text="Você alcança a patente 5 quando tiver mais XP de serviço do que este valor. Mantenha-o acima do número da patente anterior. [Padrão: 9870]" />
+		<string id="FLT0000885" text="XP para a patente 6" />
+		<string id="FLT0000886" text="Você alcança a patente 6 quando tiver mais XP de serviço do que este valor. Mantenha-o acima do número da patente anterior. [Padrão: 14780]" />
+		<string id="FLT0000887" text="XP para a patente 7" />
+		<string id="FLT0000888" text="Você alcança a patente 7 quando tiver mais XP de serviço do que este valor. Mantenha-o acima do número da patente anterior. [Padrão: 20940]" />
+		<string id="FLT0000889" text="Oferta de vassalagem" />
+		<string id="FLT0000890" text="Na patente mais alta, sendo Estimado no reino e Favorito do seu senhor, o governante lhe oferece vassalagem. Desativado = o governante nunca faz a oferta e você pode continuar servindo o quanto quiser. Uma oferta já feita continua de pé. [Padrão: ativado]" />
+		<string id="FLT0000891" text="Eventos aleatórios" />
+		<string id="FLT0000892" text="Emboscada de bandidos" />
+		<string id="FLT0000893" text="Bandidos podem emboscar o grupo do seu senhor durante a marcha. [Padrão: ativado]" />
+		<string id="FLT0000894" text="Emboscada de bandidos: 1 em N por hora" />
+		<string id="FLT0000895" text="Chance a cada hora enquanto seu senhor está em marcha. 2500 = 1 em 2500. Um número maior torna o evento mais raro. [Padrão: 2500]" />
+		<string id="FLT0000896" text="Gangue rival" />
+		<string id="FLT0000897" text="Quando seu senhor entra em uma cidade, um líder de gangue pode pedir sua ajuda contra uma gangue rival. [Padrão: ativado]" />
+		<string id="FLT0000898" text="Gangue rival: chance (%)" />
+		<string id="FLT0000899" text="Chance a cada vez que seu senhor entra em uma cidade. [Padrão: 5]" />
+		<string id="FLT0000900" text="Ladrão na cidade" />
+		<string id="FLT0000901" text="Quando seu senhor entra em uma cidade, o dono de uma loja pode pedir socorro contra os capangas de um líder de gangue. [Padrão: ativado]" />
+		<string id="FLT0000902" text="Ladrão na cidade: chance (%)" />
+		<string id="FLT0000903" text="Chance a cada vez que seu senhor entra em uma cidade. [Padrão: 5]" />
+		<string id="FLT0000904" text="Extorsão por desertores" />
+		<string id="FLT0000905" text="Desertores podem ameaçar uma aldeia em que seu senhor entra. O grupo do seu senhor os espera ali, e você luta em suas fileiras. [Padrão: ativado]" />
+		<string id="FLT0000906" text="Extorsão por desertores: chance (%)" />
+		<string id="FLT0000907" text="Chance a cada vez que seu senhor entra em uma aldeia. [Padrão: 5]" />
+		<string id="FLT0000908" text="Caçadores ilegais" />
+		<string id="FLT0000909" text="Caçadores ilegais podem aparecer em uma aldeia em que seu senhor entra, e você os enfrenta ao lado dos homens do seu senhor. [Padrão: ativado]" />
+		<string id="FLT0000910" text="Caçadores ilegais: chance (%)" />
+		<string id="FLT0000911" text="Chance a cada vez que seu senhor entra em uma aldeia. [Padrão: 2]" />
+		<string id="FLT0000912" text="Treinar os recrutas" />
+		<string id="FLT0000913" text="Quando seu senhor entra em uma cidade, você pode receber a ordem de treinar os recrutas. [Padrão: ativado]" />
+		<string id="FLT0000914" text="Treinar os recrutas: chance (%)" />
+		<string id="FLT0000915" text="Chance a cada vez que seu senhor entra em uma cidade com recrutas saudáveis suficientes no grupo. [Padrão: 5]" />
+		<string id="FLT0000916" text="Órfão abandonado" />
+		<string id="FLT0000917" text="Você pode encontrar um órfão depois que o lado do seu senhor saqueia uma aldeia. [Padrão: ativado]" />
+		<string id="FLT0000918" text="Órfão abandonado: chance (%)" />
+		<string id="FLT0000919" text="Chance a cada vez que o lado do seu senhor conclui o saque de uma aldeia. [Padrão: 10]" />
+		<string id="FLT0000920" text="Recuar das batalhas de eventos aleatórios" />
+		<string id="FLT0000921" text="Você pode recuar das batalhas de eventos aleatórios. [Padrão: ativado]" />
+		<string id="FLT0000922" text="Batalhas e equipamento" />
+		<string id="FLT0000923" text="Renome e influência das batalhas do seu senhor" />
+		<string id="FLT0000924" text="Você também recebe o renome e a influência que o jogo base concede por uma batalha vencida do seu senhor. O renome do próprio mod por seus abates é sempre seu. [Padrão: desativado]" />
+		<string id="FLT0000925" text="Renome e influência das suas próprias lutas" />
+		<string id="FLT0000926" text="O mesmo para as suas próprias lutas: investidas de cavalaria e as lutas de alguns eventos aleatórios (ladrão na cidade, gangue rival, caçadores ilegais). [Padrão: desativado]" />
+		<string id="FLT0000927" text="Vários escudos no ferreiro de armas" />
+		<string id="FLT0000928" text="Você pode pegar um escudo para cada espaço de arma. Desativado = um escudo por personagem, como no jogo base; um novo escudo substitui o equipado. [Padrão: desativado]" />
+		<string id="FLT0000929" text="Outros" />
+		<string id="FLT0000930" text="Treinar suas tropas (quando não estiver alistado)" />
+		<string id="FLT0000931" text="O menu da arena nas cidades tem &quot;Treinar suas tropas&quot;: suas próprias tropas treinam combate com você mediante uma taxa ao mestre da arena. [Padrão: ativado]" />
+		<string id="FLT0000932" text="Mensagens de vantagens" />
+		<string id="FLT0000933" text="Uma linha no chat indica a vantagem cada vez que um de seus efeitos de Serve As Soldier é aplicado. Os efeitos frequentes em batalha são somados em uma linha por vantagem quando a batalha termina. [Padrão: ativado]" />
+		<string id="FLT0000934" text="Configurações técnicas" />
+		<string id="FLT0000935" text="Registro de rastreamento do tempo" />
+		<string id="FLT0000936" text="Grava no arquivo de registro cada mudança de tempo, menu e fim de batalha enquanto alistado. Registro grande, apenas para relatos de problemas com tempo ou pausa (somente em inglês). [Padrão: desativado]" />
+		<string id="FLT0000937" text="Registro para depuração" />
+		<string id="FLT0000938" text="Registro para depuração (somente em inglês). Ative-o antes de repetir um problema que você queira relatar. [Padrão: desativado]" />
 	</strings>
 </base>

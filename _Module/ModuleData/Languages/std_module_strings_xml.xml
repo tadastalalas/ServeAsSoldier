@@ -867,5 +867,74 @@
 		<string id="FLT0000867" text="My coffers are empty, and you have gone without your pay. I cannot hold you to your oath when I have not kept my own word. Go, if you wish. You owe me nothing.[if:convo_grave]" />
 		<string id="FLT0000868" text="Days without pay from {LORD}'s clan: {DAYS}. You may leave now without a payment or a loss of relation." />
 		<string id="FLT0000869" text="{LORD}'s clan still cannot pay your wages. Ask for leave, and you may go freely." />
+		<string id="FLT0000870" text="Serve as Soldier" />
+		<string id="FLT0000871" text="New game" />
+		<string id="FLT0000872" text="Allegiance and Experience screens" />
+		<string id="FLT0000873" text="Character creation ends with two more screens: pick a kingdom and one of its troops to start with matching skills, reputation and renown. You are not enlisted yet, talk to a lord to enlist. Off = you start as in the base game. [Default: enabled]" />
+		<string id="FLT0000874" text="Ranks" />
+		<string id="FLT0000875" text="Daily XP" />
+		<string id="FLT0000876" text="Service XP you get every day while you serve. Service XP raises your rank. [Default: 32]" />
+		<string id="FLT0000877" text="XP for rank 2" />
+		<string id="FLT0000878" text="You reach rank 2 once you have more service XP than this. Keep it higher than the number for the rank before. [Default: 1840]" />
+		<string id="FLT0000879" text="XP for rank 3" />
+		<string id="FLT0000880" text="You reach rank 3 once you have more service XP than this. Keep it higher than the number for the rank before. [Default: 3750]" />
+		<string id="FLT0000881" text="XP for rank 4" />
+		<string id="FLT0000882" text="You reach rank 4 once you have more service XP than this. Keep it higher than the number for the rank before. [Default: 6230]" />
+		<string id="FLT0000883" text="XP for rank 5" />
+		<string id="FLT0000884" text="You reach rank 5 once you have more service XP than this. Keep it higher than the number for the rank before. [Default: 9870]" />
+		<string id="FLT0000885" text="XP for rank 6" />
+		<string id="FLT0000886" text="You reach rank 6 once you have more service XP than this. Keep it higher than the number for the rank before. [Default: 14780]" />
+		<string id="FLT0000887" text="XP for rank 7" />
+		<string id="FLT0000888" text="You reach rank 7 once you have more service XP than this. Keep it higher than the number for the rank before. [Default: 20940]" />
+		<string id="FLT0000889" text="Vassalage offer" />
+		<string id="FLT0000890" text="At the highest rank, valued by the kingdom and favoured by your lord, the ruler offers you vassalage. Off = the ruler never makes the offer and you can serve on as long as you like. An offer already made stays open. [Default: enabled]" />
+		<string id="FLT0000891" text="Random events" />
+		<string id="FLT0000892" text="Bandit ambush" />
+		<string id="FLT0000893" text="Bandits can ambush your lord's party on the march. [Default: enabled]" />
+		<string id="FLT0000894" text="Bandit ambush: 1 in N per hour" />
+		<string id="FLT0000895" text="Chance every hour while your lord is on the march. 2500 = 1 in 2500. A higher number makes it rarer. [Default: 2500]" />
+		<string id="FLT0000896" text="Rival gang" />
+		<string id="FLT0000897" text="A gang leader can ask for your help against a rival gang when your lord enters a town. [Default: enabled]" />
+		<string id="FLT0000898" text="Rival gang: chance (%)" />
+		<string id="FLT0000899" text="Chance each time your lord enters a town. [Default: 5]" />
+		<string id="FLT0000900" text="Town robber" />
+		<string id="FLT0000901" text="A shop owner can call for help against a gang leader's thugs when your lord enters a town. [Default: enabled]" />
+		<string id="FLT0000902" text="Town robber: chance (%)" />
+		<string id="FLT0000903" text="Chance each time your lord enters a town. [Default: 5]" />
+		<string id="FLT0000904" text="Extortion by deserters" />
+		<string id="FLT0000905" text="Deserters can threaten a village your lord enters. Your lord's party waits for them there, and you fight in its ranks. [Default: enabled]" />
+		<string id="FLT0000906" text="Extortion by deserters: chance (%)" />
+		<string id="FLT0000907" text="Chance each time your lord enters a village. [Default: 5]" />
+		<string id="FLT0000908" text="Illegal poachers" />
+		<string id="FLT0000909" text="Poachers can turn up in a village your lord enters, and you fight them beside your lord's men. [Default: enabled]" />
+		<string id="FLT0000910" text="Illegal poachers: chance (%)" />
+		<string id="FLT0000911" text="Chance each time your lord enters a village. [Default: 2]" />
+		<string id="FLT0000912" text="Train the recruits" />
+		<string id="FLT0000913" text="You can be told to train the recruits when your lord enters a town. [Default: enabled]" />
+		<string id="FLT0000914" text="Train the recruits: chance (%)" />
+		<string id="FLT0000915" text="Chance each time your lord enters a town with enough healthy recruits in the party. [Default: 5]" />
+		<string id="FLT0000916" text="Abandoned orphan" />
+		<string id="FLT0000917" text="You can find an orphan after your lord's side has raided a village. [Default: enabled]" />
+		<string id="FLT0000918" text="Abandoned orphan: chance (%)" />
+		<string id="FLT0000919" text="Chance each time your lord's side completes a raid on a village. [Default: 10]" />
+		<string id="FLT0000920" text="Retreat from random event battles" />
+		<string id="FLT0000921" text="You can retreat from the battles of random events. [Default: enabled]" />
+		<string id="FLT0000922" text="Battles and gear" />
+		<string id="FLT0000923" text="Renown and influence from your lord's battles" />
+		<string id="FLT0000924" text="You also get the renown and influence the base game gives for a won battle of your lord. The mod's own renown for your kills is always yours. [Default: disabled]" />
+		<string id="FLT0000925" text="Renown and influence from your own fights" />
+		<string id="FLT0000926" text="The same for your own fights: cavalry raids and the fights of some random events (town robber, rival gang, illegal poachers). [Default: disabled]" />
+		<string id="FLT0000927" text="Several shields from the weaponsmith" />
+		<string id="FLT0000928" text="You can take a shield for every weapon slot. Off = one shield per character as in the base game, a new shield replaces the one worn. [Default: disabled]" />
+		<string id="FLT0000929" text="Other" />
+		<string id="FLT0000930" text="Train your troops (while not enlisted)" />
+		<string id="FLT0000931" text="The arena menu of towns has &quot;Train your troops&quot;: your own troops spar with you for a fee to the arena master. [Default: enabled]" />
+		<string id="FLT0000932" text="Perk messages" />
+		<string id="FLT0000933" text="A chat line names the perk each time one of its Serve as Soldier effects is applied. Frequent battle effects are added up into one line per perk when the battle ends. [Default: enabled]" />
+		<string id="FLT0000934" text="Technical settings" />
+		<string id="FLT0000935" text="Time trace log" />
+		<string id="FLT0000936" text="Writes every time change, menu and battle end while enlisted to the log file. Large log, only for reports about time or pause problems (English only). [Default: disabled]" />
+		<string id="FLT0000937" text="Logging for debugging" />
+		<string id="FLT0000938" text="Logging for debugging (English only). Turn it on before you repeat a problem you want to report. [Default: disabled]" />
   </strings>
 </base>

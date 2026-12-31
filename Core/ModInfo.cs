@@ -10,7 +10,7 @@ internal static class ModInfo
     internal const string ModuleId = "ServeAsSoldier";
     // Released id: other mods can name it in HarmonyBefore / HarmonyAfter. Never change it.
     internal const string HarmonyId = ModuleId + ".Harmony";
-    internal const string SettingsFileName = "Settings.xml";
+    internal const string ConfigurationFileName = "ModConfiguration.xml";
     internal const string BalanceFileName = "ModuleData/SaS_Balance.xml";
     internal const string RecruitsFileName = "ModuleData/SaS_Additional_Troops.xml";
     internal const string LogFolderName = "logs";

@@ -22,7 +22,6 @@ namespace ServeAsSoldier;
 
 public class SubModule : MBSubModuleBase
 {
-    public static Settings Settings { get; private set; }
     public static Balance Balance { get; private set; }
     public static List<Recruit> AdditionalTroops { get; private set; }
     public static EnlistmentBehavior Enlistment { get; private set; }
@@ -59,7 +58,7 @@ public class SubModule : MBSubModuleBase
     protected override void OnSubModuleLoad()
     {
         base.OnSubModuleLoad();
-        LoadSettings();
+        McmBridge.Load();
         LoadBalance();
         LoadRecruits();
     }
@@ -67,6 +66,7 @@ public class SubModule : MBSubModuleBase
     protected override void OnGameStart(Game game, IGameStarter gameStarterObject)
     {
         base.OnGameStart(game, gameStarterObject);
+        ModSettings.Reload();
         if (game.GameType is not Campaign || gameStarterObject is not CampaignGameStarter starter)
             return;
         
@@ -99,12 +99,10 @@ public class SubModule : MBSubModuleBase
     public override void OnGameInitializationFinished(Game game)
     {
         base.OnGameInitializationFinished(game);
-        LoadSettings();
         LoadBalance();
         LoadRecruits();
         if (game.GameType is Campaign)
         {
-            EnlistmentBehavior.LoadXpTable();
             // Loaded (or new) state is final here: the public API publishes from now on.
             SaSApiPublisher.Start();
             // Campaign.OnInitialize builds Campaign.Current.Models before this call: logs a SaS model another mod dropped.
@@ -190,9 +188,11 @@ public class SubModule : MBSubModuleBase
         BellumCivileCompat.TryInit();
     }
 
-    private static void LoadSettings() => Settings = Deserialize<Settings>(ModInfo.SettingsFileName);
-    
-    private static void LoadBalance() => Balance = Deserialize<Balance>(ModInfo.BalanceFileName);
+    private static void LoadBalance()
+    {
+        Balance = Deserialize<Balance>(ModInfo.BalanceFileName);
+        PersonalBalance.ApplyTo(Balance);
+    }
 
     private static void LoadRecruits() => AdditionalTroops = Deserialize<List<Recruit>>(ModInfo.RecruitsFileName);
 

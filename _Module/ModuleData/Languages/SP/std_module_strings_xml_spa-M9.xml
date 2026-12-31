@@ -867,5 +867,74 @@
 		<string id="FLT0000867" text="Mis arcas están vacías, y te has quedado sin tu paga. No puedo exigirte que cumplas tu juramento cuando yo no he cumplido mi propia palabra. Vete, si lo deseas. No me debes nada.[if:convo_grave]" />
 		<string id="FLT0000868" text="Días sin paga del clan de {LORD}: {DAYS}. Ahora puedes irte sin pagar y sin perder relación." />
 		<string id="FLT0000869" text="El clan de {LORD} todavía no puede pagar tu paga. Pide permiso y podrás irte libremente." />
+		<string id="FLT0000870" text="Servir como soldado" />
+		<string id="FLT0000871" text="Nueva partida" />
+		<string id="FLT0000872" text="Pantallas de Lealtad y Experiencia" />
+		<string id="FLT0000873" text="La creación del personaje termina con dos pantallas más: elige un reino y una de sus tropas para empezar con las habilidades, la reputación y el renombre correspondientes. Aún no estás alistado; habla con un señor para alistarte. Desactivado = empiezas como en el juego base. [Predeterminado: activado]" />
+		<string id="FLT0000874" text="Rangos" />
+		<string id="FLT0000875" text="PX diarios" />
+		<string id="FLT0000876" text="PX de servicio que recibes cada día mientras sirves. Los PX de servicio suben tu rango. [Predeterminado: 32]" />
+		<string id="FLT0000877" text="PX para el rango 2" />
+		<string id="FLT0000878" text="Alcanzas el rango 2 cuando tengas más PX de servicio que esta cifra. Mantenla más alta que la del rango anterior. [Predeterminado: 1840]" />
+		<string id="FLT0000879" text="PX para el rango 3" />
+		<string id="FLT0000880" text="Alcanzas el rango 3 cuando tengas más PX de servicio que esta cifra. Mantenla más alta que la del rango anterior. [Predeterminado: 3750]" />
+		<string id="FLT0000881" text="PX para el rango 4" />
+		<string id="FLT0000882" text="Alcanzas el rango 4 cuando tengas más PX de servicio que esta cifra. Mantenla más alta que la del rango anterior. [Predeterminado: 6230]" />
+		<string id="FLT0000883" text="PX para el rango 5" />
+		<string id="FLT0000884" text="Alcanzas el rango 5 cuando tengas más PX de servicio que esta cifra. Mantenla más alta que la del rango anterior. [Predeterminado: 9870]" />
+		<string id="FLT0000885" text="PX para el rango 6" />
+		<string id="FLT0000886" text="Alcanzas el rango 6 cuando tengas más PX de servicio que esta cifra. Mantenla más alta que la del rango anterior. [Predeterminado: 14780]" />
+		<string id="FLT0000887" text="PX para el rango 7" />
+		<string id="FLT0000888" text="Alcanzas el rango 7 cuando tengas más PX de servicio que esta cifra. Mantenla más alta que la del rango anterior. [Predeterminado: 20940]" />
+		<string id="FLT0000889" text="Oferta de vasallaje" />
+		<string id="FLT0000890" text="En el rango más alto, siendo Estimado en el reino y Favorito de tu señor, el soberano te ofrece el vasallaje. Desactivado = el soberano nunca hace la oferta y puedes seguir sirviendo todo lo que quieras. Una oferta ya hecha sigue en pie. [Predeterminado: activado]" />
+		<string id="FLT0000891" text="Eventos aleatorios" />
+		<string id="FLT0000892" text="Emboscada de bandidos" />
+		<string id="FLT0000893" text="Los bandidos pueden emboscar al grupo de tu señor durante la marcha. [Predeterminado: activado]" />
+		<string id="FLT0000894" text="Emboscada de bandidos: 1 entre N por hora" />
+		<string id="FLT0000895" text="Probabilidad cada hora mientras tu señor está en marcha. 2500 = 1 entre 2500. Un número más alto lo hace menos frecuente. [Predeterminado: 2500]" />
+		<string id="FLT0000896" text="Banda rival" />
+		<string id="FLT0000897" text="Cuando tu señor entra en un pueblo, el jefe de una banda puede pedirte ayuda contra una banda rival. [Predeterminado: activado]" />
+		<string id="FLT0000898" text="Banda rival: probabilidad (%)" />
+		<string id="FLT0000899" text="Probabilidad cada vez que tu señor entra en un pueblo. [Predeterminado: 5]" />
+		<string id="FLT0000900" text="Ladrón en el pueblo" />
+		<string id="FLT0000901" text="Cuando tu señor entra en un pueblo, el dueño de una tienda puede pedir ayuda contra los matones del jefe de una banda. [Predeterminado: activado]" />
+		<string id="FLT0000902" text="Ladrón en el pueblo: probabilidad (%)" />
+		<string id="FLT0000903" text="Probabilidad cada vez que tu señor entra en un pueblo. [Predeterminado: 5]" />
+		<string id="FLT0000904" text="Extorsión de desertores" />
+		<string id="FLT0000905" text="Los desertores pueden amenazar una aldea en la que entra tu señor. El grupo de tu señor los espera allí y tú luchas en sus filas. [Predeterminado: activado]" />
+		<string id="FLT0000906" text="Extorsión de desertores: probabilidad (%)" />
+		<string id="FLT0000907" text="Probabilidad cada vez que tu señor entra en una aldea. [Predeterminado: 5]" />
+		<string id="FLT0000908" text="Cazadores furtivos" />
+		<string id="FLT0000909" text="Pueden aparecer cazadores furtivos en una aldea en la que entra tu señor, y tú los combates junto a sus hombres. [Predeterminado: activado]" />
+		<string id="FLT0000910" text="Cazadores furtivos: probabilidad (%)" />
+		<string id="FLT0000911" text="Probabilidad cada vez que tu señor entra en una aldea. [Predeterminado: 2]" />
+		<string id="FLT0000912" text="Entrenar a los reclutas" />
+		<string id="FLT0000913" text="Cuando tu señor entra en un pueblo, te pueden ordenar que entrenes a los reclutas. [Predeterminado: activado]" />
+		<string id="FLT0000914" text="Entrenar a los reclutas: probabilidad (%)" />
+		<string id="FLT0000915" text="Probabilidad cada vez que tu señor entra en un pueblo con suficientes reclutas sanos en el grupo. [Predeterminado: 5]" />
+		<string id="FLT0000916" text="Huérfano abandonado" />
+		<string id="FLT0000917" text="Puedes encontrar un huérfano después de que el bando de tu señor saquee una aldea. [Predeterminado: activado]" />
+		<string id="FLT0000918" text="Huérfano abandonado: probabilidad (%)" />
+		<string id="FLT0000919" text="Probabilidad cada vez que el bando de tu señor completa el saqueo de una aldea. [Predeterminado: 10]" />
+		<string id="FLT0000920" text="Retirada de los combates de eventos aleatorios" />
+		<string id="FLT0000921" text="Puedes retirarte de los combates de eventos aleatorios. [Predeterminado: activado]" />
+		<string id="FLT0000922" text="Batallas y equipo" />
+		<string id="FLT0000923" text="Renombre e influencia de las batallas de tu señor" />
+		<string id="FLT0000924" text="También recibes el renombre y la influencia que el juego base otorga por una batalla ganada de tu señor. El renombre que el mod otorga por tus bajas siempre es tuyo. [Predeterminado: desactivado]" />
+		<string id="FLT0000925" text="Renombre e influencia de tus propios combates" />
+		<string id="FLT0000926" text="Lo mismo para tus propios combates: salidas de caballería y los combates de algunos eventos aleatorios (ladrón en el pueblo, banda rival, cazadores furtivos). [Predeterminado: desactivado]" />
+		<string id="FLT0000927" text="Varios escudos del herrero" />
+		<string id="FLT0000928" text="Puedes llevarte un escudo por cada ranura de arma. Desactivado = un escudo por personaje como en el juego base; un escudo nuevo reemplaza al equipado. [Predeterminado: desactivado]" />
+		<string id="FLT0000929" text="Otros" />
+		<string id="FLT0000930" text="Entrenar a tus tropas (sin estar alistado)" />
+		<string id="FLT0000931" text="El menú de la arena de los pueblos incluye &quot;Entrenar a tus tropas&quot;: tus propias tropas practican combate contigo a cambio de una tarifa al maestro de la arena. [Predeterminado: activado]" />
+		<string id="FLT0000932" text="Mensajes de ventajas" />
+		<string id="FLT0000933" text="Una línea del chat nombra la ventaja cada vez que se aplica uno de sus efectos de Serve As Soldier. Los efectos frecuentes en batalla se suman en una línea por ventaja cuando termina la batalla. [Predeterminado: activado]" />
+		<string id="FLT0000934" text="Ajustes técnicos" />
+		<string id="FLT0000935" text="Registro de seguimiento del tiempo" />
+		<string id="FLT0000936" text="Escribe en el archivo de registro cada cambio de tiempo, menú y fin de batalla mientras estás alistado. Registro muy grande, solo para informar de problemas de tiempo o pausa (solo en inglés). [Predeterminado: desactivado]" />
+		<string id="FLT0000937" text="Registro para depuración" />
+		<string id="FLT0000938" text="Registro para depuración (solo en inglés). Actívalo antes de repetir un problema que quieras notificar. [Predeterminado: desactivado]" />
 	</strings>
 </base>

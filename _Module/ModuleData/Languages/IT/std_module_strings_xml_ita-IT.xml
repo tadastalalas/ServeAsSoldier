@@ -867,5 +867,74 @@
 		<string id="FLT0000867" text="I miei forzieri sono vuoti, e tu non hai ricevuto la tua paga. Non posso vincolarti al tuo giuramento se io non ho mantenuto la mia parola. Va', se lo desideri. Non mi devi nulla.[if:convo_grave]" />
 		<string id="FLT0000868" text="Giorni senza paga dal clan di {LORD}: {DAYS}. Puoi andartene ora senza pagare e senza perdere relazione." />
 		<string id="FLT0000869" text="Il clan di {LORD} non può ancora pagarti la paga. Chiedi licenza e potrai andartene liberamente." />
+		<string id="FLT0000870" text="Servire come soldato" />
+		<string id="FLT0000871" text="Nuova partita" />
+		<string id="FLT0000872" text="Schermate Fedeltà ed Esperienza" />
+		<string id="FLT0000873" text="La creazione del personaggio termina con due schermate in più: scegli un regno e una delle sue truppe per iniziare con abilità, reputazione e prestigio corrispondenti. Non sei ancora arruolato, parla con un signore per arruolarti. Disattivato = inizi come nel gioco base. [Predefinito: attivato]" />
+		<string id="FLT0000874" text="Ranghi" />
+		<string id="FLT0000875" text="PE giornalieri" />
+		<string id="FLT0000876" text="PE di servizio che ottieni ogni giorno mentre presti servizio. I PE di servizio aumentano il tuo rango. [Predefinito: 32]" />
+		<string id="FLT0000877" text="PE per il rango 2" />
+		<string id="FLT0000878" text="Raggiungi il rango 2 quando i tuoi PE di servizio superano questo valore. Tienilo più alto di quello del rango precedente. [Predefinito: 1840]" />
+		<string id="FLT0000879" text="PE per il rango 3" />
+		<string id="FLT0000880" text="Raggiungi il rango 3 quando i tuoi PE di servizio superano questo valore. Tienilo più alto di quello del rango precedente. [Predefinito: 3750]" />
+		<string id="FLT0000881" text="PE per il rango 4" />
+		<string id="FLT0000882" text="Raggiungi il rango 4 quando i tuoi PE di servizio superano questo valore. Tienilo più alto di quello del rango precedente. [Predefinito: 6230]" />
+		<string id="FLT0000883" text="PE per il rango 5" />
+		<string id="FLT0000884" text="Raggiungi il rango 5 quando i tuoi PE di servizio superano questo valore. Tienilo più alto di quello del rango precedente. [Predefinito: 9870]" />
+		<string id="FLT0000885" text="PE per il rango 6" />
+		<string id="FLT0000886" text="Raggiungi il rango 6 quando i tuoi PE di servizio superano questo valore. Tienilo più alto di quello del rango precedente. [Predefinito: 14780]" />
+		<string id="FLT0000887" text="PE per il rango 7" />
+		<string id="FLT0000888" text="Raggiungi il rango 7 quando i tuoi PE di servizio superano questo valore. Tienilo più alto di quello del rango precedente. [Predefinito: 20940]" />
+		<string id="FLT0000889" text="Offerta di vassallaggio" />
+		<string id="FLT0000890" text="Al rango più alto, stimato dal regno e favorito dal tuo signore, il sovrano ti offre il vassallaggio. Disattivato = il sovrano non fa mai l'offerta e puoi continuare a servire quanto vuoi. Un'offerta già fatta resta valida. [Predefinito: attivato]" />
+		<string id="FLT0000891" text="Eventi casuali" />
+		<string id="FLT0000892" text="Imboscata di banditi" />
+		<string id="FLT0000893" text="I banditi possono tendere un'imboscata al gruppo del tuo signore in marcia. [Predefinito: attivato]" />
+		<string id="FLT0000894" text="Imboscata di banditi: 1 su N all'ora" />
+		<string id="FLT0000895" text="Probabilità a ogni ora mentre il tuo signore è in marcia. 2500 = 1 su 2500. Un numero più alto rende l'evento più raro. [Predefinito: 2500]" />
+		<string id="FLT0000896" text="Banda rivale" />
+		<string id="FLT0000897" text="Quando il tuo signore entra in una città, un capobanda può chiederti aiuto contro una banda rivale. [Predefinito: attivato]" />
+		<string id="FLT0000898" text="Banda rivale: probabilità (%)" />
+		<string id="FLT0000899" text="Probabilità ogni volta che il tuo signore entra in una città. [Predefinito: 5]" />
+		<string id="FLT0000900" text="Rapinatore in città" />
+		<string id="FLT0000901" text="Quando il tuo signore entra in una città, un bottegaio può chiedere aiuto contro gli scagnozzi di un capobanda. [Predefinito: attivato]" />
+		<string id="FLT0000902" text="Rapinatore in città: probabilità (%)" />
+		<string id="FLT0000903" text="Probabilità ogni volta che il tuo signore entra in una città. [Predefinito: 5]" />
+		<string id="FLT0000904" text="Estorsione dei disertori" />
+		<string id="FLT0000905" text="I disertori possono minacciare un villaggio in cui entra il tuo signore. Il gruppo del tuo signore li aspetta lì e tu combatti nelle sue file. [Predefinito: attivato]" />
+		<string id="FLT0000906" text="Estorsione dei disertori: probabilità (%)" />
+		<string id="FLT0000907" text="Probabilità ogni volta che il tuo signore entra in un villaggio. [Predefinito: 5]" />
+		<string id="FLT0000908" text="Bracconieri" />
+		<string id="FLT0000909" text="In un villaggio in cui entra il tuo signore possono comparire dei bracconieri, e tu li combatti al fianco dei suoi uomini. [Predefinito: attivato]" />
+		<string id="FLT0000910" text="Bracconieri: probabilità (%)" />
+		<string id="FLT0000911" text="Probabilità ogni volta che il tuo signore entra in un villaggio. [Predefinito: 2]" />
+		<string id="FLT0000912" text="Addestrare le reclute" />
+		<string id="FLT0000913" text="Quando il tuo signore entra in una città, ti può essere ordinato di addestrare le reclute. [Predefinito: attivato]" />
+		<string id="FLT0000914" text="Addestrare le reclute: probabilità (%)" />
+		<string id="FLT0000915" text="Probabilità ogni volta che il tuo signore entra in una città con abbastanza reclute sane nel gruppo. [Predefinito: 5]" />
+		<string id="FLT0000916" text="Orfano abbandonato" />
+		<string id="FLT0000917" text="Puoi trovare un orfano dopo che la parte del tuo signore ha saccheggiato un villaggio. [Predefinito: attivato]" />
+		<string id="FLT0000918" text="Orfano abbandonato: probabilità (%)" />
+		<string id="FLT0000919" text="Probabilità ogni volta che la parte del tuo signore porta a termine il saccheggio di un villaggio. [Predefinito: 10]" />
+		<string id="FLT0000920" text="Ritirata dagli scontri degli eventi casuali" />
+		<string id="FLT0000921" text="Puoi ritirarti dagli scontri degli eventi casuali. [Predefinito: attivato]" />
+		<string id="FLT0000922" text="Battaglie ed equipaggiamento" />
+		<string id="FLT0000923" text="Prestigio e influenza dalle battaglie del tuo signore" />
+		<string id="FLT0000924" text="Ottieni anche il prestigio e l'influenza che il gioco base assegna per una battaglia vinta del tuo signore. Il prestigio che la mod assegna per le tue uccisioni è sempre tuo. [Predefinito: disattivato]" />
+		<string id="FLT0000925" text="Prestigio e influenza dai tuoi scontri" />
+		<string id="FLT0000926" text="Lo stesso per i tuoi scontri: le sortite di cavalleria e gli scontri di alcuni eventi casuali (rapinatore in città, banda rivale, bracconieri). [Predefinito: disattivato]" />
+		<string id="FLT0000927" text="Più scudi dall'armaiolo" />
+		<string id="FLT0000928" text="Puoi prendere uno scudo per ogni slot arma. Disattivato = uno scudo per personaggio come nel gioco base, un nuovo scudo sostituisce quello indossato. [Predefinito: disattivato]" />
+		<string id="FLT0000929" text="Altro" />
+		<string id="FLT0000930" text="Addestra le tue truppe (quando non sei arruolato)" />
+		<string id="FLT0000931" text="Il menu dell'arena delle città ha &quot;Addestra le tue truppe&quot;: le tue truppe si esercitano con te in cambio di una tariffa al maestro dell'arena. [Predefinito: attivato]" />
+		<string id="FLT0000932" text="Messaggi dei vantaggi" />
+		<string id="FLT0000933" text="Una riga in chat nomina il vantaggio ogni volta che viene applicato uno dei suoi effetti di Serve As Soldier. Gli effetti frequenti in battaglia vengono sommati in una riga per vantaggio al termine dello scontro. [Predefinito: attivato]" />
+		<string id="FLT0000934" text="Impostazioni tecniche" />
+		<string id="FLT0000935" text="Registro di tracciamento del tempo" />
+		<string id="FLT0000936" text="Scrive nel file di registro ogni cambio di tempo, menu e fine battaglia mentre sei arruolato. Registro molto grande, solo per segnalare problemi di tempo o di pausa (solo in inglese). [Predefinito: disattivato]" />
+		<string id="FLT0000937" text="Registrazione per il debug" />
+		<string id="FLT0000938" text="Registrazione per il debug (solo in inglese). Attivala prima di ripetere un problema che vuoi segnalare. [Predefinito: disattivato]" />
 	</strings>
 </base>

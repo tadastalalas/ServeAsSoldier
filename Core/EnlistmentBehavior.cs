@@ -14,7 +14,6 @@ public partial class EnlistmentBehavior : CampaignBehaviorBase
 
     public override void RegisterEvents()
     {
-        LoadXpTable();
         // Troop trees hold this campaign's CharacterObjects.
         _troopTrees.Clear();
         CampaignEvents.OnSessionLaunchedEvent.AddNonSerializedListener(this, OnSessionLaunched);
@@ -30,15 +29,6 @@ public partial class EnlistmentBehavior : CampaignBehaviorBase
         // War/peace listeners re-sync diplomacy on change instead of calling UpdateDiplomacy() every Tick.
         CampaignEvents.WarDeclared.AddNonSerializedListener(this, OnWarDeclared);
         CampaignEvents.MakePeace.AddNonSerializedListener(this, OnMakePeace);
-    }
-
-    // Also run by SubModule.OnGameInitializationFinished after it reloads Settings.xml.
-    internal static void LoadXpTable()
-    {
-        if (SubModule.Settings is not { } s)
-            return;
-        int[] table = [0, s.Level1XP, s.Level2XP, s.Level3XP, s.Level4XP, s.Level5XP, s.Level6XP, s.Level7XP];
-        table.CopyTo(EnlistmentState.NextLevelXp, 0);
     }
 
     private void OnSettlementEntered(MobileParty party, Settlement settlement, Hero hero)

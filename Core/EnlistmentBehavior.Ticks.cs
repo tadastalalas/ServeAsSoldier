@@ -515,7 +515,7 @@ public partial class EnlistmentBehavior
             return;
 
         IFaction faction = lord.MapFaction;
-        AddServiceXp(SubModule.Settings.DailyXP, SaSApiHooks.XpDaily);
+        AddServiceXp(ModSettings.DailyXP, SaSApiHooks.XpDaily);
         GrantDailyDutyXp();
         GrantDailyPerkRewards(lord);
 
@@ -537,7 +537,7 @@ public partial class EnlistmentBehavior
         // Promotion first; vassalage / retirement only on a day without a rank-up.
         if (leveledUp)
             OfferPromotion(lord, fromTier);
-        else if (SubModule.Settings.VassalageOfferEnabled && !EnlistmentState.KingVassalOffered.Contains(faction) && IsVassalReputationMet(lord))
+        else if (ModSettings.VassalageOfferEnabled && !EnlistmentState.KingVassalOffered.Contains(faction) && IsVassalReputationMet(lord))
             OfferVassalage(lord, faction);
         else if (EnlistRules.IsRetirementOfferDue)
             OfferRetirement(lord);

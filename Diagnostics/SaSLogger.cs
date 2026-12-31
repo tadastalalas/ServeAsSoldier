@@ -13,8 +13,8 @@ internal static class SaSLogger
     private static readonly object Sync = new();
     private static string _path;
 
-    // "Logging for debugging" (Settings.LoggingEnabled). On hot paths test it before building the message.
-    internal static bool IsDebugEnabled => SubModule.Settings?.LoggingEnabled == true;
+    // "Logging for debugging" (ModSettings.LoggingEnabled). On hot paths test it before building the message.
+    internal static bool IsDebugEnabled => ModSettings.LoggingEnabled;
 
     // Debug detail: written only when "Logging for debugging" is on.
     public static void Debug(string message)
@@ -23,7 +23,7 @@ internal static class SaSLogger
             Write("DEBUG", message);
     }
 
-    // Always written: only for lines behind their own switch, tested by the caller (SaSTimeTrace: Settings.TimeTraceLog). Everything else is Debug.
+    // Always written: only for lines behind their own switch, tested by the caller (SaSTimeTrace: ModSettings.TimeTraceLog). Everything else is Debug.
     public static void Log(string message) => Write("INFO ", message);
 
     // Problems: always written.

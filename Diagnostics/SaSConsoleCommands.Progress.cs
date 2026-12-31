@@ -15,7 +15,7 @@ internal static partial class SaSConsoleCommands
     {
         if (ReadyError() is { } error)
             return Fail("add_xp", error);
-        int max = SubModule.Settings.Level7XP;
+        int max = SubModule.Balance.ConsoleMaxXp;
         if (!int.TryParse(JoinArgs(args), out int xp) || xp < 1 || xp > max)
             return Fail("add_xp", $"Usage: sas.add_xp <1-{max}>.");
         QueueIfReady("add_xp", _ => EnlistmentBehavior.AddServiceXp(xp, SaSApiHooks.XpConsole));
@@ -114,7 +114,7 @@ internal static partial class SaSConsoleCommands
     {
         if (ReadyError() is { } error)
             return Fail("remove_xp", error);
-        int max = SubModule.Settings.Level7XP;
+        int max = SubModule.Balance.ConsoleMaxXp;
         if (!int.TryParse(JoinArgs(args), out int xp) || xp < 1 || xp > max)
             return Fail("remove_xp", $"Usage: sas.remove_xp <1-{max}>.");
         QueueIfReady("remove_xp", _ => EnlistmentBehavior.RemoveServiceXp(xp));

@@ -867,5 +867,74 @@
 		<string id="FLT0000867" text="Mój skarbiec jest pusty, a twój żołd nie został wypłacony. Nie mogę wymagać od ciebie dotrzymania przysięgi, skoro moje własne słowo nie zostało dotrzymane. Odejdź, jeśli chcesz. Nie masz wobec mnie żadnego długu.[if:convo_grave]" />
 		<string id="FLT0000868" text="Dni bez żołdu od klanu lorda {LORD}: {DAYS}. Możesz teraz odejść bez płacenia i bez utraty relacji." />
 		<string id="FLT0000869" text="Klan lorda {LORD} nadal nie może wypłacić ci żołdu. Poproś o przepustkę, a możesz swobodnie odejść." />
+		<string id="FLT0000870" text="Służba jako żołnierz" />
+		<string id="FLT0000871" text="Nowa gra" />
+		<string id="FLT0000872" text="Ekrany Przynależności i Doświadczenia" />
+		<string id="FLT0000873" text="Tworzenie postaci kończy się dwoma dodatkowymi ekranami: wybierz królestwo i jedną z jego jednostek, aby zacząć z odpowiadającymi jej umiejętnościami, reputacją i sławą. Nie jesteś jeszcze w służbie, porozmawiaj z lordem, aby się zaciągnąć. Wyłączone = zaczynasz jak w podstawowej grze. [Domyślnie: włączone]" />
+		<string id="FLT0000874" text="Rangi" />
+		<string id="FLT0000875" text="Dzienne PD" />
+		<string id="FLT0000876" text="PD służby, które otrzymujesz każdego dnia podczas służby. PD służby podnoszą twoją rangę. [Domyślnie: 32]" />
+		<string id="FLT0000877" text="PD na rangę 2" />
+		<string id="FLT0000878" text="Osiągasz rangę 2, gdy masz więcej PD służby niż ta liczba. Niech będzie wyższa niż liczba dla poprzedniej rangi. [Domyślnie: 1840]" />
+		<string id="FLT0000879" text="PD na rangę 3" />
+		<string id="FLT0000880" text="Osiągasz rangę 3, gdy masz więcej PD służby niż ta liczba. Niech będzie wyższa niż liczba dla poprzedniej rangi. [Domyślnie: 3750]" />
+		<string id="FLT0000881" text="PD na rangę 4" />
+		<string id="FLT0000882" text="Osiągasz rangę 4, gdy masz więcej PD służby niż ta liczba. Niech będzie wyższa niż liczba dla poprzedniej rangi. [Domyślnie: 6230]" />
+		<string id="FLT0000883" text="PD na rangę 5" />
+		<string id="FLT0000884" text="Osiągasz rangę 5, gdy masz więcej PD służby niż ta liczba. Niech będzie wyższa niż liczba dla poprzedniej rangi. [Domyślnie: 9870]" />
+		<string id="FLT0000885" text="PD na rangę 6" />
+		<string id="FLT0000886" text="Osiągasz rangę 6, gdy masz więcej PD służby niż ta liczba. Niech będzie wyższa niż liczba dla poprzedniej rangi. [Domyślnie: 14780]" />
+		<string id="FLT0000887" text="PD na rangę 7" />
+		<string id="FLT0000888" text="Osiągasz rangę 7, gdy masz więcej PD służby niż ta liczba. Niech będzie wyższa niż liczba dla poprzedniej rangi. [Domyślnie: 20940]" />
+		<string id="FLT0000889" text="Propozycja wasalstwa" />
+		<string id="FLT0000890" text="Na najwyższej randze, gdy jesteś ceniony przez królestwo i wyróżniany przez swojego lorda, władca proponuje ci wasalstwo. Wyłączone = władca nigdy nie składa propozycji i możesz służyć tak długo, jak chcesz. Złożona już propozycja pozostaje aktualna. [Domyślnie: włączone]" />
+		<string id="FLT0000891" text="Zdarzenia losowe" />
+		<string id="FLT0000892" text="Zasadzka bandytów" />
+		<string id="FLT0000893" text="Bandyci mogą urządzić zasadzkę na oddział twojego lorda w marszu. [Domyślnie: włączone]" />
+		<string id="FLT0000894" text="Zasadzka bandytów: 1 na N na godzinę" />
+		<string id="FLT0000895" text="Szansa w każdej godzinie, gdy twój lord jest w marszu. 2500 = 1 na 2500. Wyższa liczba oznacza rzadsze zdarzenie. [Domyślnie: 2500]" />
+		<string id="FLT0000896" text="Rywalizująca banda" />
+		<string id="FLT0000897" text="Gdy twój lord wchodzi do miasta, herszt bandy może poprosić cię o pomoc przeciw rywalizującej bandzie. [Domyślnie: włączone]" />
+		<string id="FLT0000898" text="Rywalizująca banda: szansa (%)" />
+		<string id="FLT0000899" text="Szansa za każdym razem, gdy twój lord wchodzi do miasta. [Domyślnie: 5]" />
+		<string id="FLT0000900" text="Miejski rabuś" />
+		<string id="FLT0000901" text="Gdy twój lord wchodzi do miasta, właściciel sklepu może wezwać pomocy przeciw zbirom herszta bandy. [Domyślnie: włączone]" />
+		<string id="FLT0000902" text="Miejski rabuś: szansa (%)" />
+		<string id="FLT0000903" text="Szansa za każdym razem, gdy twój lord wchodzi do miasta. [Domyślnie: 5]" />
+		<string id="FLT0000904" text="Haracz dezerterów" />
+		<string id="FLT0000905" text="Dezerterzy mogą grozić wiosce, do której wchodzi twój lord. Oddział twojego lorda czeka tam na nich, a ty walczysz w jego szeregach. [Domyślnie: włączone]" />
+		<string id="FLT0000906" text="Haracz dezerterów: szansa (%)" />
+		<string id="FLT0000907" text="Szansa za każdym razem, gdy twój lord wchodzi do wioski. [Domyślnie: 5]" />
+		<string id="FLT0000908" text="Kłusownicy" />
+		<string id="FLT0000909" text="W wiosce, do której wchodzi twój lord, mogą pojawić się kłusownicy, a ty walczysz z nimi u boku ludzi swojego lorda. [Domyślnie: włączone]" />
+		<string id="FLT0000910" text="Kłusownicy: szansa (%)" />
+		<string id="FLT0000911" text="Szansa za każdym razem, gdy twój lord wchodzi do wioski. [Domyślnie: 2]" />
+		<string id="FLT0000912" text="Szkolenie rekrutów" />
+		<string id="FLT0000913" text="Gdy twój lord wchodzi do miasta, możesz dostać rozkaz wyszkolenia rekrutów. [Domyślnie: włączone]" />
+		<string id="FLT0000914" text="Szkolenie rekrutów: szansa (%)" />
+		<string id="FLT0000915" text="Szansa za każdym razem, gdy twój lord wchodzi do miasta, a w oddziale jest wystarczająco dużo zdrowych rekrutów. [Domyślnie: 5]" />
+		<string id="FLT0000916" text="Porzucona sierota" />
+		<string id="FLT0000917" text="Po splądrowaniu wioski przez stronę twojego lorda możesz znaleźć sierotę. [Domyślnie: włączone]" />
+		<string id="FLT0000918" text="Porzucona sierota: szansa (%)" />
+		<string id="FLT0000919" text="Szansa za każdym razem, gdy strona twojego lorda kończy plądrowanie wioski. [Domyślnie: 10]" />
+		<string id="FLT0000920" text="Wycofanie z walk w zdarzeniach losowych" />
+		<string id="FLT0000921" text="Możesz wycofać się z walk w zdarzeniach losowych. [Domyślnie: włączone]" />
+		<string id="FLT0000922" text="Bitwy i ekwipunek" />
+		<string id="FLT0000923" text="Sława i wpływy z bitew twojego lorda" />
+		<string id="FLT0000924" text="Otrzymujesz także sławę i wpływy, które podstawowa gra przyznaje za wygraną bitwę twojego lorda. Sława przyznawana przez moda za twoje zabójstwa zawsze należy do ciebie. [Domyślnie: wyłączone]" />
+		<string id="FLT0000925" text="Sława i wpływy z własnych walk" />
+		<string id="FLT0000926" text="To samo dla twoich własnych walk: wypady kawalerii i walki w niektórych zdarzeniach losowych (miejski rabuś, rywalizująca banda, kłusownicy). [Domyślnie: wyłączone]" />
+		<string id="FLT0000927" text="Kilka tarcz od płatnerza" />
+		<string id="FLT0000928" text="Możesz wziąć tarczę do każdego miejsca na broń. Wyłączone = jedna tarcza na postać, jak w podstawowej grze; nowa tarcza zastępuje noszoną. [Domyślnie: wyłączone]" />
+		<string id="FLT0000929" text="Inne" />
+		<string id="FLT0000930" text="Szkol swoje oddziały (poza służbą)" />
+		<string id="FLT0000931" text="Menu areny w miastach zawiera opcję „Szkol swoje oddziały”: twoi żołnierze ćwiczą z tobą za opłatą dla mistrza areny. [Domyślnie: włączone]" />
+		<string id="FLT0000932" text="Komunikaty o atutach" />
+		<string id="FLT0000933" text="Wiersz na czacie podaje nazwę atutu za każdym razem, gdy działa jeden z jego efektów Serve As Soldier. Częste efekty w bitwie są po jej zakończeniu sumowane w jeden wiersz dla każdego atutu. [Domyślnie: włączone]" />
+		<string id="FLT0000934" text="Ustawienia techniczne" />
+		<string id="FLT0000935" text="Dziennik śledzenia czasu" />
+		<string id="FLT0000936" text="Zapisuje w pliku dziennika każdą zmianę czasu, każde menu i koniec bitwy podczas służby. Duży dziennik, tylko do zgłoszeń problemów z czasem lub pauzą (tylko w języku angielskim). [Domyślnie: wyłączone]" />
+		<string id="FLT0000937" text="Rejestrowanie do debugowania" />
+		<string id="FLT0000938" text="Rejestrowanie do debugowania (tylko w języku angielskim). Włącz je, zanim powtórzysz problem, który chcesz zgłosić. [Domyślnie: wyłączone]" />
 	</strings>
 </base>

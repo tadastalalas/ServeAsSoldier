@@ -23,7 +23,7 @@ internal static class SaSTimeTrace
     private static bool _inSimulation;
     private static bool _runningInSimulation;
 
-    internal static bool Enabled => SubModule.Settings?.TimeTraceLog == true && EnlistRules.IsEnlisted;
+    internal static bool Enabled => ModSettings.TimeTraceLog && EnlistRules.IsEnlisted;
 
     internal static void Log(string what, bool withStack = false)
     {

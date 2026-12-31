@@ -12,6 +12,9 @@
 
 	<ItemGroup>
 		<PackageReference Include="Lib.Harmony" Version="2.4.3" IncludeAssets="compile" />
+		<PackageReference Include="Bannerlord.MCM" Version="5.12.3" IncludeAssets="compile" />
 	</ItemGroup>
+
+	<Import Project="Mcm\Mcm.targets" />
 
 </Project>

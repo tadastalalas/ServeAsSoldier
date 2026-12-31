@@ -867,5 +867,74 @@
 		<string id="FLT0000867" text="Hazinem boş ve sen maaşını alamadın. Ben kendi sözümü tutmamışken seni yeminine bağlı tutamam. İstersen git. Bana hiçbir borcun yok.[if:convo_grave]" />
 		<string id="FLT0000868" text="{LORD} klanından maaş alamadığın gün sayısı: {DAYS}. Artık ödeme yapmadan ve ilişki kaybetmeden ayrılabilirsin." />
 		<string id="FLT0000869" text="{LORD} klanı maaşını hâlâ ödeyemiyor. İzin istersen serbestçe ayrılabilirsin." />
+		<string id="FLT0000870" text="Asker Olarak Hizmet" />
+		<string id="FLT0000871" text="Yeni oyun" />
+		<string id="FLT0000872" text="Bağlılık ve Deneyim ekranları" />
+		<string id="FLT0000873" text="Karakter oluşturma iki ek ekranla biter: bir krallık ve onun askerlerinden birini seçerek uygun yetenekler, itibar ve namla başla. Henüz askere yazılmadın, yazılmak için bir lordla konuş. Kapalı = temel oyundaki gibi başlarsın. [Varsayılan: etkin]" />
+		<string id="FLT0000874" text="Rütbeler" />
+		<string id="FLT0000875" text="Günlük XP" />
+		<string id="FLT0000876" text="Hizmet ederken her gün kazandığın hizmet XP'si. Hizmet XP'si rütbeni yükseltir. [Varsayılan: 32]" />
+		<string id="FLT0000877" text="Rütbe 2 için XP" />
+		<string id="FLT0000878" text="Hizmet XP'n bu sayıyı geçtiğinde rütbe 2'ye ulaşırsın. Bunu önceki rütbenin sayısından yüksek tut. [Varsayılan: 1840]" />
+		<string id="FLT0000879" text="Rütbe 3 için XP" />
+		<string id="FLT0000880" text="Hizmet XP'n bu sayıyı geçtiğinde rütbe 3'e ulaşırsın. Bunu önceki rütbenin sayısından yüksek tut. [Varsayılan: 3750]" />
+		<string id="FLT0000881" text="Rütbe 4 için XP" />
+		<string id="FLT0000882" text="Hizmet XP'n bu sayıyı geçtiğinde rütbe 4'e ulaşırsın. Bunu önceki rütbenin sayısından yüksek tut. [Varsayılan: 6230]" />
+		<string id="FLT0000883" text="Rütbe 5 için XP" />
+		<string id="FLT0000884" text="Hizmet XP'n bu sayıyı geçtiğinde rütbe 5'e ulaşırsın. Bunu önceki rütbenin sayısından yüksek tut. [Varsayılan: 9870]" />
+		<string id="FLT0000885" text="Rütbe 6 için XP" />
+		<string id="FLT0000886" text="Hizmet XP'n bu sayıyı geçtiğinde rütbe 6'ya ulaşırsın. Bunu önceki rütbenin sayısından yüksek tut. [Varsayılan: 14780]" />
+		<string id="FLT0000887" text="Rütbe 7 için XP" />
+		<string id="FLT0000888" text="Hizmet XP'n bu sayıyı geçtiğinde rütbe 7'ye ulaşırsın. Bunu önceki rütbenin sayısından yüksek tut. [Varsayılan: 20940]" />
+		<string id="FLT0000889" text="Vasallık teklifi" />
+		<string id="FLT0000890" text="En yüksek rütbede, krallık için Değerli ve lordunun Gözdesi olduğunda hükümdar sana vasallık teklif eder. Kapalı = hükümdar bu teklifi hiç yapmaz ve dilediğin kadar hizmete devam edebilirsin. Daha önce yapılmış bir teklif geçerli kalır. [Varsayılan: etkin]" />
+		<string id="FLT0000891" text="Rastgele olaylar" />
+		<string id="FLT0000892" text="Haydut pususu" />
+		<string id="FLT0000893" text="Haydutlar yürüyüş sırasında lordunun birliğine pusu kurabilir. [Varsayılan: etkin]" />
+		<string id="FLT0000894" text="Haydut pususu: saat başı N'de 1" />
+		<string id="FLT0000895" text="Lordun yürüyüşteyken her saat geçerli olan olasılık. 2500 = 2500'de 1. Sayı büyüdükçe olay seyrekleşir. [Varsayılan: 2500]" />
+		<string id="FLT0000896" text="Rakip çete" />
+		<string id="FLT0000897" text="Lordun bir kente girdiğinde bir çete reisi rakip bir çeteye karşı senden yardım isteyebilir. [Varsayılan: etkin]" />
+		<string id="FLT0000898" text="Rakip çete: olasılık (%)" />
+		<string id="FLT0000899" text="Lordunun bir kente her girişindeki olasılık. [Varsayılan: 5]" />
+		<string id="FLT0000900" text="Kent soyguncusu" />
+		<string id="FLT0000901" text="Lordun bir kente girdiğinde bir dükkân sahibi, bir çete reisinin adamlarına karşı yardım isteyebilir. [Varsayılan: etkin]" />
+		<string id="FLT0000902" text="Kent soyguncusu: olasılık (%)" />
+		<string id="FLT0000903" text="Lordunun bir kente her girişindeki olasılık. [Varsayılan: 5]" />
+		<string id="FLT0000904" text="Firarilerin haraç toplaması" />
+		<string id="FLT0000905" text="Firariler, lordunun girdiği bir köyü tehdit edebilir. Lordunun birliği onları orada bekler ve sen de saflarında savaşırsın. [Varsayılan: etkin]" />
+		<string id="FLT0000906" text="Firarilerin haraç toplaması: olasılık (%)" />
+		<string id="FLT0000907" text="Lordunun bir köye her girişindeki olasılık. [Varsayılan: 5]" />
+		<string id="FLT0000908" text="Kaçak avcılar" />
+		<string id="FLT0000909" text="Lordunun girdiği bir köyde kaçak avcılar ortaya çıkabilir ve sen onlarla lordunun adamlarının yanında savaşırsın. [Varsayılan: etkin]" />
+		<string id="FLT0000910" text="Kaçak avcılar: olasılık (%)" />
+		<string id="FLT0000911" text="Lordunun bir köye her girişindeki olasılık. [Varsayılan: 2]" />
+		<string id="FLT0000912" text="Acemileri eğitme" />
+		<string id="FLT0000913" text="Lordun bir kente girdiğinde sana acemileri eğitme emri verilebilir. [Varsayılan: etkin]" />
+		<string id="FLT0000914" text="Acemileri eğitme: olasılık (%)" />
+		<string id="FLT0000915" text="Birlikte yeterince sağlam acemi varken lordunun bir kente her girişindeki olasılık. [Varsayılan: 5]" />
+		<string id="FLT0000916" text="Terk edilmiş yetim" />
+		<string id="FLT0000917" text="Lordunun tarafı bir köyü yağmaladıktan sonra bir yetim bulabilirsin. [Varsayılan: etkin]" />
+		<string id="FLT0000918" text="Terk edilmiş yetim: olasılık (%)" />
+		<string id="FLT0000919" text="Lordunun tarafının bir köy yağmasını her tamamlayışındaki olasılık. [Varsayılan: 10]" />
+		<string id="FLT0000920" text="Rastgele olay savaşlarından geri çekilme" />
+		<string id="FLT0000921" text="Rastgele olayların savaşlarından geri çekilebilirsin. [Varsayılan: etkin]" />
+		<string id="FLT0000922" text="Savaşlar ve teçhizat" />
+		<string id="FLT0000923" text="Lordunun savaşlarından nam ve nüfuz" />
+		<string id="FLT0000924" text="Temel oyunun lordunun kazandığı savaş için verdiği nam ve nüfuzu sen de alırsın. Modun öldürdüklerin için verdiği nam her zaman senindir. [Varsayılan: devre dışı]" />
+		<string id="FLT0000925" text="Kendi dövüşlerinden nam ve nüfuz" />
+		<string id="FLT0000926" text="Aynısı kendi dövüşlerin için de geçerli: süvari akınları ve bazı rastgele olayların dövüşleri (kent soyguncusu, rakip çete, kaçak avcılar). [Varsayılan: devre dışı]" />
+		<string id="FLT0000927" text="Silah ustasından birden fazla kalkan" />
+		<string id="FLT0000928" text="Her silah yuvası için bir kalkan alabilirsin. Kapalı = temel oyundaki gibi karakter başına bir kalkan; yeni kalkan kuşanılanın yerini alır. [Varsayılan: devre dışı]" />
+		<string id="FLT0000929" text="Diğer" />
+		<string id="FLT0000930" text="Askerlerini eğit (askere yazılı değilken)" />
+		<string id="FLT0000931" text="Kentlerin arena menüsünde &quot;Askerlerini eğit&quot; seçeneği bulunur: arena ustasına ücret ödeyince kendi askerlerin seninle talim yapar. [Varsayılan: etkin]" />
+		<string id="FLT0000932" text="Avantaj mesajları" />
+		<string id="FLT0000933" text="Bir avantajın Asker Olarak Hizmet etkilerinden biri her uygulandığında sohbet satırında avantajın adı yazar. Savaşta sık tekrarlanan etkiler, savaş bitince avantaj başına tek satırda toplanır. [Varsayılan: etkin]" />
+		<string id="FLT0000934" text="Teknik ayarlar" />
+		<string id="FLT0000935" text="Zaman izleme günlüğü" />
+		<string id="FLT0000936" text="Askere yazılıyken her zaman değişimini, menüyü ve savaş bitişini günlük dosyasına yazar. Günlük büyük olur; yalnızca zaman veya duraklatma sorunlarını bildirmek için (yalnızca İngilizce). [Varsayılan: devre dışı]" />
+		<string id="FLT0000937" text="Hata ayıklama için günlük kaydı" />
+		<string id="FLT0000938" text="Hata ayıklama için günlük kaydı (yalnızca İngilizce). Bildirmek istediğin bir sorunu tekrarlamadan önce aç. [Varsayılan: devre dışı]" />
 	</strings>
 </base>

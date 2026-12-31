@@ -326,7 +326,7 @@ public partial class EnlistmentBehavior
     // The public API's IssueItem calls IssueToCharacter directly and is not limited.
     internal static void HandOutToCharacter(CharacterObject target, ItemObject item, EquipmentIndex slot)
     {
-        if (item.Type == ItemType.Shield && !SubModule.Settings.AllowMultipleShields)
+        if (item.Type == ItemType.Shield && !ModSettings.AllowMultipleShields)
         {
             Equipment worn = target.FirstBattleEquipment;
             for (int i = 0; i < _weaponSlots.Length; i++)

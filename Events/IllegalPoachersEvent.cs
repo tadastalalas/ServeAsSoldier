@@ -56,7 +56,7 @@ internal class IllegalPoachersEvent : CampaignBehaviorBase
         private void OnSettlementEntered(MobileParty party, Settlement settlement, Hero hero)
     {
         if (EnlistRules.Lord is not { PartyBelongedTo: { } lordParty } lord || hero != lord
-            || StartError(lord, lordParty, settlement) != null || MBRandom.RandomInt(100) >= SubModule.Settings.IllegalPoachersChance)
+            || StartError(lord, lordParty, settlement) != null || MBRandom.RandomInt(100) >= ModSettings.IllegalPoachersChance)
             return;
         if (Prepare(settlement) is { } error)
         {
@@ -69,8 +69,8 @@ internal class IllegalPoachersEvent : CampaignBehaviorBase
     // Everything but the chance roll (shared with sas.event): the setting; a peaceful village of the lord's own faction; his party on its own (no army) with enough healthy men for at least one poacher; the player is fit and an event may start (EnlistRules.IsEventAllowed).
     internal static string? StartError(Hero lord, MobileParty lordParty, Settlement settlement)
     {
-        if (!SubModule.Settings.IllegalPoachersEnabled)
-            return "IllegalPoachersEnabled is off in Settings.xml.";
+        if (!ModSettings.IllegalPoachersEnabled)
+            return "IllegalPoachersEnabled is off in the mod's settings.";
         if (BanditAmbushEvent.AddNearbyPartyMethod == null)
             return "MapEventSide.AddNearbyPartyToPlayerMapEvent not found, event off (see the SaS log).";
         if (!EnlistRules.IsEventAllowed)

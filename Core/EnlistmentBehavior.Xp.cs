@@ -46,9 +46,10 @@ public partial class EnlistmentBehavior
         UpdateDailyWage();
     }
 
-    // sas.remove_xp: service XP only (reputation unchanged), never below the current tier's starting XP.
+    // sas.remove_xp: service XP only (reputation unchanged), never below the current tier's starting XP. When a raised rank setting put that above
+    // the XP already, the XP stays: taking XP away must never add some.
     internal static void RemoveServiceXp(int xp) =>
-        EnlistmentState.Xp = Math.Max(TierStartXp(EnlistmentState.Tier), EnlistmentState.Xp - xp);
+        EnlistmentState.Xp = Math.Max(Math.Min(EnlistmentState.Xp, TierStartXp(EnlistmentState.Tier)), EnlistmentState.Xp - xp);
     
     // ---------- daily duty (DailyTick) ----------
 

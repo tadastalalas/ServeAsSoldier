@@ -44,7 +44,7 @@ internal class AbandonedOrphanEvent : CampaignBehaviorBase
         if (winnerSide != BattleSideEnum.Attacker || EnlistRules.LordParty is not { } lordParty
             || lordParty.MapEvent is not { IsRaid: true } mapEvent || lordParty.Party.Side != BattleSideEnum.Attacker
             || mapEvent.MapEventSettlement is not { IsVillage: true } village
-            || MBRandom.RandomInt(100) >= SubModule.Settings.AbandonedOrphanChance)
+            || MBRandom.RandomInt(100) >= ModSettings.AbandonedOrphanChance)
             return;
         SubModule.ExecuteActionOnNextTick(() => TryStart(village));
     }
@@ -60,8 +60,8 @@ internal class AbandonedOrphanEvent : CampaignBehaviorBase
     {
         if (!EnlistRules.IsEnlisted)
             return "Not enlisted.";
-        if (!SubModule.Settings.AbandonedOrphanEnabled)
-            return "AbandonedOrphanEnabled is off in Settings.xml.";
+        if (!ModSettings.AbandonedOrphanEnabled)
+            return "AbandonedOrphanEnabled is off in the mod's settings.";
         if (!EnlistRules.IsEventAllowed)
             return EnlistRules.EventOnHoldReason;
         if (!village.IsVillage)

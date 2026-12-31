@@ -2,6 +2,11 @@ SaS v1.5.8.1 :
 
 - Added: if your lord cannot pay you for 3 days in a row, he lets you go when you ask for leave: nothing to pay, no relation loss, no matter how long you served. Thanks to hoodsmoke for the idea.
    The number of days is LeaveUnpaidDays in SaS_Balance.xml (0 = never).
+- Added: optional support for Mod Configuration Menu (MCM). With it you change the settings in the game, under Options > Mod Options, and they stay when you update the mod. Thanks to MarcMBC for asking.
+   Set your changes once more in there: the old Settings.xml is no longer read.
+   Without MCM the settings are now in ModConfiguration.xml in the mod folder. Updates still replace that file.
+- Added: a file for your own balance numbers that updates leave alone: Documents\Mount and Blade II Bannerlord\Configs\ServeAsSoldier\MyBalance.xml. The mod makes it when the game starts, and it explains how to use it.
+   To go back to the normal numbers, delete that file. Reinstalling the mod does not reset it.
 - Changed: on days when your lord is too short of gold to pay his own troops, you get no wage either. Before, you were paid down to his clan's last coin.
 - Fixed: when your lord's clan was nearly out of gold, it could pay your wage without you getting it, or you got gold that nobody paid.
 

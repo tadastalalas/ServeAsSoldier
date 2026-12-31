@@ -2,7 +2,7 @@
 
 namespace ServeAsSoldier.Core;
 
-// Gameplay tunables. Loaded from _Module\ModuleData\SaS_Balance.xml via XmlSerializer (SubModule.Balance).
+// Gameplay tunables. Loaded from _Module\ModuleData\SaS_Balance.xml via XmlSerializer (SubModule.Balance), then the player's own numbers on top (PersonalBalance).
 // Defaults = pre-1.4.7.0 hardcoded values; a missing .xml element keeps the default.
 // Field order and sections = SaS_Balance.xml (formulas are explained there for players); keep both in step.
 public class Balance
@@ -425,4 +425,6 @@ public class Balance
     // UI
     public int UiLayerPriority = 1001;
     public int UiTrainingHudLayerOrder = 10;
+    // Most service XP the console commands sas.add_xp and sas.remove_xp take at once.
+    public int ConsoleMaxXp = 27310;
 }
